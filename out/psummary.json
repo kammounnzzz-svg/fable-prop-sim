@@ -1,6 +1,6 @@
 [
  {
-  "asOf": "2026-12-01T19:44:44Z",
+  "asOf": "2026-12-01T22:46:37Z",
   "track": "challenge",
   "label": "A: bought as evaluations, the engine passes them",
   "accounts": 16,
@@ -18,7 +18,7 @@
   "equity": 3357088.63
  },
  {
-  "asOf": "2026-12-01T19:44:44Z",
+  "asOf": "2026-12-01T22:46:37Z",
   "track": "funded-start",
   "label": "B: passed by the trader, handed over funded",
   "accounts": 16,
@@ -28,15 +28,15 @@
   "feesPaidAUD": 19970.59,
   "payoutsUSD": 0.0,
   "payoutsAUD": 0.0,
-  "netPnlUSD": -62731.35,
-  "netPct": -1.85,
+  "netPnlUSD": -62120.77,
+  "netPct": -1.83,
   "fundedAccounts": 16,
   "fundedCapital": 3400000.0,
   "attemptsFailed": 0,
-  "equity": 3337268.65
+  "equity": 3337879.23
  },
  {
-  "asOf": "2026-12-01T19:44:44Z",
+  "asOf": "2026-12-01T22:46:37Z",
   "track": "fast-pass",
   "label": "fast-pass",
   "accounts": 16,
@@ -54,7 +54,7 @@
   "equity": 3374550.06
  },
  {
-  "asOf": "2026-12-01T19:44:44Z",
+  "asOf": "2026-12-01T22:46:37Z",
   "track": "all",
   "label": "all",
   "accounts": 48,
@@ -64,11 +64,11 @@
   "feesPaidAUD": 59911.78,
   "payoutsUSD": 0.0,
   "payoutsAUD": 0.0,
-  "netPnlUSD": -131092.66,
-  "netPct": -1.29,
+  "netPnlUSD": -130482.08,
+  "netPct": -1.28,
   "fundedAccounts": 16,
   "fundedCapital": 3400000.0,
   "attemptsFailed": 0,
-  "equity": 10068907.34
+  "equity": 10069517.92
  }
 ]
