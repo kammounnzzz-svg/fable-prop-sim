@@ -1,15 +1,6 @@
 [
  {
-  "id": "O21",
-  "symbol": "MSFT",
-  "side": "long",
-  "setup": "dip",
-  "signalClose": 475.4599914550781,
-  "stopDist": 47.97,
-  "riskUSD": 2250.0,
-  "score": 92.8,
-  "createdDate": "2026-12-01",
-  "fills": "next open",
-  "reason": "long MSFT: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away"
+  "id": "none",
+  "empty": true
  }
 ]
