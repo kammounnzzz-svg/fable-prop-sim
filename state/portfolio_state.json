@@ -1100,7 +1100,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -1134,11 +1134,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 23,
-    "runs": 558,
+    "runs": 559,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-02",
@@ -1488,7 +1488,7 @@
     "lastWorst": 201272.72085154906,
     "lastDayPnl": 23.855776458745822,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-10-20": 716.4661321008149,
      "2026-10-22": -82.41702443567759,
@@ -3893,19 +3893,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -4387,7 +4387,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -4421,11 +4421,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 23,
-    "runs": 558,
+    "runs": 559,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-02",
@@ -4775,7 +4775,7 @@
     "lastWorst": 201272.72085154906,
     "lastDayPnl": 23.855776458745822,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-10-20": 716.4661321008149,
      "2026-10-22": -82.41702443567759,
@@ -7180,19 +7180,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -7674,7 +7674,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -7708,11 +7708,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 13,
-    "runs": 558,
+    "runs": 559,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-02",
@@ -8057,7 +8057,7 @@
     "lastWorst": 193738.70045583302,
     "lastDayPnl": 0.0,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-10-21": 215.1674247371282,
      "2026-10-28": -443.94197251869195,
@@ -10332,19 +10332,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -10756,7 +10756,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -10790,11 +10790,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 23,
-    "runs": 558,
+    "runs": 559,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-02",
@@ -11144,7 +11144,7 @@
     "lastWorst": 100590.06170196953,
     "lastDayPnl": 11.927888229372911,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-10-20": 358.23306605040744,
      "2026-10-22": -40.714554239310615,
@@ -13549,19 +13549,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -14043,7 +14043,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -14077,11 +14077,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 13,
-    "runs": 558,
+    "runs": 559,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-02",
@@ -14425,7 +14425,7 @@
     "lastWorst": 96868.22644758294,
     "lastDayPnl": 0.0,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-10-21": 106.06844881407727,
      "2026-10-28": -221.57950303843003,
@@ -16700,19 +16700,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -17124,7 +17124,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -17158,11 +17158,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 13,
-    "runs": 558,
+    "runs": 559,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-02",
@@ -17506,7 +17506,7 @@
     "lastWorst": 96868.22644758294,
     "lastDayPnl": 0.0,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-10-21": 106.06844881407727,
      "2026-10-28": -221.57950303843003,
@@ -19781,19 +19781,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -20205,7 +20205,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -20239,11 +20239,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 23,
-    "runs": 558,
+    "runs": 559,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-02",
@@ -20593,7 +20593,7 @@
     "lastWorst": 201272.72085154906,
     "lastDayPnl": 23.855776458745822,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-10-20": 716.4661321008149,
      "2026-10-22": -82.41702443567759,
@@ -22998,19 +22998,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -23492,7 +23492,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -23526,11 +23526,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 25,
-    "runs": 558,
+    "runs": 559,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-02",
@@ -23881,7 +23881,7 @@
     "lastWorst": 196197.92902456812,
     "lastDayPnl": 19.1883419342048,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-10-20": 571.4620339375546,
      "2026-10-22": -66.5303691227759,
@@ -26311,19 +26311,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -26820,7 +26820,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -26854,11 +26854,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 17,
-    "runs": 558,
+    "runs": 559,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-02",
@@ -27203,7 +27203,7 @@
     "lastWorst": 976537.0161741725,
     "lastDayPnl": 715.0832898807712,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-10-21": 645.5022742113847,
      "2026-10-28": -1332.6088839979077,
@@ -29533,19 +29533,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -29982,7 +29982,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -30016,11 +30016,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 39,
-    "runs": 550,
+    "runs": 551,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of ftmo-200k",
     "lastCloses": {
      "EURUSD": {
@@ -30377,7 +30377,7 @@
     "lastWorst": 195936.59718266097,
     "lastDayPnl": 185.28141304894234,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-10-22": 316.6515578371442,
      "2026-10-27": -678.770089758127,
@@ -32947,19 +32947,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -33561,7 +33561,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -33595,11 +33595,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 39,
-    "runs": 550,
+    "runs": 551,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of brightfunded-200k",
     "lastCloses": {
      "EURUSD": {
@@ -33956,7 +33956,7 @@
     "lastWorst": 195936.59718266097,
     "lastDayPnl": 185.28141304894234,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-10-22": 316.6515578371442,
      "2026-10-27": -678.770089758127,
@@ -36526,19 +36526,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -37140,7 +37140,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -37174,11 +37174,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 23,
-    "runs": 550,
+    "runs": 551,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of fintokei-200k",
     "lastCloses": {
      "EURUSD": {
@@ -37525,7 +37525,7 @@
     "lastWorst": 195033.86764620905,
     "lastDayPnl": 220.43100474597304,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-10-28": -332.760737778561,
      "2026-11-04": -1248.812310463427,
@@ -39895,19 +39895,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -40389,7 +40389,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -40423,11 +40423,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 39,
-    "runs": 550,
+    "runs": 551,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of fundingpips-100k",
     "lastCloses": {
      "EURUSD": {
@@ -40784,7 +40784,7 @@
     "lastWorst": 97913.52939437081,
     "lastDayPnl": 92.38140460645081,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-10-22": 155.55058981473755,
      "2026-10-27": -302.0378887178909,
@@ -43354,19 +43354,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -43968,7 +43968,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -44002,11 +44002,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 23,
-    "runs": 550,
+    "runs": 551,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of the5ers-100k",
     "lastCloses": {
      "EURUSD": {
@@ -44352,7 +44352,7 @@
     "lastWorst": 97541.84874595076,
     "lastDayPnl": 99.38090707176889,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-10-28": -165.98888566836453,
      "2026-11-04": -624.4061552317135,
@@ -46722,19 +46722,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -47216,7 +47216,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -47250,11 +47250,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 23,
-    "runs": 550,
+    "runs": 551,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of cti-100k",
     "lastCloses": {
      "EURUSD": {
@@ -47600,7 +47600,7 @@
     "lastWorst": 97541.84874595076,
     "lastDayPnl": 99.38090707176889,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-10-28": -165.98888566836453,
      "2026-11-04": -624.4061552317135,
@@ -49970,19 +49970,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -50464,7 +50464,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -50498,11 +50498,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 39,
-    "runs": 550,
+    "runs": 551,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of fundednext-200k",
     "lastCloses": {
      "EURUSD": {
@@ -50859,7 +50859,7 @@
     "lastWorst": 195936.59718266097,
     "lastDayPnl": 185.28141304894234,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-10-22": 316.6515578371442,
      "2026-10-27": -678.770089758127,
@@ -53429,19 +53429,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -54043,7 +54043,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -54077,11 +54077,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 39,
-    "runs": 550,
+    "runs": 551,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of ftp-200k",
     "lastCloses": {
      "EURUSD": {
@@ -54438,7 +54438,7 @@
     "lastWorst": 196664.45947581806,
     "lastDayPnl": 139.35001266375184,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-10-22": 255.54739755278308,
      "2026-10-27": -537.4967643680384,
@@ -57008,19 +57008,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -57622,7 +57622,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -57656,11 +57656,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 23,
-    "runs": 550,
+    "runs": 551,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of lux-1m",
     "lastCloses": {
      "EURUSD": {
@@ -58006,7 +58006,7 @@
     "lastWorst": 985008.591532617,
     "lastDayPnl": 689.9675205737585,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-10-28": -999.0651797775148,
      "2026-11-04": -3765.8610780359672,
@@ -60376,19 +60376,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -60870,7 +60870,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -60904,11 +60904,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 9,
-    "runs": 163,
+    "runs": 164,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-02",
@@ -61247,7 +61247,7 @@
     "lastWorst": 198790.21493519025,
     "lastDayPnl": 32.15343783568824,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-11-20": -3024.4038266305915,
      "2026-11-25": 1349.954489826777,
@@ -62280,19 +62280,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -62669,7 +62669,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -62703,11 +62703,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 9,
-    "runs": 163,
+    "runs": 164,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-02",
@@ -63046,7 +63046,7 @@
     "lastWorst": 198790.21493519025,
     "lastDayPnl": 32.15343783568824,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-11-20": -3024.4038266305915,
      "2026-11-25": 1349.954489826777,
@@ -64079,19 +64079,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -64468,7 +64468,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -64502,11 +64502,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 5,
-    "runs": 163,
+    "runs": 164,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-02",
@@ -64845,7 +64845,7 @@
     "lastWorst": 196975.5961733694,
     "lastDayPnl": 0.0,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-11-20": -3024.4038266305915,
      "2026-12-03": 888.2920050634476
@@ -65823,19 +65823,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -66187,7 +66187,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -66221,11 +66221,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 9,
-    "runs": 163,
+    "runs": 164,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-02",
@@ -66564,7 +66564,7 @@
     "lastWorst": 99382.75155489799,
     "lastDayPnl": 16.07671891784412,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-11-20": -1495.2108805814162,
      "2026-11-25": 645.6277994823716,
@@ -67597,19 +67597,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -67986,7 +67986,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -68020,11 +68020,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 5,
-    "runs": 163,
+    "runs": 164,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-02",
@@ -68362,7 +68362,7 @@
     "lastWorst": 98504.78911941858,
     "lastDayPnl": 0.0,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-11-20": -1495.2108805814162,
      "2026-12-03": 444.1460025317238
@@ -69340,19 +69340,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -69704,7 +69704,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -69738,11 +69738,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 5,
-    "runs": 163,
+    "runs": 164,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-02",
@@ -70080,7 +70080,7 @@
     "lastWorst": 98504.78911941858,
     "lastDayPnl": 0.0,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-11-20": -1495.2108805814162,
      "2026-12-03": 444.1460025317238
@@ -71058,19 +71058,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -71422,7 +71422,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -71456,11 +71456,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 9,
-    "runs": 163,
+    "runs": 164,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-02",
@@ -71799,7 +71799,7 @@
     "lastWorst": 198790.21493519025,
     "lastDayPnl": 32.15343783568824,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-11-20": -3024.4038266305915,
      "2026-11-25": 1349.954489826777,
@@ -72832,19 +72832,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -73221,7 +73221,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -73255,11 +73255,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 9,
-    "runs": 163,
+    "runs": 164,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-02",
@@ -73598,7 +73598,7 @@
     "lastWorst": 199010.12377483948,
     "lastDayPnl": 25.930191802966874,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-11-20": -2412.7266482109208,
      "2026-11-25": 1056.490035516608,
@@ -74631,19 +74631,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
@@ -75020,7 +75020,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-03T13:38:35Z",
+    "lastRunAt": "2026-12-03T16:40:52Z",
     "lastProcessed": {
      "EURUSD": "2026-12-02",
      "GBPUSD": "2026-12-02",
@@ -75054,11 +75054,11 @@
      "ETHUSD": "2026-12-02"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1796299200,
-     "XAGUSD": 1796299200
+     "XAUUSD": 1796310000,
+     "XAGUSD": 1796310000
     },
     "nextId": 5,
-    "runs": 163,
+    "runs": 164,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-02",
@@ -75396,7 +75396,7 @@
     "lastWorst": 990892.8064546405,
     "lastDayPnl": 0.0,
     "pragueDay": "2026-12-04",
-    "lastHourlyBar": "2026-12-03 12:00 UTC",
+    "lastHourlyBar": "2026-12-03 15:00 UTC",
     "realizedByDate": {
      "2026-11-20": -9107.193545359534,
      "2026-12-03": 2664.876015190343
@@ -76374,19 +76374,19 @@
     },
     {
      "symbol": "JP225",
-     "date": "2026-12-03",
-     "close": 61609.8984375,
+     "date": "2026-12-02",
+     "close": 60632.73046875,
      "regime": "down",
-     "adx": 33.0,
-     "atrPct": 2.52,
-     "distEma20Atr": 0.92,
-     "chg5Pct": 7.15,
-     "chg20Pct": -0.93,
-     "ema20": 60180.0,
-     "ema50": 62077.0,
-     "rsi2": 97.5,
+     "adx": 34.9,
+     "atrPct": 2.62,
+     "distEma20Atr": 0.38,
+     "chg5Pct": 6.35,
+     "chg20Pct": -3.88,
+     "ema20": 60029.0,
+     "ema50": 62096.0,
+     "rsi2": 92.8,
      "aboveSma200": false,
-     "donchianHi": 63105.46875,
+     "donchianHi": 63615.3203125,
      "donchianLo": 56436.6484375
     },
     {
