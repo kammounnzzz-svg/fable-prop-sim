@@ -1,45 +1,45 @@
-run started 2026-12-03T22:44:27Z, finished 2026-12-03T22:44:52Z, ok=True
+run started 2026-12-04T01:46:23Z, finished 2026-12-04T01:46:48Z, ok=True
 
 ### fetch (exit 0)
-XAUUSD  1136 hourly bars, last 2026-12-03 21:00 UTC close 3758.800048828125
-XAGUSD  1132 hourly bars, last 2026-12-03 21:00 UTC close 46.1150016784668
-EURUSD   517 bars, last 2026-12-02 close 1.0858471393585205
-GBPUSD   517 bars, last 2026-12-02 close 1.3015241622924805
-AUDUSD   517 bars, last 2026-12-02 close 0.6622911095619202
-NZDUSD   517 bars, last 2026-12-02 close 0.5414976477622986
-USDJPY   517 bars, last 2026-12-02 close 160.7100067138672
-USDCAD   517 bars, last 2026-12-02 close 1.4273099899291992
-XAUUSD   504 bars, last 2026-12-03 close 3758.800048828125
+XAUUSD  1138 hourly bars, last 2026-12-04 00:00 UTC close 3765.89990234375
+XAGUSD  1134 hourly bars, last 2026-12-04 00:00 UTC close 46.060001373291016
+EURUSD   517 bars, last 2026-12-03 close 1.0844104290008545
+GBPUSD   517 bars, last 2026-12-03 close 1.3017274141311646
+AUDUSD   517 bars, last 2026-12-03 close 0.6635801792144775
+NZDUSD   517 bars, last 2026-12-03 close 0.5430915951728821
+USDJPY   517 bars, last 2026-12-03 close 160.5780029296875
+USDCAD   517 bars, last 2026-12-03 close 1.4232399463653564
+XAUUSD   503 bars, last 2026-12-02 close 3679.5
 US500    501 bars, last 2026-12-03 close 7405.97998046875
 US100    501 bars, last 2026-12-03 close 27610.9921875
 US30     501 bars, last 2026-12-03 close 51156.87109375
-GER40    507 bars, last 2026-12-03 close 25812.6796875
-UK100    507 bars, last 2026-12-03 close 10926.51953125
-EU50     500 bars, last 2026-12-03 close 6221.009765625
-JP225    485 bars, last 2026-12-02 close 60632.73046875
-AUS200   507 bars, last 2026-12-02 close 9066.099609375
+GER40    506 bars, last 2026-12-02 close 25801.240234375
+UK100    506 bars, last 2026-12-02 close 10924.099609375
+EU50     499 bars, last 2026-12-02 close 6210.58984375
+JP225    484 bars, last 2026-12-02 close 60632.73046875
+AUS200   506 bars, last 2026-12-02 close 9066.099609375
 USOIL    503 bars, last 2026-12-02 close 86.98999786376953
 UKOIL    503 bars, last 2026-12-02 close 95.33000183105469
-XAGUSD   504 bars, last 2026-12-03 close 46.1150016784668
-NVDA     501 bars, last 2026-12-03 close 150.57000732421875
-AAPL     501 bars, last 2026-12-03 close 346.8500061035156
-MSFT     501 bars, last 2026-12-03 close 467.1099853515625
-AMZN     501 bars, last 2026-12-03 close 258.7799987792969
-TSLA     501 bars, last 2026-12-03 close 424.760009765625
-GOOGL    501 bars, last 2026-12-03 close 291.7099914550781
-META     501 bars, last 2026-12-03 close 627.510009765625
-AVGO     501 bars, last 2026-12-03 close 344.0799865722656
-JPM      501 bars, last 2026-12-03 close 320.9100036621094
-NFLX     501 bars, last 2026-12-03 close 59.779998779296875
-LLY      501 bars, last 2026-12-03 close 1390.949951171875
-COST     501 bars, last 2026-12-03 close 1095.260009765625
-BTCUSD   730 bars, last 2026-12-02 close 58867.9921875
-ETHUSD   730 bars, last 2026-12-02 close 1645.016357421875
+XAGUSD   503 bars, last 2026-12-02 close 44.23699951171875
+NVDA     500 bars, last 2026-12-02 close 151.72000122070312
+AAPL     500 bars, last 2026-12-02 close 350.95001220703125
+MSFT     500 bars, last 2026-12-02 close 476.5400085449219
+AMZN     500 bars, last 2026-12-02 close 262.4700012207031
+TSLA     500 bars, last 2026-12-02 close 424.5899963378906
+GOOGL    500 bars, last 2026-12-02 close 291.6300048828125
+META     500 bars, last 2026-12-02 close 646.2999877929688
+AVGO     500 bars, last 2026-12-02 close 340.3599853515625
+JPM      500 bars, last 2026-12-02 close 325.1000061035156
+NFLX     500 bars, last 2026-12-02 close 60.20000076293945
+LLY      500 bars, last 2026-12-02 close 1410.550048828125
+COST     500 bars, last 2026-12-02 close 1090.2900390625
+BTCUSD   729 bars, last 2026-12-02 close 58867.9921875
+ETHUSD   729 bars, last 2026-12-02 close 1645.016357421875
 saved /home/runner/work/fable-prop-sim/fable-prop-sim/bars/all.json (32 ok, 0 failed)
 
 
 ### portfolio-run (exit 0)
-ftmo-200k        FTMO 2-Step Swing                FTMO Challenge         bal     201273 eq     200859 (+0.43%) day     -414 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+ftmo-200k        FTMO 2-Step Swing                FTMO Challenge         bal     201273 eq     200859 (+0.43%) day     -414 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-23 open T18 long 17 sh LLY at 1345.45, stop 1218.17, risk 2164 USD (dip)
     EVENT 2026-11-25 close T18 long LLY closed at 1404.65 (mean reached (close back through the 5-day average)): +997.79 USD, +0.46R
     EVENT 2026-11-25 order O19 queued: long COST at next open, stop 57.46 away (dip, score 89, risk 2250 USD)
@@ -47,7 +47,7 @@ ftmo-200k        FTMO 2-Step Swing                FTMO Challenge         bal    
     EVENT 2026-11-30 close T20 long COST closed at 1095.78 (mean reached (close back through the 5-day average)): +348.72 USD, +0.16R
     EVENT 2026-12-01 order O21 queued: long MSFT at next open, stop 47.97 away (dip, score 93, risk 2250 USD)
     EVENT 2026-12-02 open T22 long 46 sh MSFT at 476.02, stop 428.05, risk 2207 USD (dip)
-brightfunded-200k BrightFunded Classic 2-Step      BrightFunded Challenge bal     201273 eq     200859 (+0.43%) day     -414 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+brightfunded-200k BrightFunded Classic 2-Step      BrightFunded Challenge bal     201273 eq     200859 (+0.43%) day     -414 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-23 open T18 long 17 sh LLY at 1345.45, stop 1218.17, risk 2164 USD (dip)
     EVENT 2026-11-25 close T18 long LLY closed at 1404.65 (mean reached (close back through the 5-day average)): +997.79 USD, +0.46R
     EVENT 2026-11-25 order O19 queued: long COST at next open, stop 57.46 away (dip, score 89, risk 2250 USD)
@@ -55,7 +55,7 @@ brightfunded-200k BrightFunded Classic 2-Step      BrightFunded Challenge bal   
     EVENT 2026-11-30 close T20 long COST closed at 1095.78 (mean reached (close back through the 5-day average)): +348.72 USD, +0.16R
     EVENT 2026-12-01 order O21 queued: long MSFT at next open, stop 47.97 away (dip, score 93, risk 2250 USD)
     EVENT 2026-12-02 open T22 long 46 sh MSFT at 476.02, stop 428.05, risk 2207 USD (dip)
-fintokei-200k    Fintokei ProTrader Swing         Fintokei Challenge     bal     194185 eq     194185 (-2.91%) day       +0 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+fintokei-200k    Fintokei ProTrader Swing         Fintokei Challenge     bal     194185 eq     194185 (-2.91%) day       +0 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-06 close T8 long JP225 closed at 57943 (stop): -2256.86 USD, -1.00R
     EVENT 2026-11-16 order O9 queued: long US500 at next open, stop 335.7 away (dip, score 90, risk 1508 USD)
     EVENT 2026-11-17 open T10 long $4.4/pt US500 at 7411.3, stop 7075.6, risk 1477 USD (dip)
@@ -63,7 +63,7 @@ fintokei-200k    Fintokei ProTrader Swing         Fintokei Challenge     bal    
     EVENT 2026-11-27 order O11 queued: long JP225 at next open, stop 5028 away (turn of month, score 55, risk 1508 USD)
     EVENT 2026-11-30 open T12 long $47.7/pt JP225 at 59294, stop 54265, risk 1506 USD (turn of month)
     EVENT 2026-12-03 close T12 long JP225 closed at 60829 (turn-of-month window over (3 sessions held)): +446.02 USD, +0.30R
-fundingpips-100k FundingPips 2-Step Standard + Sw FundingPips Challenge  bal     100590 eq     100383 (+0.38%) day     -207 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+fundingpips-100k FundingPips 2-Step Standard + Sw FundingPips Challenge  bal     100590 eq     100383 (+0.38%) day     -207 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-23 open T18 long 8 sh LLY at 1345.45, stop 1218.17, risk 1018 USD (dip)
     EVENT 2026-11-25 close T18 long LLY closed at 1404.65 (mean reached (close back through the 5-day average)): +469.55 USD, +0.46R
     EVENT 2026-11-25 order O19 queued: long COST at next open, stop 57.46 away (dip, score 89, risk 1125 USD)
@@ -71,7 +71,7 @@ fundingpips-100k FundingPips 2-Step Standard + Sw FundingPips Challenge  bal    
     EVENT 2026-11-30 close T20 long COST closed at 1095.78 (mean reached (close back through the 5-day average)): +169.89 USD, +0.16R
     EVENT 2026-12-01 order O21 queued: long MSFT at next open, stop 47.97 away (dip, score 93, risk 1125 USD)
     EVENT 2026-12-02 open T22 long 23 sh MSFT at 476.02, stop 428.05, risk 1103 USD (dip)
-the5ers-100k     The5ers High Stakes (New)        The5ers Challenge      bal      97091 eq      97091 (-2.91%) day       +0 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+the5ers-100k     The5ers High Stakes (New)        The5ers Challenge      bal      97091 eq      97091 (-2.91%) day       +0 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-06 close T8 long JP225 closed at 57943 (stop): -1128.43 USD, -1.00R
     EVENT 2026-11-16 order O9 queued: long US500 at next open, stop 335.7 away (dip, score 90, risk 754 USD)
     EVENT 2026-11-17 open T10 long $2.2/pt US500 at 7411.3, stop 7075.6, risk 739 USD (dip)
@@ -79,7 +79,7 @@ the5ers-100k     The5ers High Stakes (New)        The5ers Challenge      bal    
     EVENT 2026-11-27 order O11 queued: long JP225 at next open, stop 5028 away (turn of month, score 55, risk 754 USD)
     EVENT 2026-11-30 open T12 long $23.8/pt JP225 at 59294, stop 54265, risk 751 USD (turn of month)
     EVENT 2026-12-03 close T12 long JP225 closed at 60829 (turn-of-month window over (3 sessions held)): +222.54 USD, +0.30R
-cti-100k         City Traders Imperium 2-Step     City Traders Imperium  bal      97091 eq      97091 (-2.91%) day       +0 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+cti-100k         City Traders Imperium 2-Step     City Traders Imperium  bal      97091 eq      97091 (-2.91%) day       +0 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-06 close T8 long JP225 closed at 57943 (stop): -1128.43 USD, -1.00R
     EVENT 2026-11-16 order O9 queued: long US500 at next open, stop 335.7 away (dip, score 90, risk 754 USD)
     EVENT 2026-11-17 open T10 long $2.2/pt US500 at 7411.3, stop 7075.6, risk 739 USD (dip)
@@ -87,7 +87,7 @@ cti-100k         City Traders Imperium 2-Step     City Traders Imperium  bal    
     EVENT 2026-11-27 order O11 queued: long JP225 at next open, stop 5028 away (turn of month, score 55, risk 754 USD)
     EVENT 2026-11-30 open T12 long $23.8/pt JP225 at 59294, stop 54265, risk 751 USD (turn of month)
     EVENT 2026-12-03 close T12 long JP225 closed at 60829 (turn-of-month window over (3 sessions held)): +222.54 USD, +0.30R
-fundednext-200k  FundedNext Stellar 2-Step (manua FundedNext Challenge   bal     201273 eq     200859 (+0.43%) day     -414 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+fundednext-200k  FundedNext Stellar 2-Step (manua FundedNext Challenge   bal     201273 eq     200859 (+0.43%) day     -414 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-23 open T18 long 17 sh LLY at 1345.45, stop 1218.17, risk 2164 USD (dip)
     EVENT 2026-11-25 close T18 long LLY closed at 1404.65 (mean reached (close back through the 5-day average)): +997.79 USD, +0.46R
     EVENT 2026-11-25 order O19 queued: long COST at next open, stop 57.46 away (dip, score 89, risk 2250 USD)
@@ -95,7 +95,7 @@ fundednext-200k  FundedNext Stellar 2-Step (manua FundedNext Challenge   bal    
     EVENT 2026-11-30 close T20 long COST closed at 1095.78 (mean reached (close back through the 5-day average)): +348.72 USD, +0.16R
     EVENT 2026-12-01 order O21 queued: long MSFT at next open, stop 47.97 away (dip, score 93, risk 2250 USD)
     EVENT 2026-12-02 open T22 long 46 sh MSFT at 476.02, stop 428.05, risk 2207 USD (dip)
-ftp-200k         Funded Trading Plus 2-Step Class Funded Trading Plus Ch bal     196198 eq     195865 (-2.07%) day     -333 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+ftp-200k         Funded Trading Plus 2-Step Class Funded Trading Plus Ch bal     196198 eq     195865 (-2.07%) day     -333 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-23 open T20 long 14 sh LLY at 1345.45, stop 1218.17, risk 1782 USD (dip)
     EVENT 2026-11-25 close T20 long LLY closed at 1404.65 (mean reached (close back through the 5-day average)): +821.71 USD, +0.46R
     EVENT 2026-11-25 order O21 queued: long COST at next open, stop 57.46 away (dip, score 89, risk 1800 USD)
@@ -103,7 +103,7 @@ ftp-200k         Funded Trading Plus 2-Step Class Funded Trading Plus Ch bal    
     EVENT 2026-11-30 close T22 long COST closed at 1095.78 (mean reached (close back through the 5-day average)): +277.20 USD, +0.16R
     EVENT 2026-12-01 order O23 queued: long MSFT at next open, stop 47.97 away (dip, score 93, risk 1800 USD)
     EVENT 2026-12-02 open T24 long 37 sh MSFT at 476.02, stop 428.05, risk 1775 USD (dip)
-lux-1m           Lux Trading Firm 1-Step Classic  Lux Trading Firm Evalu bal     978895 eq     978895 (-2.11%) day     +986 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+lux-1m           Lux Trading Firm 1-Step Classic  Lux Trading Firm Evalu bal     978895 eq     978895 (-2.11%) day     +986 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-20 close T11 long US500 closed at 7075.3 (stop): -4553.60 USD, -1.01R
     EVENT 2026-11-27 order O13 queued: long JP225 at next open, stop 5028 away (turn of month, score 55, risk 4522 USD)
     EVENT 2026-11-27 order O14 queued: long GER40 at next open, stop 1233.7 away (turn of month, score 55, risk 4522 USD)
@@ -111,7 +111,7 @@ lux-1m           Lux Trading Firm 1-Step Classic  Lux Trading Firm Evalu bal    
     EVENT 2026-11-30 open T16 long $3.3/pt GER40 at 25592.5, stop 24358.8, risk 4467 USD (turn of month)
     EVENT 2026-12-03 close T15 long JP225 closed at 60829 (turn-of-month window over (3 sessions held)): +1338.98 USD, +0.30R
     EVENT 2026-12-03 close T16 long GER40 closed at 25881.4 (turn-of-month window over (3 sessions held)): +985.81 USD, +0.22R
-ftmo-200k-funded FTMO 2-Step Swing                FTMO funded account    bal     196516 eq     196310 (-1.85%) day      +32 | pos 1 ord 1 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+ftmo-200k-funded FTMO 2-Step Swing                FTMO funded account    bal     196516 eq     196310 (-1.85%) day      +32 | pos 1 ord 1 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-30 open T35 long $35.6/pt JP225 at 59294, stop 54265, risk 1124 USD (turn of month)
     EVENT 2026-11-30 open T36 long $0.8/pt GER40 at 25592.5, stop 24358.8, risk 1083 USD (turn of month)
     EVENT 2026-11-30 close T34 long COST closed at 1095.78 (mean reached (close back through the 5-day average)): +169.89 USD, +0.16R
@@ -120,7 +120,7 @@ ftmo-200k-funded FTMO 2-Step Swing                FTMO funded account    bal    
     EVENT 2026-12-03 close T35 long JP225 closed at 60829 (turn-of-month window over (3 sessions held)): +332.88 USD, +0.30R
     EVENT 2026-12-03 close T36 long GER40 closed at 25881.4 (turn-of-month window over (3 sessions held)): +238.98 USD, +0.22R
     EVENT 2026-12-03 order O39 queued: long AAPL at next open, stop 22.76 away (dip, score 94, risk 1125 USD)
-brightfunded-200k-funded BrightFunded Classic 2-Step      BrightFunded funded ac bal     196516 eq     196310 (-1.85%) day      +32 | pos 1 ord 1 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+brightfunded-200k-funded BrightFunded Classic 2-Step      BrightFunded funded ac bal     196516 eq     196310 (-1.85%) day      +32 | pos 1 ord 1 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-30 open T35 long $35.6/pt JP225 at 59294, stop 54265, risk 1124 USD (turn of month)
     EVENT 2026-11-30 open T36 long $0.8/pt GER40 at 25592.5, stop 24358.8, risk 1083 USD (turn of month)
     EVENT 2026-11-30 close T34 long COST closed at 1095.78 (mean reached (close back through the 5-day average)): +169.89 USD, +0.16R
@@ -129,7 +129,7 @@ brightfunded-200k-funded BrightFunded Classic 2-Step      BrightFunded funded ac
     EVENT 2026-12-03 close T35 long JP225 closed at 60829 (turn-of-month window over (3 sessions held)): +332.88 USD, +0.30R
     EVENT 2026-12-03 close T36 long GER40 closed at 25881.4 (turn-of-month window over (3 sessions held)): +238.98 USD, +0.22R
     EVENT 2026-12-03 order O39 queued: long AAPL at next open, stop 22.76 away (dip, score 94, risk 1125 USD)
-fintokei-200k-funded Fintokei ProTrader Swing         Fintokei funded accoun bal     195453 eq     195453 (-2.27%) day     +188 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+fintokei-200k-funded Fintokei ProTrader Swing         Fintokei funded accoun bal     195453 eq     195453 (-2.27%) day     +188 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-27 order O18 queued: long GER40 at next open, stop 1233.7 away (turn of month, score 55, risk 754 USD)
     EVENT 2026-11-27 order O19 queued: long US500 at next open, stop 455.5 away (turn of month, score 55, risk 754 USD)
     EVENT 2026-11-30 open T20 long $23.8/pt JP225 at 59294, stop 54265, risk 751 USD (turn of month)
@@ -138,7 +138,7 @@ fintokei-200k-funded Fintokei ProTrader Swing         Fintokei funded accoun bal
     EVENT 2026-12-03 close T20 long JP225 closed at 60829 (turn-of-month window over (3 sessions held)): +222.54 USD, +0.30R
     EVENT 2026-12-03 close T21 long GER40 closed at 25881.4 (turn-of-month window over (3 sessions held)): +149.37 USD, +0.22R
     EVENT 2026-12-03 close T22 long US500 closed at 7356.5 (turn-of-month window over (3 sessions held)): +38.29 USD, +0.05R
-fundingpips-100k-funded FundingPips 2-Step Standard + Sw FundingPips funded acc bal      98203 eq      98105 (-1.90%) day      +21 | pos 1 ord 1 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+fundingpips-100k-funded FundingPips 2-Step Standard + Sw FundingPips funded acc bal      98203 eq      98105 (-1.90%) day      +21 | pos 1 ord 1 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-30 open T35 long $17.8/pt JP225 at 59294, stop 54265, risk 562 USD (turn of month)
     EVENT 2026-11-30 open T36 long $0.4/pt GER40 at 25592.5, stop 24358.8, risk 541 USD (turn of month)
     EVENT 2026-11-30 close T34 long COST closed at 1095.78 (mean reached (close back through the 5-day average)): +80.48 USD, +0.16R
@@ -147,7 +147,7 @@ fundingpips-100k-funded FundingPips 2-Step Standard + Sw FundingPips funded acc 
     EVENT 2026-12-03 close T35 long JP225 closed at 60829 (turn-of-month window over (3 sessions held)): +166.44 USD, +0.30R
     EVENT 2026-12-03 close T36 long GER40 closed at 25881.4 (turn-of-month window over (3 sessions held)): +119.49 USD, +0.22R
     EVENT 2026-12-03 order O39 queued: long AAPL at next open, stop 22.76 away (dip, score 94, risk 562 USD)
-the5ers-100k-funded The5ers High Stakes (New)        The5ers funded account bal      97736 eq      97736 (-2.26%) day      +79 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+the5ers-100k-funded The5ers High Stakes (New)        The5ers funded account bal      97736 eq      97736 (-2.26%) day      +79 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-27 order O18 queued: long GER40 at next open, stop 1233.7 away (turn of month, score 55, risk 377 USD)
     EVENT 2026-11-27 order O19 queued: long US500 at next open, stop 455.5 away (turn of month, score 55, risk 377 USD)
     EVENT 2026-11-30 open T20 long $11.9/pt JP225 at 59294, stop 54265, risk 376 USD (turn of month)
@@ -156,7 +156,7 @@ the5ers-100k-funded The5ers High Stakes (New)        The5ers funded account bal 
     EVENT 2026-12-03 close T20 long JP225 closed at 60829 (turn-of-month window over (3 sessions held)): +111.27 USD, +0.30R
     EVENT 2026-12-03 close T21 long GER40 closed at 25881.4 (turn-of-month window over (3 sessions held)): +59.75 USD, +0.22R
     EVENT 2026-12-03 close T22 long US500 closed at 7356.5 (turn-of-month window over (3 sessions held)): +19.15 USD, +0.05R
-cti-100k-funded  City Traders Imperium 2-Step     City Traders Imperium  bal      97736 eq      97736 (-2.26%) day      +79 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+cti-100k-funded  City Traders Imperium 2-Step     City Traders Imperium  bal      97736 eq      97736 (-2.26%) day      +79 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-27 order O18 queued: long GER40 at next open, stop 1233.7 away (turn of month, score 55, risk 377 USD)
     EVENT 2026-11-27 order O19 queued: long US500 at next open, stop 455.5 away (turn of month, score 55, risk 377 USD)
     EVENT 2026-11-30 open T20 long $11.9/pt JP225 at 59294, stop 54265, risk 376 USD (turn of month)
@@ -165,7 +165,7 @@ cti-100k-funded  City Traders Imperium 2-Step     City Traders Imperium  bal    
     EVENT 2026-12-03 close T20 long JP225 closed at 60829 (turn-of-month window over (3 sessions held)): +111.27 USD, +0.30R
     EVENT 2026-12-03 close T21 long GER40 closed at 25881.4 (turn-of-month window over (3 sessions held)): +59.75 USD, +0.22R
     EVENT 2026-12-03 close T22 long US500 closed at 7356.5 (turn-of-month window over (3 sessions held)): +19.15 USD, +0.05R
-fundednext-200k-funded FundedNext Stellar 2-Step (manua FundedNext funded acco bal     196516 eq     196310 (-1.85%) day      +32 | pos 1 ord 1 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+fundednext-200k-funded FundedNext Stellar 2-Step (manua FundedNext funded acco bal     196516 eq     196310 (-1.85%) day      +32 | pos 1 ord 1 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-30 open T35 long $35.6/pt JP225 at 59294, stop 54265, risk 1124 USD (turn of month)
     EVENT 2026-11-30 open T36 long $0.8/pt GER40 at 25592.5, stop 24358.8, risk 1083 USD (turn of month)
     EVENT 2026-11-30 close T34 long COST closed at 1095.78 (mean reached (close back through the 5-day average)): +169.89 USD, +0.16R
@@ -174,7 +174,7 @@ fundednext-200k-funded FundedNext Stellar 2-Step (manua FundedNext funded acco b
     EVENT 2026-12-03 close T35 long JP225 closed at 60829 (turn-of-month window over (3 sessions held)): +332.88 USD, +0.30R
     EVENT 2026-12-03 close T36 long GER40 closed at 25881.4 (turn-of-month window over (3 sessions held)): +238.98 USD, +0.22R
     EVENT 2026-12-03 order O39 queued: long AAPL at next open, stop 22.76 away (dip, score 94, risk 1125 USD)
-ftp-200k-funded  Funded Trading Plus 2-Step Class Funded Trading Plus fu bal     197116 eq     196954 (-1.52%) day      +17 | pos 1 ord 1 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+ftp-200k-funded  Funded Trading Plus 2-Step Class Funded Trading Plus fu bal     197116 eq     196954 (-1.52%) day      +17 | pos 1 ord 1 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-30 open T35 long $28.5/pt JP225 at 59294, stop 54265, risk 900 USD (turn of month)
     EVENT 2026-11-30 open T36 long $0.6/pt GER40 at 25592.5, stop 24358.8, risk 812 USD (turn of month)
     EVENT 2026-11-30 close T34 long COST closed at 1095.78 (mean reached (close back through the 5-day average)): +134.13 USD, +0.16R
@@ -183,7 +183,7 @@ ftp-200k-funded  Funded Trading Plus 2-Step Class Funded Trading Plus fu bal    
     EVENT 2026-12-03 close T35 long JP225 closed at 60829 (turn-of-month window over (3 sessions held)): +266.49 USD, +0.30R
     EVENT 2026-12-03 close T36 long GER40 closed at 25881.4 (turn-of-month window over (3 sessions held)): +179.24 USD, +0.22R
     EVENT 2026-12-03 order O39 queued: long AAPL at next open, stop 22.76 away (dip, score 94, risk 900 USD)
-lux-1m-funded    Lux Trading Firm 1-Step Classic  Lux Trading Firm funde bal     986302 eq     986302 (-1.37%) day     +595 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+lux-1m-funded    Lux Trading Firm 1-Step Classic  Lux Trading Firm funde bal     986302 eq     986302 (-1.37%) day     +595 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-27 order O18 queued: long GER40 at next open, stop 1233.7 away (turn of month, score 55, risk 2261 USD)
     EVENT 2026-11-27 order O19 queued: long US500 at next open, stop 455.5 away (turn of month, score 55, risk 2261 USD)
     EVENT 2026-11-30 open T20 long $71.6/pt JP225 at 59294, stop 54265, risk 2260 USD (turn of month)
@@ -192,7 +192,7 @@ lux-1m-funded    Lux Trading Firm 1-Step Classic  Lux Trading Firm funde bal    
     EVENT 2026-12-03 close T20 long JP225 closed at 60829 (turn-of-month window over (3 sessions held)): +669.49 USD, +0.30R
     EVENT 2026-12-03 close T21 long GER40 closed at 25881.4 (turn-of-month window over (3 sessions held)): +477.97 USD, +0.22R
     EVENT 2026-12-03 close T22 long US500 closed at 7356.5 (turn-of-month window over (3 sessions held)): +117.28 USD, +0.05R
-ftmo-200k-fast   FTMO 2-Step Swing                FTMO Challenge         bal     198790 eq     198233 (-0.88%) day     -558 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+ftmo-200k-fast   FTMO 2-Step Swing                FTMO Challenge         bal     198790 eq     198233 (-0.88%) day     -558 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-23 open T4 long 23 sh LLY at 1345.45, stop 1218.17, risk 2927 USD (dip)
     EVENT 2026-11-25 close T4 long LLY closed at 1404.65 (mean reached (close back through the 5-day average)): +1349.95 USD, +0.46R
     EVENT 2026-11-25 order O5 queued: long COST at next open, stop 57.46 away (dip, score 89, risk 3000 USD)
@@ -200,7 +200,7 @@ ftmo-200k-fast   FTMO 2-Step Swing                FTMO Challenge         bal    
     EVENT 2026-11-30 close T6 long COST closed at 1095.78 (mean reached (close back through the 5-day average)): +464.97 USD, +0.16R
     EVENT 2026-12-01 order O7 queued: long MSFT at next open, stop 47.97 away (dip, score 93, risk 3000 USD)
     EVENT 2026-12-02 open T8 long 62 sh MSFT at 476.02, stop 428.05, risk 2974 USD (dip)
-brightfunded-200k-fast BrightFunded Classic 2-Step      BrightFunded Challenge bal     198790 eq     198233 (-0.88%) day     -558 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+brightfunded-200k-fast BrightFunded Classic 2-Step      BrightFunded Challenge bal     198790 eq     198233 (-0.88%) day     -558 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-23 open T4 long 23 sh LLY at 1345.45, stop 1218.17, risk 2927 USD (dip)
     EVENT 2026-11-25 close T4 long LLY closed at 1404.65 (mean reached (close back through the 5-day average)): +1349.95 USD, +0.46R
     EVENT 2026-11-25 order O5 queued: long COST at next open, stop 57.46 away (dip, score 89, risk 3000 USD)
@@ -208,14 +208,14 @@ brightfunded-200k-fast BrightFunded Classic 2-Step      BrightFunded Challenge b
     EVENT 2026-11-30 close T6 long COST closed at 1095.78 (mean reached (close back through the 5-day average)): +464.97 USD, +0.16R
     EVENT 2026-12-01 order O7 queued: long MSFT at next open, stop 47.97 away (dip, score 93, risk 3000 USD)
     EVENT 2026-12-02 open T8 long 62 sh MSFT at 476.02, stop 428.05, risk 2974 USD (dip)
-fintokei-200k-fast Fintokei ProTrader Swing         Fintokei Challenge     bal     197864 eq     197864 (-1.07%) day       +0 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+fintokei-200k-fast Fintokei ProTrader Swing         Fintokei Challenge     bal     197864 eq     197864 (-1.07%) day       +0 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-16 order O1 queued: long US500 at next open, stop 335.7 away (dip, score 90, risk 3000 USD)
     EVENT 2026-11-17 open T2 long $8.9/pt US500 at 7411.3, stop 7075.6, risk 2988 USD (dip)
     EVENT 2026-11-20 close T2 long US500 closed at 7075.3 (stop): -3024.40 USD, -1.01R
     EVENT 2026-11-27 order O3 queued: long JP225 at next open, stop 5028 away (turn of month, score 55, risk 3000 USD)
     EVENT 2026-11-30 open T4 long $95.0/pt JP225 at 59294, stop 54265, risk 2999 USD (turn of month)
     EVENT 2026-12-03 close T4 long JP225 closed at 60829 (turn-of-month window over (3 sessions held)): +888.29 USD, +0.30R
-fundingpips-100k-fast FundingPips 2-Step Standard + Sw FundingPips Challenge  bal      99383 eq      99104 (-0.90%) day     -279 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+fundingpips-100k-fast FundingPips 2-Step Standard + Sw FundingPips Challenge  bal      99383 eq      99104 (-0.90%) day     -279 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-23 open T4 long 11 sh LLY at 1345.45, stop 1218.17, risk 1400 USD (dip)
     EVENT 2026-11-25 close T4 long LLY closed at 1404.65 (mean reached (close back through the 5-day average)): +645.63 USD, +0.46R
     EVENT 2026-11-25 order O5 queued: long COST at next open, stop 57.46 away (dip, score 89, risk 1500 USD)
@@ -223,21 +223,21 @@ fundingpips-100k-fast FundingPips 2-Step Standard + Sw FundingPips Challenge  ba
     EVENT 2026-11-30 close T6 long COST closed at 1095.78 (mean reached (close back through the 5-day average)): +232.48 USD, +0.16R
     EVENT 2026-12-01 order O7 queued: long MSFT at next open, stop 47.97 away (dip, score 93, risk 1500 USD)
     EVENT 2026-12-02 open T8 long 31 sh MSFT at 476.02, stop 428.05, risk 1487 USD (dip)
-the5ers-100k-fast The5ers High Stakes (New)        The5ers Challenge      bal      98949 eq      98949 (-1.05%) day       +0 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+the5ers-100k-fast The5ers High Stakes (New)        The5ers Challenge      bal      98949 eq      98949 (-1.05%) day       +0 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-16 order O1 queued: long US500 at next open, stop 335.7 away (dip, score 90, risk 1500 USD)
     EVENT 2026-11-17 open T2 long $4.4/pt US500 at 7411.3, stop 7075.6, risk 1477 USD (dip)
     EVENT 2026-11-20 close T2 long US500 closed at 7075.3 (stop): -1495.21 USD, -1.01R
     EVENT 2026-11-27 order O3 queued: long JP225 at next open, stop 5028 away (turn of month, score 55, risk 1500 USD)
     EVENT 2026-11-30 open T4 long $47.5/pt JP225 at 59294, stop 54265, risk 1500 USD (turn of month)
     EVENT 2026-12-03 close T4 long JP225 closed at 60829 (turn-of-month window over (3 sessions held)): +444.15 USD, +0.30R
-cti-100k-fast    City Traders Imperium 2-Step     City Traders Imperium  bal      98949 eq      98949 (-1.05%) day       +0 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+cti-100k-fast    City Traders Imperium 2-Step     City Traders Imperium  bal      98949 eq      98949 (-1.05%) day       +0 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-16 order O1 queued: long US500 at next open, stop 335.7 away (dip, score 90, risk 1500 USD)
     EVENT 2026-11-17 open T2 long $4.4/pt US500 at 7411.3, stop 7075.6, risk 1477 USD (dip)
     EVENT 2026-11-20 close T2 long US500 closed at 7075.3 (stop): -1495.21 USD, -1.01R
     EVENT 2026-11-27 order O3 queued: long JP225 at next open, stop 5028 away (turn of month, score 55, risk 1500 USD)
     EVENT 2026-11-30 open T4 long $47.5/pt JP225 at 59294, stop 54265, risk 1500 USD (turn of month)
     EVENT 2026-12-03 close T4 long JP225 closed at 60829 (turn-of-month window over (3 sessions held)): +444.15 USD, +0.30R
-fundednext-200k-fast FundedNext Stellar 2-Step (manua FundedNext Challenge   bal     198790 eq     198233 (-0.88%) day     -558 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+fundednext-200k-fast FundedNext Stellar 2-Step (manua FundedNext Challenge   bal     198790 eq     198233 (-0.88%) day     -558 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-23 open T4 long 23 sh LLY at 1345.45, stop 1218.17, risk 2927 USD (dip)
     EVENT 2026-11-25 close T4 long LLY closed at 1404.65 (mean reached (close back through the 5-day average)): +1349.95 USD, +0.46R
     EVENT 2026-11-25 order O5 queued: long COST at next open, stop 57.46 away (dip, score 89, risk 3000 USD)
@@ -245,7 +245,7 @@ fundednext-200k-fast FundedNext Stellar 2-Step (manua FundedNext Challenge   bal
     EVENT 2026-11-30 close T6 long COST closed at 1095.78 (mean reached (close back through the 5-day average)): +464.97 USD, +0.16R
     EVENT 2026-12-01 order O7 queued: long MSFT at next open, stop 47.97 away (dip, score 93, risk 3000 USD)
     EVENT 2026-12-02 open T8 long 62 sh MSFT at 476.02, stop 428.05, risk 2974 USD (dip)
-ftp-200k-fast    Funded Trading Plus 2-Step Class Funded Trading Plus Ch bal     199010 eq     198560 (-0.72%) day     -450 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+ftp-200k-fast    Funded Trading Plus 2-Step Class Funded Trading Plus Ch bal     199010 eq     198560 (-0.72%) day     -450 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-23 open T4 long 18 sh LLY at 1345.45, stop 1218.17, risk 2291 USD (dip)
     EVENT 2026-11-25 close T4 long LLY closed at 1404.65 (mean reached (close back through the 5-day average)): +1056.49 USD, +0.46R
     EVENT 2026-11-25 order O5 queued: long COST at next open, stop 57.46 away (dip, score 89, risk 2400 USD)
@@ -253,7 +253,7 @@ ftp-200k-fast    Funded Trading Plus 2-Step Class Funded Trading Plus Ch bal    
     EVENT 2026-11-30 close T6 long COST closed at 1095.78 (mean reached (close back through the 5-day average)): +366.61 USD, +0.16R
     EVENT 2026-12-01 order O7 queued: long MSFT at next open, stop 47.97 away (dip, score 93, risk 2400 USD)
     EVENT 2026-12-02 open T8 long 50 sh MSFT at 476.02, stop 428.05, risk 2399 USD (dip)
-lux-1m-fast      Lux Trading Firm 1-Step Classic  Lux Trading Firm Evalu bal     993558 eq     993558 (-0.64%) day       +0 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-03 21:00 UTC
+lux-1m-fast      Lux Trading Firm 1-Step Classic  Lux Trading Firm Evalu bal     993558 eq     993558 (-0.64%) day       +0 | pos 0 ord 0 | 1 date(s), hourly to 2026-12-04 00:00 UTC
     EVENT 2026-11-16 order O1 queued: long US500 at next open, stop 335.7 away (dip, score 90, risk 9000 USD)
     EVENT 2026-11-17 open T2 long $26.8/pt US500 at 7411.3, stop 7075.6, risk 8997 USD (dip)
     EVENT 2026-11-20 close T2 long US500 closed at 7075.3 (stop): -9107.19 USD, -1.01R
@@ -317,4 +317,4 @@ exported focus account ftmo-200k plus portfolio (challenge: 16 accounts, 3400000
 track A: 16 accounts, strategy P&L -44288.83 (-1.30%), 16 closed signals, win rate 56.2, avg R -0.12, max drawdown -1.88%, self-check: ok
 track B: 16 accounts, strategy P&L -59812.99 (-1.76%), 20 closed signals, win rate 55.0, avg R -0.15, max drawdown -2.11%, self-check: ok
 track C: 16 accounts, strategy P&L -28272.43 (-0.83%), 4 closed signals, win rate 75.0, avg R -0.02, max drawdown -1.30%, self-check: ok
-wrote /home/runner/work/fable-prop-sim/fable-prop-sim/out/tracks.json (231 rows, 88129 bytes)
+wrote /home/runner/work/fable-prop-sim/fable-prop-sim/out/tracks.json (234 rows, 88877 bytes)
