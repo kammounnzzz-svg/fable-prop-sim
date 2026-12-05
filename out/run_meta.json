@@ -1,6 +1,6 @@
 {
- "startedAt": "2026-12-04T22:43:53Z",
- "finishedAt": "2026-12-04T22:44:18Z",
+ "startedAt": "2026-12-05T01:44:42Z",
+ "finishedAt": "2026-12-05T01:45:07Z",
  "ok": true,
  "stage": "done",
  "error": "",
@@ -11,38 +11,7 @@
   "XAUUSD"
  ],
  "dailySymbols": 32,
- "events": [
-  {
-   "account": "ftmo-200k-funded",
-   "date": "2026-12-04",
-   "kind": "open",
-   "text": "T40 long 49 sh AAPL at 349.73, stop 326.97, risk 1115 USD (dip)"
-  },
-  {
-   "account": "brightfunded-200k-funded",
-   "date": "2026-12-04",
-   "kind": "open",
-   "text": "T40 long 49 sh AAPL at 349.73, stop 326.97, risk 1115 USD (dip)"
-  },
-  {
-   "account": "fundingpips-100k-funded",
-   "date": "2026-12-04",
-   "kind": "open",
-   "text": "T40 long 24 sh AAPL at 349.73, stop 326.97, risk 546 USD (dip)"
-  },
-  {
-   "account": "fundednext-200k-funded",
-   "date": "2026-12-04",
-   "kind": "open",
-   "text": "T40 long 49 sh AAPL at 349.73, stop 326.97, risk 1115 USD (dip)"
-  },
-  {
-   "account": "ftp-200k-funded",
-   "date": "2026-12-04",
-   "kind": "open",
-   "text": "T40 long 39 sh AAPL at 349.73, stop 326.97, risk 888 USD (dip)"
-  }
- ],
+ "events": [],
  "accounts": [
   "ftmo-200k        FTMO 2-Step Swing                FTMO Challenge         bal     201273 eq     200068 (+0.03%) day    -1204 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-04 21:00 UTC",
   "brightfunded-200k BrightFunded Classic 2-Step      BrightFunded Challenge bal     201273 eq     200068 (+0.03%) day    -1204 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-04 21:00 UTC",
@@ -74,18 +43,18 @@
  ],
  "passFail": [],
  "focus": "ftmo-200k",
- "runId": "47440729361",
- "runNumber": "573",
- "baseCommit": "ffecc700c024de34a99a4b7a827875bcb2b0c230",
+ "runId": "47463286316",
+ "runNumber": "574",
+ "baseCommit": "960646467a90e020ff21bc813fb710b9032fd005",
  "runner": "github-actions",
  "trackExport": "ok",
  "trackSelfCheck": "ok",
  "engineVersion": "0.9.0",
  "engineSha256": "09867fe3ce5a7ff524684b80163e0699d9e1481923f4df5e27983e16cf7572ac",
- "stateSha256Before": "d9be26cca1b6056ed0d6988f5fe0f2768832b2ec5b03b54f879be81445c5c3c6",
+ "stateSha256Before": "8caa50aa57f53288e82d6ca994901a3c685626b6eadc30d66891bdc45b6ac2da",
  "newTrades": [],
  "phaseChanges": [],
  "lastDate": "2026-12-04",
  "lastHourlyBar": "2026-12-04 21:00 UTC",
- "stateSha256": "8caa50aa57f53288e82d6ca994901a3c685626b6eadc30d66891bdc45b6ac2da"
+ "stateSha256": "9d750387bad5852bc98421958d8ca8e7bb6ed76957e6a68f3d8394b67b8f4c70"
 }
