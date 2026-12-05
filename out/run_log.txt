@@ -1,4 +1,4 @@
-run started 2026-12-05T01:44:42Z, finished 2026-12-05T01:45:07Z, ok=True
+run started 2026-12-05T02:56:58Z, finished 2026-12-05T02:57:23Z, ok=True
 
 ### fetch (exit 0)
 XAUUSD  1136 hourly bars, last 2026-12-04 21:00 UTC close 3820.10009765625
@@ -13,26 +13,26 @@ XAUUSD   504 bars, last 2026-12-04 close 3820.10009765625
 US500    501 bars, last 2026-12-04 close 7297.06982421875
 US100    501 bars, last 2026-12-04 close 26895.38671875
 US30     501 bars, last 2026-12-04 close 50760.7890625
-GER40    506 bars, last 2026-12-03 close 25812.6796875
-UK100    506 bars, last 2026-12-03 close 10926.5
-EU50     499 bars, last 2026-12-03 close 6221.009765625
-JP225    485 bars, last 2026-12-03 close 61609.8984375
-AUS200   507 bars, last 2026-12-03 close 9121.599609375
+GER40    507 bars, last 2026-12-04 close 25917.05078125
+UK100    507 bars, last 2026-12-04 close 10976.2998046875
+EU50     500 bars, last 2026-12-04 close 6201.5400390625
+JP225    486 bars, last 2026-12-04 close 59944.73046875
+AUS200   508 bars, last 2026-12-04 close 9161.900390625
 USOIL    503 bars, last 2026-12-03 close 84.36000061035156
 UKOIL    503 bars, last 2026-12-03 close 92.94000244140625
 XAGUSD   504 bars, last 2026-12-04 close 46.5
-NVDA     500 bars, last 2026-12-03 close 150.57000732421875
-AAPL     500 bars, last 2026-12-03 close 346.8500061035156
-MSFT     500 bars, last 2026-12-03 close 467.1099853515625
-AMZN     500 bars, last 2026-12-03 close 258.7799987792969
-TSLA     500 bars, last 2026-12-03 close 424.760009765625
-GOOGL    500 bars, last 2026-12-03 close 291.7099914550781
-META     500 bars, last 2026-12-03 close 627.510009765625
-AVGO     500 bars, last 2026-12-03 close 344.0799865722656
-JPM      500 bars, last 2026-12-03 close 320.9100036621094
-NFLX     500 bars, last 2026-12-03 close 59.779998779296875
-LLY      500 bars, last 2026-12-03 close 1390.949951171875
-COST     500 bars, last 2026-12-03 close 1095.260009765625
+NVDA     501 bars, last 2026-12-04 close 138.80999755859375
+AAPL     501 bars, last 2026-12-04 close 345.8699951171875
+MSFT     501 bars, last 2026-12-04 close 450.0
+AMZN     501 bars, last 2026-12-04 close 254.52000427246094
+TSLA     501 bars, last 2026-12-04 close 410.6499938964844
+GOOGL    501 bars, last 2026-12-04 close 285.3900146484375
+META     501 bars, last 2026-12-04 close 625.7000122070312
+AVGO     501 bars, last 2026-12-04 close 317.17999267578125
+JPM      501 bars, last 2026-12-04 close 317.8500061035156
+NFLX     501 bars, last 2026-12-04 close 57.97999954223633
+LLY      501 bars, last 2026-12-04 close 1424.0699462890625
+COST     501 bars, last 2026-12-04 close 1105.0400390625
 BTCUSD   729 bars, last 2026-12-03 close 52760.890625
 ETHUSD   729 bars, last 2026-12-03 close 1610.9549560546875
 saved /home/runner/work/fable-prop-sim/fable-prop-sim/bars/all.json (32 ok, 0 failed)
