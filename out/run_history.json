@@ -1,17 +1,5 @@
 [
  {
-  "startedAt": "2026-11-02T07:48:51Z",
-  "finishedAt": "2026-11-02T07:49:15Z",
-  "ok": true,
-  "stage": "done",
-  "error": "",
-  "nothingNew": false,
-  "runId": "41408707512",
-  "engineVersion": "0.8.0",
-  "events": 0,
-  "fetchFailures": []
- },
- {
   "startedAt": "2026-11-02T07:58:14Z",
   "finishedAt": "2026-11-02T07:58:43Z",
   "ok": true,
@@ -4795,6 +4783,18 @@
   "error": "",
   "nothingNew": true,
   "runId": "47942512454",
+  "engineVersion": "0.9.0",
+  "events": 0,
+  "fetchFailures": []
+ },
+ {
+  "startedAt": "2026-12-08T01:37:36Z",
+  "finishedAt": "2026-12-08T01:38:01Z",
+  "ok": true,
+  "stage": "done",
+  "error": "",
+  "nothingNew": false,
+  "runId": "47964120198",
   "engineVersion": "0.9.0",
   "events": 0,
   "fetchFailures": []
