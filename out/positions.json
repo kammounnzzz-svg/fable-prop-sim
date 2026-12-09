@@ -1,25 +1,6 @@
 [
  {
-  "id": "T22",
-  "symbol": "MSFT",
-  "side": "long",
-  "size": "46 sh",
-  "units": 46,
-  "entry": 476.0214047088623,
-  "entryDate": "2026-12-02",
-  "tf": "1d",
-  "price": 476.8800048828125,
-  "stop": 428.05,
-  "initialStop": 428.05,
-  "riskUSD": 2206.77,
-  "riskNow": 2206.77,
-  "pnlUSD": 16.58,
-  "r": 0.01,
-  "swapUSD": -22.69,
-  "bars": 5,
-  "setup": "dip",
-  "stage": "initial",
-  "thesis": "long MSFT: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-  "exitPlan": "mean reached (close back through the 5-day average)"
+  "id": "none",
+  "empty": true
  }
 ]
