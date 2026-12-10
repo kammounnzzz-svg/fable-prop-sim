@@ -1,15 +1,6 @@
 [
  {
-  "id": "O23",
-  "symbol": "COST",
-  "side": "long",
-  "setup": "dip",
-  "signalClose": 1081.25,
-  "stopDist": 54.84,
-  "riskUSD": 2250.0,
-  "score": 86.1,
-  "createdDate": "2026-12-09",
-  "fills": "next open",
-  "reason": "long COST: RSI(2) 14 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away"
+  "id": "none",
+  "empty": true
  }
 ]
