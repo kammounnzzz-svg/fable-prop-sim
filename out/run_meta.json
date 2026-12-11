@@ -1,6 +1,6 @@
 {
- "startedAt": "2026-12-11T16:37:37Z",
- "finishedAt": "2026-12-11T16:38:02Z",
+ "startedAt": "2026-12-11T19:39:20Z",
+ "finishedAt": "2026-12-11T19:39:49Z",
  "ok": true,
  "stage": "done",
  "error": "",
@@ -11,50 +11,153 @@
   "XAUUSD"
  ],
  "dailySymbols": 32,
- "events": [],
+ "events": [
+  {
+   "account": "fintokei-200k",
+   "date": "2026-12-11",
+   "kind": "order",
+   "text": "O13 queued: long UK100 at next open, stop 350.7 away (dip, score 93, risk 2250 USD)"
+  },
+  {
+   "account": "the5ers-100k",
+   "date": "2026-12-11",
+   "kind": "order",
+   "text": "O13 queued: long UK100 at next open, stop 350.7 away (dip, score 93, risk 1125 USD)"
+  },
+  {
+   "account": "cti-100k",
+   "date": "2026-12-11",
+   "kind": "order",
+   "text": "O13 queued: long UK100 at next open, stop 350.7 away (dip, score 93, risk 1125 USD)"
+  },
+  {
+   "account": "lux-1m",
+   "date": "2026-12-11",
+   "kind": "order",
+   "text": "O17 queued: long UK100 at next open, stop 350.7 away (dip, score 93, risk 6750 USD)"
+  },
+  {
+   "account": "ftmo-200k-funded",
+   "date": "2026-12-11",
+   "kind": "order",
+   "text": "O43 queued: long UK100 at next open, stop 350.7 away (dip, score 93, risk 1125 USD)"
+  },
+  {
+   "account": "brightfunded-200k-funded",
+   "date": "2026-12-11",
+   "kind": "order",
+   "text": "O43 queued: long UK100 at next open, stop 350.7 away (dip, score 93, risk 1125 USD)"
+  },
+  {
+   "account": "fintokei-200k-funded",
+   "date": "2026-12-11",
+   "kind": "order",
+   "text": "O23 queued: long UK100 at next open, stop 350.7 away (dip, score 93, risk 1125 USD)"
+  },
+  {
+   "account": "fundingpips-100k-funded",
+   "date": "2026-12-11",
+   "kind": "order",
+   "text": "O43 queued: long UK100 at next open, stop 350.7 away (dip, score 93, risk 562 USD)"
+  },
+  {
+   "account": "the5ers-100k-funded",
+   "date": "2026-12-11",
+   "kind": "order",
+   "text": "O23 queued: long UK100 at next open, stop 350.7 away (dip, score 93, risk 562 USD)"
+  },
+  {
+   "account": "cti-100k-funded",
+   "date": "2026-12-11",
+   "kind": "order",
+   "text": "O23 queued: long UK100 at next open, stop 350.7 away (dip, score 93, risk 562 USD)"
+  },
+  {
+   "account": "fundednext-200k-funded",
+   "date": "2026-12-11",
+   "kind": "order",
+   "text": "O43 queued: long UK100 at next open, stop 350.7 away (dip, score 93, risk 1125 USD)"
+  },
+  {
+   "account": "ftp-200k-funded",
+   "date": "2026-12-11",
+   "kind": "order",
+   "text": "O43 queued: long UK100 at next open, stop 350.7 away (dip, score 93, risk 900 USD)"
+  },
+  {
+   "account": "lux-1m-funded",
+   "date": "2026-12-11",
+   "kind": "order",
+   "text": "O23 queued: long UK100 at next open, stop 350.7 away (dip, score 93, risk 3375 USD)"
+  },
+  {
+   "account": "fintokei-200k-fast",
+   "date": "2026-12-11",
+   "kind": "order",
+   "text": "O5 queued: long UK100 at next open, stop 350.7 away (dip, score 93, risk 3000 USD)"
+  },
+  {
+   "account": "the5ers-100k-fast",
+   "date": "2026-12-11",
+   "kind": "order",
+   "text": "O5 queued: long UK100 at next open, stop 350.7 away (dip, score 93, risk 1500 USD)"
+  },
+  {
+   "account": "cti-100k-fast",
+   "date": "2026-12-11",
+   "kind": "order",
+   "text": "O5 queued: long UK100 at next open, stop 350.7 away (dip, score 93, risk 1500 USD)"
+  },
+  {
+   "account": "lux-1m-fast",
+   "date": "2026-12-11",
+   "kind": "order",
+   "text": "O5 queued: long UK100 at next open, stop 350.7 away (dip, score 93, risk 9000 USD)"
+  }
+ ],
  "accounts": [
-  "ftmo-200k        FTMO 2-Step Swing                FTMO Challenge         bal     200770 eq     200433 (+0.22%) day     -338 | pos 1 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "brightfunded-200k BrightFunded Classic 2-Step      BrightFunded Challenge bal     200770 eq     200433 (+0.22%) day     -338 | pos 1 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "fintokei-200k    Fintokei ProTrader Swing         Fintokei Challenge     bal     194185 eq     194185 (-2.91%) day       +0 | pos 0 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "fundingpips-100k FundingPips 2-Step Standard + Sw FundingPips Challenge  bal     100339 eq     100174 (+0.17%) day     -165 | pos 1 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "the5ers-100k     The5ers High Stakes (New)        The5ers Challenge      bal      97091 eq      97091 (-2.91%) day       +0 | pos 0 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "cti-100k         City Traders Imperium 2-Step     City Traders Imperium  bal      97091 eq      97091 (-2.91%) day       +0 | pos 0 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "fundednext-200k  FundedNext Stellar 2-Step (manua FundedNext Challenge   bal     200770 eq     200433 (+0.22%) day     -338 | pos 1 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "ftp-200k         Funded Trading Plus 2-Step Class Funded Trading Plus Ch bal     195794 eq     195530 (-2.23%) day     -264 | pos 1 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "lux-1m           Lux Trading Firm 1-Step Classic  Lux Trading Firm Evalu bal     978895 eq     978895 (-2.11%) day       +0 | pos 0 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "ftmo-200k-funded FTMO 2-Step Swing                FTMO funded account    bal     196294 eq     196129 (-1.94%) day     -165 | pos 1 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "brightfunded-200k-funded BrightFunded Classic 2-Step      BrightFunded funded ac bal     196294 eq     196129 (-1.94%) day     -165 | pos 1 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "fintokei-200k-funded Fintokei ProTrader Swing         Fintokei funded accoun bal     195453 eq     195453 (-2.27%) day       +0 | pos 0 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "fundingpips-100k-funded FundingPips 2-Step Standard + Sw FundingPips funded acc bal      98097 eq      98015 (-1.99%) day      -82 | pos 1 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "the5ers-100k-funded The5ers High Stakes (New)        The5ers funded account bal      97736 eq      97736 (-2.26%) day       +0 | pos 0 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "cti-100k-funded  City Traders Imperium 2-Step     City Traders Imperium  bal      97736 eq      97736 (-2.26%) day       +0 | pos 0 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "fundednext-200k-funded FundedNext Stellar 2-Step (manua FundedNext funded acco bal     196294 eq     196129 (-1.94%) day     -165 | pos 1 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "ftp-200k-funded  Funded Trading Plus 2-Step Class Funded Trading Plus fu bal     196942 eq     196811 (-1.59%) day     -132 | pos 1 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "lux-1m-funded    Lux Trading Firm 1-Step Classic  Lux Trading Firm funde bal     986302 eq     986302 (-1.37%) day       +0 | pos 0 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "ftmo-200k-fast   FTMO 2-Step Swing                FTMO Challenge         bal     198113 eq     197668 (-1.17%) day     -445 | pos 1 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "brightfunded-200k-fast BrightFunded Classic 2-Step      BrightFunded Challenge bal     198113 eq     197668 (-1.17%) day     -445 | pos 1 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "fintokei-200k-fast Fintokei ProTrader Swing         Fintokei Challenge     bal     197864 eq     197864 (-1.07%) day       +0 | pos 0 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "fundingpips-100k-fast FundingPips 2-Step Standard + Sw FundingPips Challenge  bal      99044 eq      98822 (-1.18%) day     -222 | pos 1 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "the5ers-100k-fast The5ers High Stakes (New)        The5ers Challenge      bal      98949 eq      98949 (-1.05%) day       +0 | pos 0 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "cti-100k-fast    City Traders Imperium 2-Step     City Traders Imperium  bal      98949 eq      98949 (-1.05%) day       +0 | pos 0 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "fundednext-200k-fast FundedNext Stellar 2-Step (manua FundedNext Challenge   bal     198113 eq     197668 (-1.17%) day     -445 | pos 1 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "ftp-200k-fast    Funded Trading Plus 2-Step Class Funded Trading Plus Ch bal     198464 eq     198110 (-0.95%) day     -354 | pos 1 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC",
-  "lux-1m-fast      Lux Trading Firm 1-Step Classic  Lux Trading Firm Evalu bal     993558 eq     993558 (-0.64%) day       +0 | pos 0 ord 0 | 0 date(s), hourly to 2026-12-11 15:00 UTC"
+  "ftmo-200k        FTMO 2-Step Swing                FTMO Challenge         bal     200770 eq     200433 (+0.22%) day     -338 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "brightfunded-200k BrightFunded Classic 2-Step      BrightFunded Challenge bal     200770 eq     200433 (+0.22%) day     -338 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "fintokei-200k    Fintokei ProTrader Swing         Fintokei Challenge     bal     194185 eq     194185 (-2.91%) day       +0 | pos 0 ord 1 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "fundingpips-100k FundingPips 2-Step Standard + Sw FundingPips Challenge  bal     100339 eq     100174 (+0.17%) day     -165 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "the5ers-100k     The5ers High Stakes (New)        The5ers Challenge      bal      97091 eq      97091 (-2.91%) day       +0 | pos 0 ord 1 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "cti-100k         City Traders Imperium 2-Step     City Traders Imperium  bal      97091 eq      97091 (-2.91%) day       +0 | pos 0 ord 1 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "fundednext-200k  FundedNext Stellar 2-Step (manua FundedNext Challenge   bal     200770 eq     200433 (+0.22%) day     -338 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "ftp-200k         Funded Trading Plus 2-Step Class Funded Trading Plus Ch bal     195794 eq     195530 (-2.23%) day     -264 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "lux-1m           Lux Trading Firm 1-Step Classic  Lux Trading Firm Evalu bal     978895 eq     978895 (-2.11%) day       +0 | pos 0 ord 1 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "ftmo-200k-funded FTMO 2-Step Swing                FTMO funded account    bal     196294 eq     196129 (-1.94%) day     -165 | pos 1 ord 1 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "brightfunded-200k-funded BrightFunded Classic 2-Step      BrightFunded funded ac bal     196294 eq     196129 (-1.94%) day     -165 | pos 1 ord 1 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "fintokei-200k-funded Fintokei ProTrader Swing         Fintokei funded accoun bal     195453 eq     195453 (-2.27%) day       +0 | pos 0 ord 1 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "fundingpips-100k-funded FundingPips 2-Step Standard + Sw FundingPips funded acc bal      98097 eq      98015 (-1.99%) day      -82 | pos 1 ord 1 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "the5ers-100k-funded The5ers High Stakes (New)        The5ers funded account bal      97736 eq      97736 (-2.26%) day       +0 | pos 0 ord 1 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "cti-100k-funded  City Traders Imperium 2-Step     City Traders Imperium  bal      97736 eq      97736 (-2.26%) day       +0 | pos 0 ord 1 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "fundednext-200k-funded FundedNext Stellar 2-Step (manua FundedNext funded acco bal     196294 eq     196129 (-1.94%) day     -165 | pos 1 ord 1 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "ftp-200k-funded  Funded Trading Plus 2-Step Class Funded Trading Plus fu bal     196942 eq     196811 (-1.59%) day     -132 | pos 1 ord 1 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "lux-1m-funded    Lux Trading Firm 1-Step Classic  Lux Trading Firm funde bal     986302 eq     986302 (-1.37%) day       +0 | pos 0 ord 1 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "ftmo-200k-fast   FTMO 2-Step Swing                FTMO Challenge         bal     198113 eq     197668 (-1.17%) day     -445 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "brightfunded-200k-fast BrightFunded Classic 2-Step      BrightFunded Challenge bal     198113 eq     197668 (-1.17%) day     -445 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "fintokei-200k-fast Fintokei ProTrader Swing         Fintokei Challenge     bal     197864 eq     197864 (-1.07%) day       +0 | pos 0 ord 1 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "fundingpips-100k-fast FundingPips 2-Step Standard + Sw FundingPips Challenge  bal      99044 eq      98822 (-1.18%) day     -222 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "the5ers-100k-fast The5ers High Stakes (New)        The5ers Challenge      bal      98949 eq      98949 (-1.05%) day       +0 | pos 0 ord 1 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "cti-100k-fast    City Traders Imperium 2-Step     City Traders Imperium  bal      98949 eq      98949 (-1.05%) day       +0 | pos 0 ord 1 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "fundednext-200k-fast FundedNext Stellar 2-Step (manua FundedNext Challenge   bal     198113 eq     197668 (-1.17%) day     -445 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "ftp-200k-fast    Funded Trading Plus 2-Step Class Funded Trading Plus Ch bal     198464 eq     198110 (-0.95%) day     -354 | pos 1 ord 0 | 1 date(s), hourly to 2026-12-11 18:00 UTC",
+  "lux-1m-fast      Lux Trading Firm 1-Step Classic  Lux Trading Firm Evalu bal     993558 eq     993558 (-0.64%) day       +0 | pos 0 ord 1 | 1 date(s), hourly to 2026-12-11 18:00 UTC"
  ],
  "passFail": [],
  "focus": "ftmo-200k",
- "runId": "48827047175",
- "runNumber": "640",
- "baseCommit": "49664f8481572c36adaa5ca11e2c737e1958ab45",
+ "runId": "48860472206",
+ "runNumber": "641",
+ "baseCommit": "ac1546d3161f26242584b84a28c135c03e604227",
  "runner": "github-actions",
  "trackExport": "ok",
  "trackSelfCheck": "ok",
  "engineVersion": "0.9.0",
  "engineSha256": "09867fe3ce5a7ff524684b80163e0699d9e1481923f4df5e27983e16cf7572ac",
- "stateSha256Before": "a3f8e76fa87cedac125b4194c3b52ea3cbf932851dce08f7b6e574c1c263c3b6",
+ "stateSha256Before": "c7c4cd7439fb7bccce1d06bbe824c1bd2a7ffc9b530904af1a2475b4faf5c4c1",
  "newTrades": [],
  "phaseChanges": [],
  "lastDate": "2026-12-11",
- "lastHourlyBar": "2026-12-11 15:00 UTC",
- "stateSha256": "c7c4cd7439fb7bccce1d06bbe824c1bd2a7ffc9b530904af1a2475b4faf5c4c1"
+ "lastHourlyBar": "2026-12-11 18:00 UTC",
+ "stateSha256": "3bf94c18d200973f788357ca7e3c198ebe2b56a09e5ea924c55c5fb4f0842931"
 }
