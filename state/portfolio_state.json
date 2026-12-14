@@ -1100,7 +1100,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -1130,15 +1130,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 25,
-    "runs": 654,
+    "runs": 655,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-11",
@@ -1253,12 +1253,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     }
    },
@@ -1485,12 +1485,12 @@
     "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 199709.82160284359,
     "lastWorst": 199709.82160284359,
     "lastDayPnl": -1060.3262470148038,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-10-20": 716.4661321008149,
      "2026-10-22": -82.41702443567759,
@@ -4071,6 +4071,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": -1060.33
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 200770.15,
+     "equity": 199709.82,
+     "worst": 199709.82,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": -1060.33
     }
    ],
    "journal": [],
@@ -4587,34 +4596,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -4807,7 +4816,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -4837,15 +4846,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 25,
-    "runs": 654,
+    "runs": 655,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-11",
@@ -4960,12 +4969,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     }
    },
@@ -5192,12 +5201,12 @@
     "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 199709.82160284359,
     "lastWorst": 199709.82160284359,
     "lastDayPnl": -1060.3262470148038,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-10-20": 716.4661321008149,
      "2026-10-22": -82.41702443567759,
@@ -7778,6 +7787,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": -1060.33
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 200770.15,
+     "equity": 199709.82,
+     "worst": 199709.82,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": -1060.33
     }
    ],
    "journal": [],
@@ -8294,34 +8312,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -8514,7 +8532,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -8544,15 +8562,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 14,
-    "runs": 654,
+    "runs": 655,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-11",
@@ -8667,12 +8685,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     }
    },
@@ -8892,12 +8910,12 @@
     "lossStreak": 0,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 194184.71654679647,
     "lastWorst": 194184.71654679647,
     "lastDayPnl": 0.0,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-10-21": 215.1674247371282,
      "2026-10-28": -443.94197251869195,
@@ -11339,6 +11357,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": 0.0
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 194184.72,
+     "equity": 194184.72,
+     "worst": 194184.72,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": 0.0
     }
    ],
    "journal": [],
@@ -11855,34 +11882,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -11995,7 +12022,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -12025,15 +12052,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 25,
-    "runs": 654,
+    "runs": 655,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-11",
@@ -12148,12 +12175,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     }
    },
@@ -12380,12 +12407,12 @@
     "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 99821.54538550721,
     "lastWorst": 99821.54538550721,
     "lastDayPnl": -517.2323156169732,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-10-20": 358.23306605040744,
      "2026-10-22": -40.714554239310615,
@@ -14966,6 +14993,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": -517.23
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 100338.78,
+     "equity": 99821.55,
+     "worst": 99821.55,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": -517.23
     }
    ],
    "journal": [],
@@ -15482,34 +15518,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -15702,7 +15738,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -15732,15 +15768,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 14,
-    "runs": 654,
+    "runs": 655,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-11",
@@ -15855,12 +15891,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     }
    },
@@ -16079,12 +16115,12 @@
     "lossStreak": 0,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 97090.76697095673,
     "lastWorst": 97090.76697095673,
     "lastDayPnl": 0.0,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-10-21": 106.06844881407727,
      "2026-10-28": -221.57950303843003,
@@ -18526,6 +18562,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": 0.0
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 97090.77,
+     "equity": 97090.77,
+     "worst": 97090.77,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": 0.0
     }
    ],
    "journal": [],
@@ -19042,34 +19087,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -19182,7 +19227,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -19212,15 +19257,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 14,
-    "runs": 654,
+    "runs": 655,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-11",
@@ -19335,12 +19380,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     }
    },
@@ -19559,12 +19604,12 @@
     "lossStreak": 0,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 97090.76697095673,
     "lastWorst": 97090.76697095673,
     "lastDayPnl": 0.0,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-10-21": 106.06844881407727,
      "2026-10-28": -221.57950303843003,
@@ -22006,6 +22051,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": 0.0
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 97090.77,
+     "equity": 97090.77,
+     "worst": 97090.77,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": 0.0
     }
    ],
    "journal": [],
@@ -22522,34 +22576,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -22662,7 +22716,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -22692,15 +22746,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 25,
-    "runs": 654,
+    "runs": 655,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-11",
@@ -22815,12 +22869,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     }
    },
@@ -23047,12 +23101,12 @@
     "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 199709.82160284359,
     "lastWorst": 199709.82160284359,
     "lastDayPnl": -1060.3262470148038,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-10-20": 716.4661321008149,
      "2026-10-22": -82.41702443567759,
@@ -25633,6 +25687,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": -1060.33
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 200770.15,
+     "equity": 199709.82,
+     "worst": 199709.82,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": -1060.33
     }
    ],
    "journal": [],
@@ -26149,34 +26212,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -26369,7 +26432,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -26399,15 +26462,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 27,
-    "runs": 654,
+    "runs": 655,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-11",
@@ -26522,12 +26585,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     }
    },
@@ -26755,12 +26818,12 @@
     "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 194966.1187095254,
     "lastWorst": 194966.1187095254,
     "lastDayPnl": -827.5717049871455,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-10-20": 571.4620339375546,
      "2026-10-22": -66.5303691227759,
@@ -29366,6 +29429,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": -827.57
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 195793.69,
+     "equity": 194966.12,
+     "worst": 194966.12,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": -827.57
     }
    ],
    "journal": [],
@@ -29882,34 +29954,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -30117,7 +30189,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -30147,15 +30219,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 18,
-    "runs": 654,
+    "runs": 655,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-11",
@@ -30270,12 +30342,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     }
    },
@@ -30495,12 +30567,12 @@
     "lossStreak": 0,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 978894.7419622731,
     "lastWorst": 978894.7419622731,
     "lastDayPnl": 0.0,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-10-21": 645.5022742113847,
      "2026-10-28": -1332.6088839979077,
@@ -32991,6 +33063,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": 0.0
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 978894.74,
+     "equity": 978894.74,
+     "worst": 978894.74,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": 0.0
     }
    ],
    "journal": [],
@@ -33507,34 +33588,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -33677,7 +33758,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -33707,15 +33788,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 45,
-    "runs": 646,
+    "runs": 647,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of ftmo-200k",
     "lastCloses": {
      "EURUSD": {
@@ -33831,12 +33912,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     }
    },
@@ -34071,12 +34152,12 @@
     "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 195776.60015618967,
     "lastWorst": 195776.60015618967,
     "lastDayPnl": -517.2323156169732,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-10-22": 316.6515578371442,
      "2026-10-27": -678.770089758127,
@@ -36873,6 +36954,15 @@
      "phase": "funded",
      "attempt": 1,
      "dayPnl": -517.23
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 196293.83,
+     "equity": 195776.6,
+     "worst": 195776.6,
+     "phase": "funded",
+     "attempt": 1,
+     "dayPnl": -517.23
     }
    ],
    "journal": [],
@@ -37389,34 +37479,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -37759,7 +37849,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -37789,15 +37879,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 45,
-    "runs": 646,
+    "runs": 647,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of brightfunded-200k",
     "lastCloses": {
      "EURUSD": {
@@ -37913,12 +38003,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     }
    },
@@ -38153,12 +38243,12 @@
     "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 195776.60015618967,
     "lastWorst": 195776.60015618967,
     "lastDayPnl": -517.2323156169732,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-10-22": 316.6515578371442,
      "2026-10-27": -678.770089758127,
@@ -40955,6 +41045,15 @@
      "phase": "funded",
      "attempt": 1,
      "dayPnl": -517.23
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 196293.83,
+     "equity": 195776.6,
+     "worst": 195776.6,
+     "phase": "funded",
+     "attempt": 1,
+     "dayPnl": -517.23
     }
    ],
    "journal": [],
@@ -41471,34 +41570,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -41841,7 +41940,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -41871,15 +41970,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 25,
-    "runs": 646,
+    "runs": 647,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of fintokei-200k",
     "lastCloses": {
      "EURUSD": {
@@ -41995,12 +42094,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     }
    },
@@ -42221,12 +42320,12 @@
     "lossStreak": 0,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 195453.27648614498,
     "lastWorst": 195453.27648614498,
     "lastDayPnl": 0.0,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-10-28": -332.760737778561,
      "2026-11-04": -1248.812310463427,
@@ -44767,6 +44866,15 @@
      "phase": "funded",
      "attempt": 1,
      "dayPnl": 0.0
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 195453.28,
+     "equity": 195453.28,
+     "worst": 195453.28,
+     "phase": "funded",
+     "attempt": 1,
+     "dayPnl": 0.0
     }
    ],
    "journal": [],
@@ -45283,34 +45391,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -45508,7 +45616,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -45538,15 +45646,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 45,
-    "runs": 646,
+    "runs": 647,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of fundingpips-100k",
     "lastCloses": {
      "EURUSD": {
@@ -45662,12 +45770,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     }
    },
@@ -45902,12 +46010,12 @@
     "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 97838.6987939397,
     "lastWorst": 97838.6987939397,
     "lastDayPnl": -258.6161578084866,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-10-22": 155.55058981473755,
      "2026-10-27": -302.0378887178909,
@@ -48704,6 +48812,15 @@
      "phase": "funded",
      "attempt": 1,
      "dayPnl": -258.62
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 98097.31,
+     "equity": 97838.7,
+     "worst": 97838.7,
+     "phase": "funded",
+     "attempt": 1,
+     "dayPnl": -258.62
     }
    ],
    "journal": [],
@@ -49220,34 +49337,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -49590,7 +49707,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -49620,15 +49737,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 25,
-    "runs": 646,
+    "runs": 647,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of the5ers-100k",
     "lastCloses": {
      "EURUSD": {
@@ -49744,12 +49861,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     }
    },
@@ -49969,12 +50086,12 @@
     "lossStreak": 0,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 97736.11767393394,
     "lastWorst": 97736.11767393394,
     "lastDayPnl": 0.0,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-10-28": -165.98888566836453,
      "2026-11-04": -624.4061552317135,
@@ -52515,6 +52632,15 @@
      "phase": "funded",
      "attempt": 1,
      "dayPnl": 0.0
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 97736.12,
+     "equity": 97736.12,
+     "worst": 97736.12,
+     "phase": "funded",
+     "attempt": 1,
+     "dayPnl": 0.0
     }
    ],
    "journal": [],
@@ -53031,34 +53157,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -53256,7 +53382,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -53286,15 +53412,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 25,
-    "runs": 646,
+    "runs": 647,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of cti-100k",
     "lastCloses": {
      "EURUSD": {
@@ -53410,12 +53536,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     }
    },
@@ -53635,12 +53761,12 @@
     "lossStreak": 0,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 97736.11767393394,
     "lastWorst": 97736.11767393394,
     "lastDayPnl": 0.0,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-10-28": -165.98888566836453,
      "2026-11-04": -624.4061552317135,
@@ -56181,6 +56307,15 @@
      "phase": "funded",
      "attempt": 1,
      "dayPnl": 0.0
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 97736.12,
+     "equity": 97736.12,
+     "worst": 97736.12,
+     "phase": "funded",
+     "attempt": 1,
+     "dayPnl": 0.0
     }
    ],
    "journal": [],
@@ -56697,34 +56832,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -56922,7 +57057,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -56952,15 +57087,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 45,
-    "runs": 646,
+    "runs": 647,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of fundednext-200k",
     "lastCloses": {
      "EURUSD": {
@@ -57076,12 +57211,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     }
    },
@@ -57316,12 +57451,12 @@
     "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 195776.60015618967,
     "lastWorst": 195776.60015618967,
     "lastDayPnl": -517.2323156169732,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-10-22": 316.6515578371442,
      "2026-10-27": -678.770089758127,
@@ -60118,6 +60253,15 @@
      "phase": "funded",
      "attempt": 1,
      "dayPnl": -517.23
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 196293.83,
+     "equity": 195776.6,
+     "worst": 195776.6,
+     "phase": "funded",
+     "attempt": 1,
+     "dayPnl": -517.23
     }
    ],
    "journal": [],
@@ -60634,34 +60778,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -61004,7 +61148,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -61034,15 +61178,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 45,
-    "runs": 646,
+    "runs": 647,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of ftp-200k",
     "lastCloses": {
      "EURUSD": {
@@ -61158,12 +61302,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     }
    },
@@ -61398,12 +61542,12 @@
     "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 196528.55184372124,
     "lastWorst": 196528.55184372124,
     "lastDayPnl": -413.78585249357275,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-10-22": 255.54739755278308,
      "2026-10-27": -537.4967643680384,
@@ -64200,6 +64344,15 @@
      "phase": "funded",
      "attempt": 1,
      "dayPnl": -413.79
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 196942.34,
+     "equity": 196528.55,
+     "worst": 196528.55,
+     "phase": "funded",
+     "attempt": 1,
+     "dayPnl": -413.79
     }
    ],
    "journal": [],
@@ -64716,34 +64869,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -65086,7 +65239,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -65116,15 +65269,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 25,
-    "runs": 646,
+    "runs": 647,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of lux-1m",
     "lastCloses": {
      "EURUSD": {
@@ -65240,12 +65393,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     }
    },
@@ -65465,12 +65618,12 @@
     "lossStreak": 0,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 986302.2162121207,
     "lastWorst": 986302.2162121207,
     "lastDayPnl": 0.0,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-10-28": -999.0651797775148,
      "2026-11-04": -3765.8610780359672,
@@ -68011,6 +68164,15 @@
      "phase": "funded",
      "attempt": 1,
      "dayPnl": 0.0
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 986302.22,
+     "equity": 986302.22,
+     "worst": 986302.22,
+     "phase": "funded",
+     "attempt": 1,
+     "dayPnl": 0.0
     }
    ],
    "journal": [],
@@ -68527,34 +68689,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -68752,7 +68914,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -68782,15 +68944,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 11,
-    "runs": 259,
+    "runs": 260,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-11",
@@ -68905,12 +69067,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     },
     "note": "created 2026-11-16T10:24:26Z as the fast-pass twin of ftmo-200k"
@@ -69126,12 +69288,12 @@
     "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 196716.3129850935,
     "lastWorst": 196716.3129850935,
     "lastDayPnl": -1396.5272521658335,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-11-20": -3024.4038266305915,
      "2026-11-25": 1349.954489826777,
@@ -70340,6 +70502,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": -1396.53
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 198112.84,
+     "equity": 196716.31,
+     "worst": 196716.31,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": -1396.53
     }
    ],
    "journal": [],
@@ -70856,34 +71027,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -70971,7 +71142,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -71001,15 +71172,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 11,
-    "runs": 259,
+    "runs": 260,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-11",
@@ -71124,12 +71295,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     },
     "note": "created 2026-11-16T10:24:26Z as the fast-pass twin of brightfunded-200k"
@@ -71345,12 +71516,12 @@
     "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 196716.3129850935,
     "lastWorst": 196716.3129850935,
     "lastDayPnl": -1396.5272521658335,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-11-20": -3024.4038266305915,
      "2026-11-25": 1349.954489826777,
@@ -72559,6 +72730,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": -1396.53
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 198112.84,
+     "equity": 196716.31,
+     "worst": 196716.31,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": -1396.53
     }
    ],
    "journal": [],
@@ -73075,34 +73255,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -73190,7 +73370,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -73220,15 +73400,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 6,
-    "runs": 259,
+    "runs": 260,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-11",
@@ -73343,12 +73523,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     },
     "note": "created 2026-11-16T10:24:26Z as the fast-pass twin of fintokei-200k"
@@ -73562,12 +73742,12 @@
     "lossStreak": 0,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 197863.88817843286,
     "lastWorst": 197863.88817843286,
     "lastDayPnl": 0.0,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-11-20": -3024.4038266305915,
      "2026-12-03": 888.2920050634476
@@ -74712,6 +74892,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": 0.0
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 197863.89,
+     "equity": 197863.89,
+     "worst": 197863.89,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": 0.0
     }
    ],
    "journal": [],
@@ -75228,34 +75417,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -75308,7 +75497,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -75338,15 +75527,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 11,
-    "runs": 259,
+    "runs": 260,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-11",
@@ -75461,12 +75650,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     },
     "note": "created 2026-11-16T10:24:26Z as the fast-pass twin of fundingpips-100k"
@@ -75682,12 +75871,12 @@
     "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 98345.80057984962,
     "lastWorst": 98345.80057984962,
     "lastDayPnl": -698.2636260829167,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-11-20": -1495.2108805814162,
      "2026-11-25": 645.6277994823716,
@@ -76896,6 +77085,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": -698.26
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 99044.06,
+     "equity": 98345.8,
+     "worst": 98345.8,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": -698.26
     }
    ],
    "journal": [],
@@ -77412,34 +77610,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -77527,7 +77725,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -77557,15 +77755,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 6,
-    "runs": 259,
+    "runs": 260,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-11",
@@ -77680,12 +77878,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     },
     "note": "created 2026-11-16T10:24:26Z as the fast-pass twin of the5ers-100k"
@@ -77898,12 +78096,12 @@
     "lossStreak": 0,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 98948.9351219503,
     "lastWorst": 98948.9351219503,
     "lastDayPnl": 0.0,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-11-20": -1495.2108805814162,
      "2026-12-03": 444.1460025317238
@@ -79048,6 +79246,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": 0.0
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 98948.94,
+     "equity": 98948.94,
+     "worst": 98948.94,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": 0.0
     }
    ],
    "journal": [],
@@ -79564,34 +79771,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -79644,7 +79851,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -79674,15 +79881,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 6,
-    "runs": 259,
+    "runs": 260,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-11",
@@ -79797,12 +80004,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     },
     "note": "created 2026-11-16T10:24:26Z as the fast-pass twin of cti-100k"
@@ -80015,12 +80222,12 @@
     "lossStreak": 0,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 98948.9351219503,
     "lastWorst": 98948.9351219503,
     "lastDayPnl": 0.0,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-11-20": -1495.2108805814162,
      "2026-12-03": 444.1460025317238
@@ -81165,6 +81372,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": 0.0
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 98948.94,
+     "equity": 98948.94,
+     "worst": 98948.94,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": 0.0
     }
    ],
    "journal": [],
@@ -81681,34 +81897,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -81761,7 +81977,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -81791,15 +82007,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 11,
-    "runs": 259,
+    "runs": 260,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-11",
@@ -81914,12 +82130,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     },
     "note": "created 2026-11-16T10:24:26Z as the fast-pass twin of fundednext-200k"
@@ -82135,12 +82351,12 @@
     "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 196716.3129850935,
     "lastWorst": 196716.3129850935,
     "lastDayPnl": -1396.5272521658335,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-11-20": -3024.4038266305915,
      "2026-11-25": 1349.954489826777,
@@ -83349,6 +83565,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": -1396.53
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 198112.84,
+     "equity": 196716.31,
+     "worst": 196716.31,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": -1396.53
     }
    ],
    "journal": [],
@@ -83865,34 +84090,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -83980,7 +84205,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -84010,15 +84235,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 11,
-    "runs": 259,
+    "runs": 260,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-11",
@@ -84133,12 +84358,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     },
     "note": "created 2026-11-16T10:24:26Z as the fast-pass twin of ftp-200k"
@@ -84354,12 +84579,12 @@
     "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 197351.80712051227,
     "lastWorst": 197351.80712051227,
     "lastDayPnl": -1112.0494785764895,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-11-20": -2412.7266482109208,
      "2026-11-25": 1056.490035516608,
@@ -85568,6 +85793,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": -1112.05
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 198463.86,
+     "equity": 197351.81,
+     "worst": 197351.81,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": -1112.05
     }
    ],
    "journal": [],
@@ -86084,34 +86318,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
@@ -86199,7 +86433,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-12T22:42:23Z",
+    "lastRunAt": "2026-12-14T01:44:02Z",
     "lastProcessed": {
      "EURUSD": "2026-12-11",
      "GBPUSD": "2026-12-11",
@@ -86229,15 +86463,15 @@
      "NFLX": "2026-12-11",
      "LLY": "2026-12-11",
      "COST": "2026-12-11",
-     "BTCUSD": "2026-12-11",
-     "ETHUSD": "2026-12-11"
+     "BTCUSD": "2026-12-12",
+     "ETHUSD": "2026-12-12"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797022800,
-     "XAGUSD": 1797022800
+     "XAUUSD": 1797206400,
+     "XAGUSD": 1797206400
     },
     "nextId": 6,
-    "runs": 259,
+    "runs": 260,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-11",
@@ -86352,12 +86586,12 @@
       "c": 1048.8800048828125
      },
      "BTCUSD": {
-      "d": "2026-12-11",
-      "c": 46930.4453125
+      "d": "2026-12-12",
+      "c": 47602.0625
      },
      "ETHUSD": {
-      "d": "2026-12-11",
-      "c": 1448.6273193359375
+      "d": "2026-12-12",
+      "c": 1457.7064208984375
      }
     },
     "note": "created 2026-11-16T10:24:26Z as the fast-pass twin of lux-1m"
@@ -86570,12 +86804,12 @@
     "lossStreak": 0,
     "flattenNextOpen": false,
     "status": "active",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "lastEquity": 993557.6824698308,
     "lastWorst": 993557.6824698308,
     "lastDayPnl": 0.0,
-    "pragueDay": "2026-12-12",
-    "lastHourlyBar": "2026-12-11 21:00 UTC",
+    "pragueDay": "2026-12-14",
+    "lastHourlyBar": "2026-12-14 00:00 UTC",
     "realizedByDate": {
      "2026-11-20": -9107.193545359534,
      "2026-12-03": 2664.876015190343
@@ -87720,6 +87954,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": 0.0
+    },
+    {
+     "date": "2026-12-12",
+     "balance": 993557.68,
+     "equity": 993557.68,
+     "worst": 993557.68,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": 0.0
     }
    ],
    "journal": [],
@@ -88236,34 +88479,34 @@
     },
     {
      "symbol": "BTCUSD",
-     "date": "2026-12-11",
-     "close": 46930.4453125,
+     "date": "2026-12-12",
+     "close": 47602.0625,
      "regime": "down",
-     "adx": 51.0,
-     "atrPct": 7.61,
-     "distEma20Atr": -1.87,
-     "chg5Pct": 1.12,
-     "chg20Pct": -21.91,
-     "ema20": 53606.1,
-     "ema50": 62408.9,
-     "rsi2": 34.5,
+     "adx": 50.1,
+     "atrPct": 7.16,
+     "distEma20Atr": -1.59,
+     "chg5Pct": 0.42,
+     "chg20Pct": -22.17,
+     "ema20": 53034.2,
+     "ema50": 61828.2,
+     "rsi2": 55.2,
      "aboveSma200": false,
      "donchianHi": 64478.36328125,
      "donchianLo": 40863.9296875
     },
     {
      "symbol": "ETHUSD",
-     "date": "2026-12-11",
-     "close": 1448.6273193359375,
+     "date": "2026-12-12",
+     "close": 1457.7064208984375,
      "regime": "down",
-     "adx": 44.5,
-     "atrPct": 7.43,
-     "distEma20Atr": -1.19,
-     "chg5Pct": 1.21,
-     "chg20Pct": -13.89,
-     "ema20": 1576.51,
-     "ema50": 1825.19,
-     "rsi2": 41.0,
+     "adx": 43.6,
+     "atrPct": 7.0,
+     "distEma20Atr": -1.05,
+     "chg5Pct": 1.08,
+     "chg20Pct": -15.3,
+     "ema20": 1565.19,
+     "ema50": 1810.78,
+     "rsi2": 54.7,
      "aboveSma200": false,
      "donchianHi": 1842.1920166015625,
      "donchianLo": 1245.5218505859375
