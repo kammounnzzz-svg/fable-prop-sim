@@ -1,25 +1,6 @@
 [
  {
-  "id": "T24",
-  "symbol": "COST",
-  "side": "long",
-  "size": "41 sh",
-  "units": 41,
-  "entry": 1074.5548338134765,
-  "entryDate": "2026-12-10",
-  "tf": "1d",
-  "price": 1036.56005859375,
-  "stop": 1019.72,
-  "initialStop": 1019.72,
-  "riskUSD": 2248.42,
-  "riskNow": 2248.42,
-  "pnlUSD": -1588.36,
-  "r": -0.71,
-  "swapUSD": -30.36,
-  "bars": 3,
-  "setup": "dip",
-  "stage": "initial",
-  "thesis": "long COST: RSI(2) 14 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-  "exitPlan": ""
+  "id": "none",
+  "empty": true
  }
 ]

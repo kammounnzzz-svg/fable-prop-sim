@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-15",
+  "kind": "order",
+  "text": "O25 queued: long COST at next open, stop 58.56 away (dip, score 100, risk 2250 USD)",
+  "n": 38
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "close",
+  "text": "T24 long COST closed at 1019.51 (stop): -2294.94 USD, -1.02R",
+  "n": 37
+ },
+ {
   "date": "2026-12-10",
   "kind": "open",
   "text": "T24 long 41 sh COST at 1074.55, stop 1019.72, risk 2248 USD (dip)",
