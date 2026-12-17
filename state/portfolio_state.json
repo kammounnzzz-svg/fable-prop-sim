@@ -1100,7 +1100,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -1138,7 +1138,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 27,
-    "runs": 687,
+    "runs": 688,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -4419,20 +4419,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -4627,7 +4627,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -5011,7 +5011,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -5049,7 +5049,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 27,
-    "runs": 687,
+    "runs": 688,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -8330,20 +8330,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -8538,7 +8538,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -8922,7 +8922,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -8960,7 +8960,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 15,
-    "runs": 687,
+    "runs": 688,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -12083,20 +12083,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -12291,7 +12291,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -12585,7 +12585,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -12623,7 +12623,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 27,
-    "runs": 687,
+    "runs": 688,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -15904,20 +15904,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -16112,7 +16112,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -16496,7 +16496,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -16534,7 +16534,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 15,
-    "runs": 687,
+    "runs": 688,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -19656,20 +19656,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -19864,7 +19864,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -20158,7 +20158,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -20196,7 +20196,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 15,
-    "runs": 687,
+    "runs": 688,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -23318,20 +23318,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -23526,7 +23526,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -23820,7 +23820,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -23858,7 +23858,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 27,
-    "runs": 687,
+    "runs": 688,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -27139,20 +27139,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -27347,7 +27347,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -27731,7 +27731,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -27769,7 +27769,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 29,
-    "runs": 687,
+    "runs": 688,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -31076,20 +31076,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -31284,7 +31284,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -31683,7 +31683,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -31721,7 +31721,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 19,
-    "runs": 687,
+    "runs": 688,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -34893,20 +34893,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -35101,7 +35101,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -35425,7 +35425,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -35463,7 +35463,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 49,
-    "runs": 679,
+    "runs": 680,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of ftmo-200k",
     "lastCloses": {
      "EURUSD": {
@@ -38997,20 +38997,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -39205,7 +39205,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -39749,7 +39749,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -39787,7 +39787,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 49,
-    "runs": 679,
+    "runs": 680,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of brightfunded-200k",
     "lastCloses": {
      "EURUSD": {
@@ -43321,20 +43321,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -43529,7 +43529,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -44073,7 +44073,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -44111,7 +44111,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 27,
-    "runs": 679,
+    "runs": 680,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of fintokei-200k",
     "lastCloses": {
      "EURUSD": {
@@ -47349,20 +47349,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -47557,7 +47557,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -47941,7 +47941,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -47979,7 +47979,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 49,
-    "runs": 679,
+    "runs": 680,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of fundingpips-100k",
     "lastCloses": {
      "EURUSD": {
@@ -51513,20 +51513,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -51721,7 +51721,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -52265,7 +52265,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -52303,7 +52303,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 27,
-    "runs": 679,
+    "runs": 680,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of the5ers-100k",
     "lastCloses": {
      "EURUSD": {
@@ -55540,20 +55540,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -55748,7 +55748,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -56132,7 +56132,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -56170,7 +56170,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 27,
-    "runs": 679,
+    "runs": 680,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of cti-100k",
     "lastCloses": {
      "EURUSD": {
@@ -59407,20 +59407,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -59615,7 +59615,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -59999,7 +59999,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -60037,7 +60037,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 49,
-    "runs": 679,
+    "runs": 680,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of fundednext-200k",
     "lastCloses": {
      "EURUSD": {
@@ -63571,20 +63571,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -63779,7 +63779,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -64323,7 +64323,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -64361,7 +64361,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 49,
-    "runs": 679,
+    "runs": 680,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of ftp-200k",
     "lastCloses": {
      "EURUSD": {
@@ -67895,20 +67895,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -68103,7 +68103,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -68647,7 +68647,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -68685,7 +68685,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 27,
-    "runs": 679,
+    "runs": 680,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of lux-1m",
     "lastCloses": {
      "EURUSD": {
@@ -71922,20 +71922,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -72130,7 +72130,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -72514,7 +72514,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -72552,7 +72552,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 13,
-    "runs": 292,
+    "runs": 293,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -74450,20 +74450,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -74658,7 +74658,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -74937,7 +74937,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -74975,7 +74975,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 13,
-    "runs": 292,
+    "runs": 293,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -76873,20 +76873,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -77081,7 +77081,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -77360,7 +77360,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -77398,7 +77398,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 7,
-    "runs": 292,
+    "runs": 293,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -79218,20 +79218,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -79426,7 +79426,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -79660,7 +79660,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -79698,7 +79698,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 13,
-    "runs": 292,
+    "runs": 293,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -81596,20 +81596,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -81804,7 +81804,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -82083,7 +82083,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -82121,7 +82121,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 7,
-    "runs": 292,
+    "runs": 293,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -83940,20 +83940,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -84148,7 +84148,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -84382,7 +84382,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -84420,7 +84420,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 7,
-    "runs": 292,
+    "runs": 293,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -86239,20 +86239,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -86447,7 +86447,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -86681,7 +86681,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -86719,7 +86719,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 13,
-    "runs": 292,
+    "runs": 293,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -88617,20 +88617,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -88825,7 +88825,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -89104,7 +89104,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -89142,7 +89142,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 13,
-    "runs": 292,
+    "runs": 293,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -91040,20 +91040,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -91248,7 +91248,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
@@ -91527,7 +91527,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-17T00:22:02Z",
+    "lastRunAt": "2026-12-17T00:36:29Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -91565,7 +91565,7 @@
      "XAGUSD": 1797462000
     },
     "nextId": 7,
-    "runs": 292,
+    "runs": 293,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -93384,20 +93384,20 @@
     },
     {
      "symbol": "US30",
-     "date": "2026-12-15",
-     "close": 47713.51171875,
+     "date": "2026-12-16",
+     "close": 47916.421875,
      "regime": "down",
-     "adx": 26.6,
-     "atrPct": 1.67,
-     "distEma20Atr": -2.97,
-     "chg5Pct": -5.96,
-     "chg20Pct": -7.55,
-     "ema20": 50086.0,
-     "ema50": 50915.0,
-     "rsi2": 0.8,
+     "adx": 28.3,
+     "atrPct": 1.63,
+     "distEma20Atr": -2.51,
+     "chg5Pct": -5.56,
+     "chg20Pct": -5.6,
+     "ema20": 49879.0,
+     "ema50": 50797.0,
+     "rsi2": 24.6,
      "aboveSma200": false,
-     "donchianHi": 52324.0,
-     "donchianLo": 47998.859375
+     "donchianHi": 51463.53125,
+     "donchianLo": 47706.921875
     },
     {
      "symbol": "GER40",
@@ -93592,7 +93592,7 @@
      "close": 250.2899932861328,
      "regime": "down",
      "adx": 9.2,
-     "atrPct": 3.3,
+     "atrPct": 3.31,
      "distEma20Atr": -0.57,
      "chg5Pct": -2.82,
      "chg20Pct": -2.95,
