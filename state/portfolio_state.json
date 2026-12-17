@@ -1100,7 +1100,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -1134,11 +1134,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 27,
-    "runs": 689,
+    "runs": 690,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -1492,7 +1492,7 @@
     "lastWorst": 198924.75339133438,
     "lastDayPnl": 449.33986542967614,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-10-20": 716.4661321008149,
      "2026-10-22": -82.41702443567759,
@@ -4412,7 +4412,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -5020,7 +5020,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -5054,11 +5054,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 27,
-    "runs": 689,
+    "runs": 690,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -5412,7 +5412,7 @@
     "lastWorst": 198924.75339133438,
     "lastDayPnl": 449.33986542967614,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-10-20": 716.4661321008149,
      "2026-10-22": -82.41702443567759,
@@ -8332,7 +8332,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -8940,7 +8940,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -8974,11 +8974,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 15,
-    "runs": 689,
+    "runs": 690,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -9320,11 +9320,11 @@
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-16",
-    "lastEquity": 192331.46640535226,
-    "lastWorst": 192331.46640535226,
-    "lastDayPnl": -1853.2501414442086,
+    "lastEquity": 192300.51078414108,
+    "lastWorst": 192300.51078414108,
+    "lastDayPnl": -1884.205762655387,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-10-21": 215.1674247371282,
      "2026-10-28": -443.94197251869195,
@@ -12094,7 +12094,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -12612,7 +12612,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -12646,11 +12646,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 27,
-    "runs": 689,
+    "runs": 690,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -13004,7 +13004,7 @@
     "lastWorst": 99444.06503678845,
     "lastDayPnl": 224.66993271483807,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-10-20": 358.23306605040744,
      "2026-10-22": -40.714554239310615,
@@ -15924,7 +15924,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -16532,7 +16532,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -16566,11 +16566,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 15,
-    "runs": 689,
+    "runs": 690,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -16911,11 +16911,11 @@
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-16",
-    "lastEquity": 96183.05261596365,
-    "lastWorst": 96183.05261596365,
-    "lastDayPnl": -907.714354993077,
+    "lastEquity": 96167.89067904388,
+    "lastWorst": 96167.89067904388,
+    "lastDayPnl": -922.8762919128494,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-10-21": 106.06844881407727,
      "2026-10-28": -221.57950303843003,
@@ -19685,7 +19685,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -20203,7 +20203,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -20237,11 +20237,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 15,
-    "runs": 689,
+    "runs": 690,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -20582,11 +20582,11 @@
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-16",
-    "lastEquity": 96183.05261596365,
-    "lastWorst": 96183.05261596365,
-    "lastDayPnl": -907.714354993077,
+    "lastEquity": 96167.89067904388,
+    "lastWorst": 96167.89067904388,
+    "lastDayPnl": -922.8762919128494,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-10-21": 106.06844881407727,
      "2026-10-28": -221.57950303843003,
@@ -23356,7 +23356,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -23874,7 +23874,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -23908,11 +23908,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 27,
-    "runs": 689,
+    "runs": 690,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -24266,7 +24266,7 @@
     "lastWorst": 198924.75339133438,
     "lastDayPnl": 449.33986542967614,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-10-20": 716.4661321008149,
      "2026-10-22": -82.41702443567759,
@@ -27186,7 +27186,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -27794,7 +27794,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -27828,11 +27828,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 29,
-    "runs": 689,
+    "runs": 690,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -28187,7 +28187,7 @@
     "lastWorst": 194357.4202582551,
     "lastDayPnl": 354.74199902344844,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-10-20": 571.4620339375546,
      "2026-10-22": -66.5303691227759,
@@ -31132,7 +31132,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -31755,7 +31755,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -31789,11 +31789,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 19,
-    "runs": 689,
+    "runs": 690,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -32135,11 +32135,11 @@
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-16",
-    "lastEquity": 973259.3486750245,
-    "lastWorst": 973259.3486750245,
-    "lastDayPnl": -5635.393287248677,
+    "lastEquity": 973165.2183166476,
+    "lastWorst": 973165.2183166476,
+    "lastDayPnl": -5729.523645625566,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-10-21": 645.5022742113847,
      "2026-10-28": -1332.6088839979077,
@@ -34958,7 +34958,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -35506,7 +35506,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -35540,11 +35540,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 49,
-    "runs": 681,
+    "runs": 682,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of ftmo-200k",
     "lastCloses": {
      "EURUSD": {
@@ -35904,11 +35904,11 @@
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-16",
-    "lastEquity": 193811.7045944644,
-    "lastWorst": 193811.7045944644,
-    "lastDayPnl": -1362.4902802916768,
+    "lastEquity": 193796.54265754463,
+    "lastWorst": 193796.54265754463,
+    "lastDayPnl": -1377.6522172114346,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-10-22": 316.6515578371442,
      "2026-10-27": -678.770089758127,
@@ -39071,7 +39071,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -39839,7 +39839,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -39873,11 +39873,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 49,
-    "runs": 681,
+    "runs": 682,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of brightfunded-200k",
     "lastCloses": {
      "EURUSD": {
@@ -40237,11 +40237,11 @@
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-16",
-    "lastEquity": 193811.7045944644,
-    "lastWorst": 193811.7045944644,
-    "lastDayPnl": -1362.4902802916768,
+    "lastEquity": 193796.54265754463,
+    "lastWorst": 193796.54265754463,
+    "lastDayPnl": -1377.6522172114346,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-10-22": 316.6515578371442,
      "2026-10-27": -678.770089758127,
@@ -43404,7 +43404,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -44172,7 +44172,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -44206,11 +44206,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 27,
-    "runs": 681,
+    "runs": 682,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of fintokei-200k",
     "lastCloses": {
      "EURUSD": {
@@ -44554,11 +44554,11 @@
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-16",
-    "lastEquity": 193930.2013578347,
-    "lastWorst": 193930.2013578347,
-    "lastDayPnl": -1523.0751283102727,
+    "lastEquity": 193915.03942091495,
+    "lastWorst": 193915.03942091495,
+    "lastDayPnl": -1538.2370652300306,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-10-28": -332.760737778561,
      "2026-11-04": -1248.812310463427,
@@ -47441,7 +47441,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -48049,7 +48049,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -48083,11 +48083,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 49,
-    "runs": 681,
+    "runs": 682,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of fundingpips-100k",
     "lastCloses": {
      "EURUSD": {
@@ -48447,11 +48447,11 @@
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-16",
-    "lastEquity": 96857.00238032876,
-    "lastWorst": 96857.00238032876,
-    "lastDayPnl": -680.4962728941318,
+    "lastEquity": 96849.42141186888,
+    "lastWorst": 96849.42141186888,
+    "lastDayPnl": -688.0772413540108,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-10-22": 155.55058981473755,
      "2026-10-27": -302.0378887178909,
@@ -51614,7 +51614,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -52382,7 +52382,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -52416,11 +52416,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 27,
-    "runs": 681,
+    "runs": 682,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of the5ers-100k",
     "lastCloses": {
      "EURUSD": {
@@ -52763,11 +52763,11 @@
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-16",
-    "lastEquity": 96979.6240505437,
-    "lastWorst": 96979.6240505437,
-    "lastDayPnl": -756.4936233902408,
+    "lastEquity": 96972.04308208382,
+    "lastWorst": 96972.04308208382,
+    "lastDayPnl": -764.0745918501198,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-10-28": -165.98888566836453,
      "2026-11-04": -624.4061552317135,
@@ -55650,7 +55650,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -56258,7 +56258,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -56292,11 +56292,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 27,
-    "runs": 681,
+    "runs": 682,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of cti-100k",
     "lastCloses": {
      "EURUSD": {
@@ -56639,11 +56639,11 @@
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-16",
-    "lastEquity": 96979.6240505437,
-    "lastWorst": 96979.6240505437,
-    "lastDayPnl": -756.4936233902408,
+    "lastEquity": 96972.04308208382,
+    "lastWorst": 96972.04308208382,
+    "lastDayPnl": -764.0745918501198,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-10-28": -165.98888566836453,
      "2026-11-04": -624.4061552317135,
@@ -59526,7 +59526,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -60134,7 +60134,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -60168,11 +60168,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 49,
-    "runs": 681,
+    "runs": 682,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of fundednext-200k",
     "lastCloses": {
      "EURUSD": {
@@ -60532,11 +60532,11 @@
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-16",
-    "lastEquity": 193811.7045944644,
-    "lastWorst": 193811.7045944644,
-    "lastDayPnl": -1362.4902802916768,
+    "lastEquity": 193796.54265754463,
+    "lastWorst": 193796.54265754463,
+    "lastDayPnl": -1377.6522172114346,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-10-22": 316.6515578371442,
      "2026-10-27": -678.770089758127,
@@ -63699,7 +63699,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -64467,7 +64467,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -64501,11 +64501,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 49,
-    "runs": 681,
+    "runs": 682,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of ftp-200k",
     "lastCloses": {
      "EURUSD": {
@@ -64865,11 +64865,11 @@
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-16",
-    "lastEquity": 194972.4967082158,
-    "lastWorst": 194972.4967082158,
-    "lastDayPnl": -1074.1349103585526,
+    "lastEquity": 194960.49350815432,
+    "lastWorst": 194960.49350815432,
+    "lastDayPnl": -1086.1381104200264,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-10-22": 255.54739755278308,
      "2026-10-27": -537.4967643680384,
@@ -68032,7 +68032,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -68800,7 +68800,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -68834,11 +68834,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 27,
-    "runs": 681,
+    "runs": 682,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of lux-1m",
     "lastCloses": {
      "EURUSD": {
@@ -69181,11 +69181,11 @@
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-16",
-    "lastEquity": 981647.2600827441,
-    "lastWorst": 981647.2600827441,
-    "lastDayPnl": -4654.95612937666,
+    "lastEquity": 981600.5107772414,
+    "lastWorst": 981600.5107772414,
+    "lastDayPnl": -4701.705434879288,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-10-28": -999.0651797775148,
      "2026-11-04": -3765.8610780359672,
@@ -72068,7 +72068,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -72676,7 +72676,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -72710,11 +72710,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 13,
-    "runs": 294,
+    "runs": 295,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -73057,7 +73057,7 @@
     "lastWorst": 195693.5686235626,
     "lastDayPnl": 603.0613983398362,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-11-20": -3024.4038266305915,
      "2026-11-25": 1349.954489826777,
@@ -74605,7 +74605,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -75108,7 +75108,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -75142,11 +75142,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 13,
-    "runs": 294,
+    "runs": 295,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -75489,7 +75489,7 @@
     "lastWorst": 195693.5686235626,
     "lastDayPnl": 603.0613983398362,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-11-20": -3024.4038266305915,
      "2026-11-25": 1349.954489826777,
@@ -77037,7 +77037,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -77540,7 +77540,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -77574,11 +77574,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 7,
-    "runs": 294,
+    "runs": 295,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -77914,11 +77914,11 @@
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-16",
-    "lastEquity": 195367.6737022019,
-    "lastWorst": 195367.6737022019,
-    "lastDayPnl": -2496.2144762309617,
+    "lastEquity": 195325.97837567254,
+    "lastWorst": 195325.97837567254,
+    "lastDayPnl": -2537.9098027603177,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-11-20": -3024.4038266305915,
      "2026-12-03": 888.2920050634476
@@ -79391,7 +79391,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -79849,7 +79849,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -79883,11 +79883,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 13,
-    "runs": 294,
+    "runs": 295,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -80230,7 +80230,7 @@
     "lastWorst": 97828.51603243379,
     "lastDayPnl": 295.61833251953067,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-11-20": -1495.2108805814162,
      "2026-11-25": 645.6277994823716,
@@ -81778,7 +81778,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -82281,7 +82281,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -82315,11 +82315,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 7,
-    "runs": 294,
+    "runs": 295,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -82654,11 +82654,11 @@
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-16",
-    "lastEquity": 97700.82788383482,
-    "lastWorst": 97700.82788383482,
-    "lastDayPnl": -1248.1072381154809,
+    "lastEquity": 97679.98022057014,
+    "lastWorst": 97679.98022057014,
+    "lastDayPnl": -1268.9549013801588,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-11-20": -1495.2108805814162,
      "2026-12-03": 444.1460025317238
@@ -84131,7 +84131,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -84589,7 +84589,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -84623,11 +84623,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 7,
-    "runs": 294,
+    "runs": 295,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -84962,11 +84962,11 @@
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-16",
-    "lastEquity": 97700.82788383482,
-    "lastWorst": 97700.82788383482,
-    "lastDayPnl": -1248.1072381154809,
+    "lastEquity": 97679.98022057014,
+    "lastWorst": 97679.98022057014,
+    "lastDayPnl": -1268.9549013801588,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-11-20": -1495.2108805814162,
      "2026-12-03": 444.1460025317238
@@ -86439,7 +86439,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -86897,7 +86897,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -86931,11 +86931,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 13,
-    "runs": 294,
+    "runs": 295,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -87278,7 +87278,7 @@
     "lastWorst": 195693.5686235626,
     "lastDayPnl": 603.0613983398362,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-11-20": -3024.4038266305915,
      "2026-11-25": 1349.954489826777,
@@ -88826,7 +88826,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -89329,7 +89329,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -89363,11 +89363,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 13,
-    "runs": 294,
+    "runs": 295,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -89710,7 +89710,7 @@
     "lastWorst": 196530.17334746127,
     "lastDayPnl": 472.9893320312549,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-11-20": -2412.7266482109208,
      "2026-11-25": 1056.490035516608,
@@ -91258,7 +91258,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
@@ -91761,7 +91761,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-17T04:37:26Z",
+    "lastRunAt": "2026-12-17T06:17:00Z",
     "lastProcessed": {
      "EURUSD": "2026-12-16",
      "GBPUSD": "2026-12-16",
@@ -91795,11 +91795,11 @@
      "ETHUSD": "2026-12-15"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797476400,
-     "XAGUSD": 1797476400
+     "XAUUSD": 1797483600,
+     "XAGUSD": 1797483600
     },
     "nextId": 7,
-    "runs": 294,
+    "runs": 295,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-16",
@@ -92134,11 +92134,11 @@
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-16",
-    "lastEquity": 986069.0390411379,
-    "lastWorst": 986069.0390411379,
-    "lastDayPnl": -7488.643428692943,
+    "lastEquity": 985943.9530615499,
+    "lastWorst": 985943.9530615499,
+    "lastDayPnl": -7613.729408280924,
     "pragueDay": "2026-12-17",
-    "lastHourlyBar": "2026-12-17 03:00 UTC",
+    "lastHourlyBar": "2026-12-17 05:00 UTC",
     "realizedByDate": {
      "2026-11-20": -9107.193545359534,
      "2026-12-03": 2664.876015190343
@@ -93611,7 +93611,7 @@
     {
      "symbol": "US100",
      "date": "2026-12-16",
-     "close": 26252.681640625,
+     "close": 26252.6796875,
      "regime": "down",
      "adx": 25.0,
      "atrPct": 2.67,
