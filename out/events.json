@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-21",
+  "kind": "order",
+  "text": "O27 queued: long LLY at next open, stop 104.14 away (dip, score 99, risk 2250 USD)",
+  "n": 41
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "close",
+  "text": "T26 long COST closed at 1034.24 (mean reached (close back through the 5-day average)): +1202.14 USD, +0.54R",
+  "n": 40
+ },
+ {
   "date": "2026-12-16",
   "kind": "open",
   "text": "T26 long 38 sh COST at 1001.68, stop 943.12, risk 2225 USD (dip)",

@@ -1,6 +1,15 @@
 [
  {
-  "id": "none",
-  "empty": true
+  "id": "O27",
+  "symbol": "LLY",
+  "side": "long",
+  "setup": "dip",
+  "signalClose": 1314.469970703125,
+  "stopDist": 104.14,
+  "riskUSD": 2250.0,
+  "score": 99.1,
+  "createdDate": "2026-12-21",
+  "fills": "next open",
+  "reason": "long LLY: RSI(2) 1 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away"
  }
 ]
