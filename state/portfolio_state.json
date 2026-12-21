@@ -1100,7 +1100,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -1112,9 +1112,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -1134,11 +1134,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 27,
-    "runs": 735,
+    "runs": 736,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-18",
@@ -1181,16 +1181,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -1492,7 +1492,7 @@
     "lastWorst": 198461.27837938856,
     "lastDayPnl": 1480.9650900072884,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-10-20": 716.4661321008149,
      "2026-10-22": -82.41702443567759,
@@ -4413,6 +4413,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": 1480.97
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 198475.22,
+     "equity": 199956.19,
+     "worst": 198461.28,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": 1480.97
     }
    ],
    "journal": [],
@@ -4589,52 +4598,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -5164,7 +5173,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -5176,9 +5185,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -5198,11 +5207,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 27,
-    "runs": 735,
+    "runs": 736,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-18",
@@ -5245,16 +5254,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -5556,7 +5565,7 @@
     "lastWorst": 198461.27837938856,
     "lastDayPnl": 1480.9650900072884,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-10-20": 716.4661321008149,
      "2026-10-22": -82.41702443567759,
@@ -8477,6 +8486,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": 1480.97
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 198475.22,
+     "equity": 199956.19,
+     "worst": 198461.28,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": 1480.97
     }
    ],
    "journal": [],
@@ -8653,52 +8671,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -9228,7 +9246,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -9240,9 +9258,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -9262,11 +9280,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 15,
-    "runs": 735,
+    "runs": 736,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-18",
@@ -9309,16 +9327,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -9582,7 +9600,7 @@
     "attempt": 1,
     "phase": "challenge",
     "phaseStart": "2026-10-16",
-    "balance": 194184.71654679647,
+    "balance": 193426.15750915417,
     "dayStartBalance": 194184.71654679647,
     "peakBalance": 200215.16742473713,
     "tradingDays": [
@@ -9597,62 +9615,34 @@
      "2026-11-20",
      "2026-11-30",
      "2026-12-03",
-     "2026-12-14"
+     "2026-12-14",
+     "2026-12-21"
     ],
     "profitableDays": 0,
     "feesPaidEUR": 1499.0,
     "phaseHistory": [],
     "payouts": [],
     "lastPayoutDate": null,
-    "lossStreak": 0,
+    "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-21",
-    "lastEquity": 193463.41964600576,
-    "lastWorst": 193463.41964600576,
-    "lastDayPnl": -721.2969007907086,
+    "lastEquity": 193426.15750915417,
+    "lastWorst": 193426.15750915417,
+    "lastDayPnl": -758.5590376422915,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-10-21": 215.1674247371282,
      "2026-10-28": -443.94197251869195,
      "2026-11-04": -2280.4518604363793,
      "2026-11-06": -2256.8622553676214,
      "2026-11-20": -1495.2108805814162,
-     "2026-12-03": 446.0160909634364
+     "2026-12-03": 446.0160909634364,
+     "2026-12-21": -758.5590376422999
     }
    },
-   "positions": [
-    {
-     "id": "T14",
-     "orderId": "O13",
-     "symbol": "UK100",
-     "side": "long",
-     "units": 4.9,
-     "lots": 4.9,
-     "entry": 10792.2904296875,
-     "entryDate": "2026-12-14",
-     "stop": 10441.61248370384,
-     "initialStop": 10441.61248370384,
-     "stopDist": 350.6779459836598,
-     "riskUSD": 2217.96,
-     "atr": 116.89264866121994,
-     "setup": "dip",
-     "reason": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-     "extreme": 10792.2904296875,
-     "beDone": false,
-     "trailOn": false,
-     "swapUSD": -47.52101251016618,
-     "commUSD": 0.0,
-     "bars": 5,
-     "lastDate": "2026-12-18",
-     "exitNextOpen": "mean reached (close back through the 5-day average)",
-     "phase": "challenge",
-     "attempt": 1,
-     "strat": "mr",
-     "tf": "1d"
-    }
-   ],
+   "positions": [],
    "orders": [],
    "trades": [
     {
@@ -9798,6 +9788,30 @@
      "phase": "challenge",
      "attempt": 1,
      "strat": "tom"
+    },
+    {
+     "id": "T14",
+     "symbol": "UK100",
+     "side": "long",
+     "units": 4.9,
+     "lots": 4.9,
+     "entry": 10792.2904296875,
+     "exit": 10684.6001953125,
+     "entryDate": "2026-12-14",
+     "exitDate": "2026-12-21",
+     "bars": 6,
+     "grossUSD": -675.03,
+     "swapUSD": -83.53,
+     "commUSD": 0.0,
+     "netUSD": -758.56,
+     "r": -0.34,
+     "riskUSD": 2217.96,
+     "setup": "dip",
+     "reason": "mean reached (close back through the 5-day average)",
+     "thesis": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
+     "phase": "challenge",
+     "attempt": 1,
+     "strat": "mr"
     }
    ],
    "equity": [
@@ -12383,6 +12397,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": -721.3
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 193426.16,
+     "equity": 193426.16,
+     "worst": 193426.16,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": -758.56
     }
    ],
    "journal": [],
@@ -12559,52 +12582,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -13037,6 +13060,11 @@
      "date": "2026-12-14",
      "kind": "open",
      "text": "T14 long $4.9/pt UK100 at 10792.3, stop 10441.6, risk 2218 USD (dip)"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "close",
+     "text": "T14 long UK100 closed at 10684.6 (mean reached (close back through the 5-day average)): -758.56 USD, -0.34R"
     }
    ]
   },
@@ -13044,7 +13072,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -13056,9 +13084,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -13078,11 +13106,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 27,
-    "runs": 735,
+    "runs": 736,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-18",
@@ -13125,16 +13153,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -13436,7 +13464,7 @@
     "lastWorst": 99212.32753081554,
     "lastDayPnl": 740.4825450036442,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-10-20": 358.23306605040744,
      "2026-10-22": -40.714554239310615,
@@ -16357,6 +16385,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": 740.48
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 99219.3,
+     "equity": 99959.78,
+     "worst": 99212.33,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": 740.48
     }
    ],
    "journal": [],
@@ -16533,52 +16570,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -17108,7 +17145,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -17120,9 +17157,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -17142,11 +17179,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 15,
-    "runs": 735,
+    "runs": 736,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-18",
@@ -17189,16 +17226,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -17461,7 +17498,7 @@
     "attempt": 1,
     "phase": "challenge",
     "phaseStart": "2026-10-16",
-    "balance": 97090.76697095673,
+    "balance": 96719.22785047887,
     "dayStartBalance": 97090.76697095673,
     "peakBalance": 100106.06844881408,
     "tradingDays": [
@@ -17476,62 +17513,34 @@
      "2026-11-20",
      "2026-11-30",
      "2026-12-03",
-     "2026-12-14"
+     "2026-12-14",
+     "2026-12-21"
     ],
     "profitableDays": 0,
     "feesPaidEUR": 575.0,
     "phaseHistory": [],
     "payouts": [],
     "lastPayoutDate": null,
-    "lossStreak": 0,
+    "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-21",
-    "lastEquity": 96737.47869301842,
-    "lastWorst": 96737.47869301842,
-    "lastDayPnl": -353.28827793830715,
+    "lastEquity": 96719.22785047887,
+    "lastWorst": 96719.22785047887,
+    "lastDayPnl": -371.53912047785707,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-10-21": 106.06844881407727,
      "2026-10-28": -221.57950303843003,
      "2026-11-04": -1140.2259302181897,
      "2026-11-06": -1128.4311276838107,
      "2026-11-20": -747.6054402907081,
-     "2026-12-03": 222.54052337379002
+     "2026-12-03": 222.54052337379002,
+     "2026-12-21": -371.5391204778611
     }
    },
-   "positions": [
-    {
-     "id": "T14",
-     "orderId": "O13",
-     "symbol": "UK100",
-     "side": "long",
-     "units": 2.4,
-     "lots": 2.4,
-     "entry": 10792.2904296875,
-     "entryDate": "2026-12-14",
-     "stop": 10441.61248370384,
-     "initialStop": 10441.61248370384,
-     "stopDist": 350.6779459836598,
-     "riskUSD": 1086.35,
-     "atr": 116.89264866121994,
-     "setup": "dip",
-     "reason": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-     "extreme": 10792.2904296875,
-     "beDone": false,
-     "trailOn": false,
-     "swapUSD": -23.27559796416302,
-     "commUSD": 0.0,
-     "bars": 5,
-     "lastDate": "2026-12-18",
-     "exitNextOpen": "mean reached (close back through the 5-day average)",
-     "phase": "challenge",
-     "attempt": 1,
-     "strat": "mr",
-     "tf": "1d"
-    }
-   ],
+   "positions": [],
    "orders": [],
    "trades": [
     {
@@ -17677,6 +17686,30 @@
      "phase": "challenge",
      "attempt": 1,
      "strat": "tom"
+    },
+    {
+     "id": "T14",
+     "symbol": "UK100",
+     "side": "long",
+     "units": 2.4,
+     "lots": 2.4,
+     "entry": 10792.2904296875,
+     "exit": 10684.6001953125,
+     "entryDate": "2026-12-14",
+     "exitDate": "2026-12-21",
+     "bars": 6,
+     "grossUSD": -330.63,
+     "swapUSD": -40.91,
+     "commUSD": 0.0,
+     "netUSD": -371.54,
+     "r": -0.34,
+     "riskUSD": 1086.35,
+     "setup": "dip",
+     "reason": "mean reached (close back through the 5-day average)",
+     "thesis": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
+     "phase": "challenge",
+     "attempt": 1,
+     "strat": "mr"
     }
    ],
    "equity": [
@@ -20262,6 +20295,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": -353.29
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 96719.23,
+     "equity": 96719.23,
+     "worst": 96719.23,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": -371.54
     }
    ],
    "journal": [],
@@ -20438,52 +20480,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -20916,6 +20958,11 @@
      "date": "2026-12-14",
      "kind": "open",
      "text": "T14 long $2.4/pt UK100 at 10792.3, stop 10441.6, risk 1086 USD (dip)"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "close",
+     "text": "T14 long UK100 closed at 10684.6 (mean reached (close back through the 5-day average)): -371.54 USD, -0.34R"
     }
    ]
   },
@@ -20923,7 +20970,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -20935,9 +20982,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -20957,11 +21004,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 15,
-    "runs": 735,
+    "runs": 736,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-18",
@@ -21004,16 +21051,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -21276,7 +21323,7 @@
     "attempt": 1,
     "phase": "challenge",
     "phaseStart": "2026-10-16",
-    "balance": 97090.76697095673,
+    "balance": 96719.22785047887,
     "dayStartBalance": 97090.76697095673,
     "peakBalance": 100106.06844881408,
     "tradingDays": [
@@ -21291,62 +21338,34 @@
      "2026-11-20",
      "2026-11-30",
      "2026-12-03",
-     "2026-12-14"
+     "2026-12-14",
+     "2026-12-21"
     ],
     "profitableDays": 0,
     "feesPaidEUR": 549.0,
     "phaseHistory": [],
     "payouts": [],
     "lastPayoutDate": null,
-    "lossStreak": 0,
+    "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-21",
-    "lastEquity": 96737.47869301842,
-    "lastWorst": 96737.47869301842,
-    "lastDayPnl": -353.28827793830715,
+    "lastEquity": 96719.22785047887,
+    "lastWorst": 96719.22785047887,
+    "lastDayPnl": -371.53912047785707,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-10-21": 106.06844881407727,
      "2026-10-28": -221.57950303843003,
      "2026-11-04": -1140.2259302181897,
      "2026-11-06": -1128.4311276838107,
      "2026-11-20": -747.6054402907081,
-     "2026-12-03": 222.54052337379002
+     "2026-12-03": 222.54052337379002,
+     "2026-12-21": -371.5391204778611
     }
    },
-   "positions": [
-    {
-     "id": "T14",
-     "orderId": "O13",
-     "symbol": "UK100",
-     "side": "long",
-     "units": 2.4,
-     "lots": 2.4,
-     "entry": 10792.2904296875,
-     "entryDate": "2026-12-14",
-     "stop": 10441.61248370384,
-     "initialStop": 10441.61248370384,
-     "stopDist": 350.6779459836598,
-     "riskUSD": 1086.35,
-     "atr": 116.89264866121994,
-     "setup": "dip",
-     "reason": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-     "extreme": 10792.2904296875,
-     "beDone": false,
-     "trailOn": false,
-     "swapUSD": -23.27559796416302,
-     "commUSD": 0.0,
-     "bars": 5,
-     "lastDate": "2026-12-18",
-     "exitNextOpen": "mean reached (close back through the 5-day average)",
-     "phase": "challenge",
-     "attempt": 1,
-     "strat": "mr",
-     "tf": "1d"
-    }
-   ],
+   "positions": [],
    "orders": [],
    "trades": [
     {
@@ -21492,6 +21511,30 @@
      "phase": "challenge",
      "attempt": 1,
      "strat": "tom"
+    },
+    {
+     "id": "T14",
+     "symbol": "UK100",
+     "side": "long",
+     "units": 2.4,
+     "lots": 2.4,
+     "entry": 10792.2904296875,
+     "exit": 10684.6001953125,
+     "entryDate": "2026-12-14",
+     "exitDate": "2026-12-21",
+     "bars": 6,
+     "grossUSD": -330.63,
+     "swapUSD": -40.91,
+     "commUSD": 0.0,
+     "netUSD": -371.54,
+     "r": -0.34,
+     "riskUSD": 1086.35,
+     "setup": "dip",
+     "reason": "mean reached (close back through the 5-day average)",
+     "thesis": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
+     "phase": "challenge",
+     "attempt": 1,
+     "strat": "mr"
     }
    ],
    "equity": [
@@ -24077,6 +24120,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": -353.29
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 96719.23,
+     "equity": 96719.23,
+     "worst": 96719.23,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": -371.54
     }
    ],
    "journal": [],
@@ -24253,52 +24305,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -24731,6 +24783,11 @@
      "date": "2026-12-14",
      "kind": "open",
      "text": "T14 long $2.4/pt UK100 at 10792.3, stop 10441.6, risk 1086 USD (dip)"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "close",
+     "text": "T14 long UK100 closed at 10684.6 (mean reached (close back through the 5-day average)): -371.54 USD, -0.34R"
     }
    ]
   },
@@ -24738,7 +24795,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -24750,9 +24807,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -24772,11 +24829,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 27,
-    "runs": 735,
+    "runs": 736,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-18",
@@ -24819,16 +24876,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -25130,7 +25187,7 @@
     "lastWorst": 198461.27837938856,
     "lastDayPnl": 1480.9650900072884,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-10-20": 716.4661321008149,
      "2026-10-22": -82.41702443567759,
@@ -28051,6 +28108,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": 1480.97
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 198475.22,
+     "equity": 199956.19,
+     "worst": 198461.28,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": 1480.97
     }
    ],
    "journal": [],
@@ -28227,52 +28293,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -28802,7 +28868,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -28814,9 +28880,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -28836,11 +28902,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 29,
-    "runs": 735,
+    "runs": 736,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-18",
@@ -28883,16 +28949,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -29195,7 +29261,7 @@
     "lastWorst": 193991.5189330347,
     "lastDayPnl": 1169.1829657952185,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-10-20": 571.4620339375546,
      "2026-10-22": -66.5303691227759,
@@ -32141,6 +32207,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": 1169.18
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 194002.53,
+     "equity": 195171.71,
+     "worst": 193991.52,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": 1169.18
     }
    ],
    "journal": [],
@@ -32317,52 +32392,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -32907,7 +32982,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-18T17:35:10Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -32919,9 +32994,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -32941,11 +33016,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 19,
-    "runs": 735,
+    "runs": 736,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-18",
@@ -32988,16 +33063,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -33260,7 +33335,7 @@
     "attempt": 1,
     "phase": "challenge",
     "phaseStart": "2026-10-16",
-    "balance": 978894.7419622731,
+    "balance": 976588.1032559731,
     "dayStartBalance": 978894.7419622731,
     "peakBalance": 1000645.5022742114,
     "tradingDays": [
@@ -33276,22 +33351,23 @@
      "2026-11-20",
      "2026-11-30",
      "2026-12-03",
-     "2026-12-14"
+     "2026-12-14",
+     "2026-12-21"
     ],
     "profitableDays": 0,
     "feesPaidEUR": 999.0,
     "phaseHistory": [],
     "payouts": [],
     "lastPayoutDate": null,
-    "lossStreak": 0,
+    "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-21",
-    "lastEquity": 976701.4105700728,
-    "lastWorst": 976701.4105700728,
-    "lastDayPnl": -2193.3313922003144,
+    "lastEquity": 976588.1032559731,
+    "lastWorst": 976588.1032559731,
+    "lastDayPnl": -2306.6387063000584,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-10-21": 645.5022742113847,
      "2026-10-28": -1332.6088839979077,
@@ -33299,40 +33375,11 @@
      "2026-11-06": -6776.214851527722,
      "2026-11-19": -4569.174297281495,
      "2026-11-20": -4553.596772679767,
-     "2026-12-03": 2324.793330406212
+     "2026-12-03": 2324.793330406212,
+     "2026-12-21": -2306.6387063000548
     }
    },
-   "positions": [
-    {
-     "id": "T18",
-     "orderId": "O17",
-     "symbol": "UK100",
-     "side": "long",
-     "units": 14.9,
-     "lots": 14.9,
-     "entry": 10792.2904296875,
-     "entryDate": "2026-12-14",
-     "stop": 10441.61248370384,
-     "initialStop": 10441.61248370384,
-     "stopDist": 350.6779459836598,
-     "riskUSD": 6744.42,
-     "atr": 116.89264866121994,
-     "setup": "dip",
-     "reason": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-     "extreme": 10792.2904296875,
-     "beDone": false,
-     "trailOn": false,
-     "swapUSD": -144.50267069417876,
-     "commUSD": 0.0,
-     "bars": 5,
-     "lastDate": "2026-12-18",
-     "exitNextOpen": "mean reached (close back through the 5-day average)",
-     "phase": "challenge",
-     "attempt": 1,
-     "strat": "mr",
-     "tf": "1d"
-    }
-   ],
+   "positions": [],
    "orders": [],
    "trades": [
     {
@@ -33526,6 +33573,30 @@
      "phase": "challenge",
      "attempt": 1,
      "strat": "tom"
+    },
+    {
+     "id": "T18",
+     "symbol": "UK100",
+     "side": "long",
+     "units": 14.9,
+     "lots": 14.9,
+     "entry": 10792.2904296875,
+     "exit": 10684.6001953125,
+     "entryDate": "2026-12-14",
+     "exitDate": "2026-12-21",
+     "bars": 6,
+     "grossUSD": -2052.63,
+     "swapUSD": -254.01,
+     "commUSD": 0.0,
+     "netUSD": -2306.64,
+     "r": -0.34,
+     "riskUSD": 6744.42,
+     "setup": "dip",
+     "reason": "mean reached (close back through the 5-day average)",
+     "thesis": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
+     "phase": "challenge",
+     "attempt": 1,
+     "strat": "mr"
     }
    ],
    "equity": [
@@ -36111,6 +36182,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": -2193.33
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 976588.1,
+     "equity": 976588.1,
+     "worst": 976588.1,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": -2306.64
     }
    ],
    "journal": [],
@@ -36287,52 +36367,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -36795,6 +36875,11 @@
      "date": "2026-12-14",
      "kind": "open",
      "text": "T18 long $14.9/pt UK100 at 10792.3, stop 10441.6, risk 6744 USD (dip)"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "close",
+     "text": "T18 long UK100 closed at 10684.6 (mean reached (close back through the 5-day average)): -2306.64 USD, -0.34R"
     }
    ]
   },
@@ -36802,7 +36887,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -36814,9 +36899,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -36836,11 +36921,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 49,
-    "runs": 727,
+    "runs": 728,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of ftmo-200k",
     "lastCloses": {
      "EURUSD": {
@@ -36884,16 +36969,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -37154,7 +37239,7 @@
     "attempt": 1,
     "phase": "funded",
     "phaseStart": "2026-10-19",
-    "balance": 195174.09987475607,
+    "balance": 194802.5607542782,
     "dayStartBalance": 195174.09987475607,
     "peakBalance": 200316.58155783714,
     "tradingDays": [
@@ -37189,22 +37274,23 @@
      "2026-12-10",
      "2026-12-14",
      "2026-12-15",
-     "2026-12-16"
+     "2026-12-16",
+     "2026-12-21"
     ],
     "profitableDays": 0,
     "feesPaidEUR": 1080.0,
     "phaseHistory": [],
     "payouts": [],
     "lastPayoutDate": null,
-    "lossStreak": 2,
+    "lossStreak": 3,
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-21",
-    "lastEquity": 195446.48521813122,
-    "lastWorst": 195131.85648937276,
-    "lastDayPnl": 272.3853433751501,
+    "lastEquity": 195428.23437559165,
+    "lastWorst": 194783.59296685905,
+    "lastDayPnl": 254.13450083558564,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-10-22": 316.6515578371442,
      "2026-10-27": -678.770089758127,
@@ -37222,39 +37308,11 @@
      "2026-12-03": 571.8599864933251,
      "2026-12-08": 28.680677389945238,
      "2026-12-09": -251.30400084533662,
-     "2026-12-15": -1119.4825970505767
+     "2026-12-15": -1119.4825970505767,
+     "2026-12-21": -371.5391204778611
     }
    },
    "positions": [
-    {
-     "id": "T45",
-     "orderId": "O43",
-     "symbol": "UK100",
-     "side": "long",
-     "units": 2.4,
-     "lots": 2.4,
-     "entry": 10792.2904296875,
-     "entryDate": "2026-12-14",
-     "stop": 10441.61248370384,
-     "initialStop": 10441.61248370384,
-     "stopDist": 350.6779459836598,
-     "riskUSD": 1086.35,
-     "atr": 116.89264866121994,
-     "setup": "dip",
-     "reason": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-     "extreme": 10792.2904296875,
-     "beDone": false,
-     "trailOn": false,
-     "swapUSD": -23.27559796416302,
-     "commUSD": 0.0,
-     "bars": 5,
-     "lastDate": "2026-12-18",
-     "exitNextOpen": "mean reached (close back through the 5-day average)",
-     "phase": "funded",
-     "attempt": 1,
-     "strat": "mr",
-     "tf": "1d"
-    },
     {
      "id": "T46",
      "orderId": "O44",
@@ -37816,6 +37874,30 @@
      "setup": "dip",
      "reason": "stop",
      "thesis": "long COST: RSI(2) 14 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
+     "phase": "funded",
+     "attempt": 1,
+     "strat": "mr"
+    },
+    {
+     "id": "T45",
+     "symbol": "UK100",
+     "side": "long",
+     "units": 2.4,
+     "lots": 2.4,
+     "entry": 10792.2904296875,
+     "exit": 10684.6001953125,
+     "entryDate": "2026-12-14",
+     "exitDate": "2026-12-21",
+     "bars": 6,
+     "grossUSD": -330.63,
+     "swapUSD": -40.91,
+     "commUSD": 0.0,
+     "netUSD": -371.54,
+     "r": -0.34,
+     "riskUSD": 1086.35,
+     "setup": "dip",
+     "reason": "mean reached (close back through the 5-day average)",
+     "thesis": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
      "phase": "funded",
      "attempt": 1,
      "strat": "mr"
@@ -40368,6 +40450,15 @@
      "phase": "funded",
      "attempt": 1,
      "dayPnl": 272.39
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 194802.56,
+     "equity": 195428.23,
+     "worst": 194783.59,
+     "phase": "funded",
+     "attempt": 1,
+     "dayPnl": 254.13
     }
    ],
    "journal": [],
@@ -40544,52 +40635,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -41272,6 +41363,11 @@
      "date": "2026-12-16",
      "kind": "open",
      "text": "T48 long 19 sh COST at 1001.68, stop 943.12, risk 1113 USD (dip)"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "close",
+     "text": "T45 long UK100 closed at 10684.6 (mean reached (close back through the 5-day average)): -371.54 USD, -0.34R"
     }
    ]
   },
@@ -41279,7 +41375,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -41291,9 +41387,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -41313,11 +41409,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 49,
-    "runs": 727,
+    "runs": 728,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of brightfunded-200k",
     "lastCloses": {
      "EURUSD": {
@@ -41361,16 +41457,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -41631,7 +41727,7 @@
     "attempt": 1,
     "phase": "funded",
     "phaseStart": "2026-10-19",
-    "balance": 195174.09987475607,
+    "balance": 194802.5607542782,
     "dayStartBalance": 195174.09987475607,
     "peakBalance": 200316.58155783714,
     "tradingDays": [
@@ -41666,22 +41762,23 @@
      "2026-12-10",
      "2026-12-14",
      "2026-12-15",
-     "2026-12-16"
+     "2026-12-16",
+     "2026-12-21"
     ],
     "profitableDays": 0,
     "feesPaidEUR": 997.0,
     "phaseHistory": [],
     "payouts": [],
     "lastPayoutDate": null,
-    "lossStreak": 2,
+    "lossStreak": 3,
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-21",
-    "lastEquity": 195446.48521813122,
-    "lastWorst": 195131.85648937276,
-    "lastDayPnl": 272.3853433751501,
+    "lastEquity": 195428.23437559165,
+    "lastWorst": 194783.59296685905,
+    "lastDayPnl": 254.13450083558564,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-10-22": 316.6515578371442,
      "2026-10-27": -678.770089758127,
@@ -41699,39 +41796,11 @@
      "2026-12-03": 571.8599864933251,
      "2026-12-08": 28.680677389945238,
      "2026-12-09": -251.30400084533662,
-     "2026-12-15": -1119.4825970505767
+     "2026-12-15": -1119.4825970505767,
+     "2026-12-21": -371.5391204778611
     }
    },
    "positions": [
-    {
-     "id": "T45",
-     "orderId": "O43",
-     "symbol": "UK100",
-     "side": "long",
-     "units": 2.4,
-     "lots": 2.4,
-     "entry": 10792.2904296875,
-     "entryDate": "2026-12-14",
-     "stop": 10441.61248370384,
-     "initialStop": 10441.61248370384,
-     "stopDist": 350.6779459836598,
-     "riskUSD": 1086.35,
-     "atr": 116.89264866121994,
-     "setup": "dip",
-     "reason": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-     "extreme": 10792.2904296875,
-     "beDone": false,
-     "trailOn": false,
-     "swapUSD": -23.27559796416302,
-     "commUSD": 0.0,
-     "bars": 5,
-     "lastDate": "2026-12-18",
-     "exitNextOpen": "mean reached (close back through the 5-day average)",
-     "phase": "funded",
-     "attempt": 1,
-     "strat": "mr",
-     "tf": "1d"
-    },
     {
      "id": "T46",
      "orderId": "O44",
@@ -42293,6 +42362,30 @@
      "setup": "dip",
      "reason": "stop",
      "thesis": "long COST: RSI(2) 14 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
+     "phase": "funded",
+     "attempt": 1,
+     "strat": "mr"
+    },
+    {
+     "id": "T45",
+     "symbol": "UK100",
+     "side": "long",
+     "units": 2.4,
+     "lots": 2.4,
+     "entry": 10792.2904296875,
+     "exit": 10684.6001953125,
+     "entryDate": "2026-12-14",
+     "exitDate": "2026-12-21",
+     "bars": 6,
+     "grossUSD": -330.63,
+     "swapUSD": -40.91,
+     "commUSD": 0.0,
+     "netUSD": -371.54,
+     "r": -0.34,
+     "riskUSD": 1086.35,
+     "setup": "dip",
+     "reason": "mean reached (close back through the 5-day average)",
+     "thesis": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
      "phase": "funded",
      "attempt": 1,
      "strat": "mr"
@@ -44845,6 +44938,15 @@
      "phase": "funded",
      "attempt": 1,
      "dayPnl": 272.39
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 194802.56,
+     "equity": 195428.23,
+     "worst": 194783.59,
+     "phase": "funded",
+     "attempt": 1,
+     "dayPnl": 254.13
     }
    ],
    "journal": [],
@@ -45021,52 +45123,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -45749,6 +45851,11 @@
      "date": "2026-12-16",
      "kind": "open",
      "text": "T48 long 19 sh COST at 1001.68, stop 943.12, risk 1113 USD (dip)"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "close",
+     "text": "T45 long UK100 closed at 10684.6 (mean reached (close back through the 5-day average)): -371.54 USD, -0.34R"
     }
    ]
   },
@@ -45756,7 +45863,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -45768,9 +45875,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -45790,11 +45897,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 27,
-    "runs": 727,
+    "runs": 728,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of fintokei-200k",
     "lastCloses": {
      "EURUSD": {
@@ -45838,16 +45945,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -46111,7 +46218,7 @@
     "attempt": 1,
     "phase": "funded",
     "phaseStart": "2026-10-19",
-    "balance": 195453.27648614498,
+    "balance": 195081.73736566713,
     "dayStartBalance": 195453.27648614498,
     "peakBalance": 200000.0,
     "tradingDays": [
@@ -46127,61 +46234,34 @@
      "2026-11-20",
      "2026-11-30",
      "2026-12-03",
-     "2026-12-14"
+     "2026-12-14",
+     "2026-12-21"
     ],
     "profitableDays": 0,
     "feesPaidEUR": 1499.0,
     "phaseHistory": [],
     "payouts": [],
     "lastPayoutDate": null,
-    "lossStreak": 0,
+    "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-21",
-    "lastEquity": 194732.41569171473,
-    "lastWorst": 194732.41569171473,
-    "lastDayPnl": -720.8607944302494,
+    "lastEquity": 194714.16484917517,
+    "lastWorst": 194714.16484917517,
+    "lastDayPnl": -739.1116369698138,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-10-28": -332.760737778561,
      "2026-11-04": -1248.812310463427,
      "2026-11-06": -1128.4311276838107,
      "2026-11-19": -747.0513109623736,
      "2026-11-20": -1499.8685585691508,
-     "2026-12-03": 410.2005316023017
+     "2026-12-03": 410.2005316023017,
+     "2026-12-21": -371.5391204778611
     }
    },
    "positions": [
-    {
-     "id": "T25",
-     "orderId": "O23",
-     "symbol": "UK100",
-     "side": "long",
-     "units": 2.4,
-     "lots": 2.4,
-     "entry": 10792.2904296875,
-     "entryDate": "2026-12-14",
-     "stop": 10441.61248370384,
-     "initialStop": 10441.61248370384,
-     "stopDist": 350.6779459836598,
-     "riskUSD": 1086.35,
-     "atr": 116.89264866121994,
-     "setup": "dip",
-     "reason": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-     "extreme": 10792.2904296875,
-     "beDone": false,
-     "trailOn": false,
-     "swapUSD": -23.27559796416302,
-     "commUSD": 0.0,
-     "bars": 5,
-     "lastDate": "2026-12-18",
-     "exitNextOpen": "mean reached (close back through the 5-day average)",
-     "phase": "funded",
-     "attempt": 1,
-     "strat": "mr",
-     "tf": "1d"
-    },
     {
      "id": "T26",
      "orderId": "O24",
@@ -46477,6 +46557,30 @@
      "phase": "funded",
      "attempt": 1,
      "strat": "tom"
+    },
+    {
+     "id": "T25",
+     "symbol": "UK100",
+     "side": "long",
+     "units": 2.4,
+     "lots": 2.4,
+     "entry": 10792.2904296875,
+     "exit": 10684.6001953125,
+     "entryDate": "2026-12-14",
+     "exitDate": "2026-12-21",
+     "bars": 6,
+     "grossUSD": -330.63,
+     "swapUSD": -40.91,
+     "commUSD": 0.0,
+     "netUSD": -371.54,
+     "r": -0.34,
+     "riskUSD": 1086.35,
+     "setup": "dip",
+     "reason": "mean reached (close back through the 5-day average)",
+     "thesis": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
+     "phase": "funded",
+     "attempt": 1,
+     "strat": "mr"
     }
    ],
    "equity": [
@@ -49026,6 +49130,15 @@
      "phase": "funded",
      "attempt": 1,
      "dayPnl": -720.86
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 195081.74,
+     "equity": 194714.16,
+     "worst": 194714.16,
+     "phase": "funded",
+     "attempt": 1,
+     "dayPnl": -739.11
     }
    ],
    "journal": [],
@@ -49202,52 +49315,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -49770,6 +49883,11 @@
      "date": "2026-12-14",
      "kind": "open",
      "text": "T26 long $6.1/pt AUS200 at 8875.5, stop 8595.5, risk 1114 USD (dip)"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "close",
+     "text": "T25 long UK100 closed at 10684.6 (mean reached (close back through the 5-day average)): -371.54 USD, -0.34R"
     }
    ]
   },
@@ -49777,7 +49895,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -49789,9 +49907,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -49811,11 +49929,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 49,
-    "runs": 727,
+    "runs": 728,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of fundingpips-100k",
     "lastCloses": {
      "EURUSD": {
@@ -49859,16 +49977,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -50129,7 +50247,7 @@
     "attempt": 1,
     "phase": "funded",
     "phaseStart": "2026-10-19",
-    "balance": 97537.4536532229,
+    "balance": 97351.68409298397,
     "dayStartBalance": 97537.4536532229,
     "peakBalance": 100155.51558981473,
     "tradingDays": [
@@ -50164,22 +50282,23 @@
      "2026-12-10",
      "2026-12-14",
      "2026-12-15",
-     "2026-12-16"
+     "2026-12-16",
+     "2026-12-21"
     ],
     "profitableDays": 0,
     "feesPaidEUR": 450.0,
     "phaseHistory": [],
     "payouts": [],
     "lastPayoutDate": null,
-    "lossStreak": 2,
+    "lossStreak": 3,
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-21",
-    "lastEquity": 97655.28551983046,
-    "lastWorst": 97516.63304944002,
-    "lastDayPnl": 117.83186660756473,
+    "lastEquity": 97646.16009856068,
+    "lastWorst": 97342.50128818318,
+    "lastDayPnl": 108.7064453377825,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-10-22": 155.55058981473755,
      "2026-10-27": -302.0378887178909,
@@ -50197,39 +50316,11 @@
      "2026-12-03": 285.92999324666255,
      "2026-12-08": 14.045229742013992,
      "2026-12-09": -120.191478665161,
-     "2026-12-15": -559.7412985252884
+     "2026-12-15": -559.7412985252884,
+     "2026-12-21": -185.76956023893055
     }
    },
    "positions": [
-    {
-     "id": "T45",
-     "orderId": "O43",
-     "symbol": "UK100",
-     "side": "long",
-     "units": 1.2,
-     "lots": 1.2,
-     "entry": 10792.2904296875,
-     "entryDate": "2026-12-14",
-     "stop": 10441.61248370384,
-     "initialStop": 10441.61248370384,
-     "stopDist": 350.6779459836598,
-     "riskUSD": 543.17,
-     "atr": 116.89264866121994,
-     "setup": "dip",
-     "reason": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-     "extreme": 10792.2904296875,
-     "beDone": false,
-     "trailOn": false,
-     "swapUSD": -11.63779898208151,
-     "commUSD": 0.0,
-     "bars": 5,
-     "lastDate": "2026-12-18",
-     "exitNextOpen": "mean reached (close back through the 5-day average)",
-     "phase": "funded",
-     "attempt": 1,
-     "strat": "mr",
-     "tf": "1d"
-    },
     {
      "id": "T46",
      "orderId": "O44",
@@ -50791,6 +50882,30 @@
      "setup": "dip",
      "reason": "stop",
      "thesis": "long COST: RSI(2) 14 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
+     "phase": "funded",
+     "attempt": 1,
+     "strat": "mr"
+    },
+    {
+     "id": "T45",
+     "symbol": "UK100",
+     "side": "long",
+     "units": 1.2,
+     "lots": 1.2,
+     "entry": 10792.2904296875,
+     "exit": 10684.6001953125,
+     "entryDate": "2026-12-14",
+     "exitDate": "2026-12-21",
+     "bars": 6,
+     "grossUSD": -165.31,
+     "swapUSD": -20.46,
+     "commUSD": 0.0,
+     "netUSD": -185.77,
+     "r": -0.34,
+     "riskUSD": 543.17,
+     "setup": "dip",
+     "reason": "mean reached (close back through the 5-day average)",
+     "thesis": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
      "phase": "funded",
      "attempt": 1,
      "strat": "mr"
@@ -53343,6 +53458,15 @@
      "phase": "funded",
      "attempt": 1,
      "dayPnl": 117.83
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 97351.68,
+     "equity": 97646.16,
+     "worst": 97342.5,
+     "phase": "funded",
+     "attempt": 1,
+     "dayPnl": 108.71
     }
    ],
    "journal": [],
@@ -53519,52 +53643,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -54247,6 +54371,11 @@
      "date": "2026-12-16",
      "kind": "open",
      "text": "T48 long 9 sh COST at 1001.68, stop 943.12, risk 527 USD (dip)"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "close",
+     "text": "T45 long UK100 closed at 10684.6 (mean reached (close back through the 5-day average)): -185.77 USD, -0.34R"
     }
    ]
   },
@@ -54254,7 +54383,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -54266,9 +54395,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -54288,11 +54417,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 27,
-    "runs": 727,
+    "runs": 728,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of the5ers-100k",
     "lastCloses": {
      "EURUSD": {
@@ -54336,16 +54465,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -54608,7 +54737,7 @@
     "attempt": 1,
     "phase": "funded",
     "phaseStart": "2026-10-19",
-    "balance": 97736.11767393394,
+    "balance": 97550.34811369501,
     "dayStartBalance": 97736.11767393394,
     "peakBalance": 100000.0,
     "tradingDays": [
@@ -54624,61 +54753,34 @@
      "2026-11-20",
      "2026-11-30",
      "2026-12-03",
-     "2026-12-14"
+     "2026-12-14",
+     "2026-12-21"
     ],
     "profitableDays": 0,
     "feesPaidEUR": 575.0,
     "phaseHistory": [],
     "payouts": [],
     "lastPayoutDate": null,
-    "lossStreak": 0,
+    "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-21",
-    "lastEquity": 97378.70016619826,
-    "lastWorst": 97378.70016619826,
-    "lastDayPnl": -357.41750773567765,
+    "lastEquity": 97369.57474492848,
+    "lastWorst": 97369.57474492848,
+    "lastDayPnl": -366.5429290054599,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-10-28": -165.98888566836453,
      "2026-11-04": -624.4061552317135,
      "2026-11-06": -562.8085424856911,
      "2026-11-19": -364.8390123304615,
      "2026-11-20": -736.0034807979375,
-     "2026-12-03": 190.1637504481198
+     "2026-12-03": 190.1637504481198,
+     "2026-12-21": -185.76956023893055
     }
    },
    "positions": [
-    {
-     "id": "T25",
-     "orderId": "O23",
-     "symbol": "UK100",
-     "side": "long",
-     "units": 1.2,
-     "lots": 1.2,
-     "entry": 10792.2904296875,
-     "entryDate": "2026-12-14",
-     "stop": 10441.61248370384,
-     "initialStop": 10441.61248370384,
-     "stopDist": 350.6779459836598,
-     "riskUSD": 543.17,
-     "atr": 116.89264866121994,
-     "setup": "dip",
-     "reason": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-     "extreme": 10792.2904296875,
-     "beDone": false,
-     "trailOn": false,
-     "swapUSD": -11.63779898208151,
-     "commUSD": 0.0,
-     "bars": 5,
-     "lastDate": "2026-12-18",
-     "exitNextOpen": "mean reached (close back through the 5-day average)",
-     "phase": "funded",
-     "attempt": 1,
-     "strat": "mr",
-     "tf": "1d"
-    },
     {
      "id": "T26",
      "orderId": "O24",
@@ -54974,6 +55076,30 @@
      "phase": "funded",
      "attempt": 1,
      "strat": "tom"
+    },
+    {
+     "id": "T25",
+     "symbol": "UK100",
+     "side": "long",
+     "units": 1.2,
+     "lots": 1.2,
+     "entry": 10792.2904296875,
+     "exit": 10684.6001953125,
+     "entryDate": "2026-12-14",
+     "exitDate": "2026-12-21",
+     "bars": 6,
+     "grossUSD": -165.31,
+     "swapUSD": -20.46,
+     "commUSD": 0.0,
+     "netUSD": -185.77,
+     "r": -0.34,
+     "riskUSD": 543.17,
+     "setup": "dip",
+     "reason": "mean reached (close back through the 5-day average)",
+     "thesis": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
+     "phase": "funded",
+     "attempt": 1,
+     "strat": "mr"
     }
    ],
    "equity": [
@@ -57523,6 +57649,15 @@
      "phase": "funded",
      "attempt": 1,
      "dayPnl": -357.42
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 97550.35,
+     "equity": 97369.57,
+     "worst": 97369.57,
+     "phase": "funded",
+     "attempt": 1,
+     "dayPnl": -366.54
     }
    ],
    "journal": [],
@@ -57699,52 +57834,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -58267,6 +58402,11 @@
      "date": "2026-12-14",
      "kind": "open",
      "text": "T26 long $3.0/pt AUS200 at 8875.5, stop 8595.5, risk 548 USD (dip)"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "close",
+     "text": "T25 long UK100 closed at 10684.6 (mean reached (close back through the 5-day average)): -185.77 USD, -0.34R"
     }
    ]
   },
@@ -58274,7 +58414,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -58286,9 +58426,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -58308,11 +58448,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 27,
-    "runs": 727,
+    "runs": 728,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of cti-100k",
     "lastCloses": {
      "EURUSD": {
@@ -58356,16 +58496,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -58628,7 +58768,7 @@
     "attempt": 1,
     "phase": "funded",
     "phaseStart": "2026-10-19",
-    "balance": 97736.11767393394,
+    "balance": 97550.34811369501,
     "dayStartBalance": 97736.11767393394,
     "peakBalance": 100000.0,
     "tradingDays": [
@@ -58644,61 +58784,34 @@
      "2026-11-20",
      "2026-11-30",
      "2026-12-03",
-     "2026-12-14"
+     "2026-12-14",
+     "2026-12-21"
     ],
     "profitableDays": 0,
     "feesPaidEUR": 549.0,
     "phaseHistory": [],
     "payouts": [],
     "lastPayoutDate": null,
-    "lossStreak": 0,
+    "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-21",
-    "lastEquity": 97378.70016619826,
-    "lastWorst": 97378.70016619826,
-    "lastDayPnl": -357.41750773567765,
+    "lastEquity": 97369.57474492848,
+    "lastWorst": 97369.57474492848,
+    "lastDayPnl": -366.5429290054599,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-10-28": -165.98888566836453,
      "2026-11-04": -624.4061552317135,
      "2026-11-06": -562.8085424856911,
      "2026-11-19": -364.8390123304615,
      "2026-11-20": -736.0034807979375,
-     "2026-12-03": 190.1637504481198
+     "2026-12-03": 190.1637504481198,
+     "2026-12-21": -185.76956023893055
     }
    },
    "positions": [
-    {
-     "id": "T25",
-     "orderId": "O23",
-     "symbol": "UK100",
-     "side": "long",
-     "units": 1.2,
-     "lots": 1.2,
-     "entry": 10792.2904296875,
-     "entryDate": "2026-12-14",
-     "stop": 10441.61248370384,
-     "initialStop": 10441.61248370384,
-     "stopDist": 350.6779459836598,
-     "riskUSD": 543.17,
-     "atr": 116.89264866121994,
-     "setup": "dip",
-     "reason": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-     "extreme": 10792.2904296875,
-     "beDone": false,
-     "trailOn": false,
-     "swapUSD": -11.63779898208151,
-     "commUSD": 0.0,
-     "bars": 5,
-     "lastDate": "2026-12-18",
-     "exitNextOpen": "mean reached (close back through the 5-day average)",
-     "phase": "funded",
-     "attempt": 1,
-     "strat": "mr",
-     "tf": "1d"
-    },
     {
      "id": "T26",
      "orderId": "O24",
@@ -58994,6 +59107,30 @@
      "phase": "funded",
      "attempt": 1,
      "strat": "tom"
+    },
+    {
+     "id": "T25",
+     "symbol": "UK100",
+     "side": "long",
+     "units": 1.2,
+     "lots": 1.2,
+     "entry": 10792.2904296875,
+     "exit": 10684.6001953125,
+     "entryDate": "2026-12-14",
+     "exitDate": "2026-12-21",
+     "bars": 6,
+     "grossUSD": -165.31,
+     "swapUSD": -20.46,
+     "commUSD": 0.0,
+     "netUSD": -185.77,
+     "r": -0.34,
+     "riskUSD": 543.17,
+     "setup": "dip",
+     "reason": "mean reached (close back through the 5-day average)",
+     "thesis": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
+     "phase": "funded",
+     "attempt": 1,
+     "strat": "mr"
     }
    ],
    "equity": [
@@ -61543,6 +61680,15 @@
      "phase": "funded",
      "attempt": 1,
      "dayPnl": -357.42
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 97550.35,
+     "equity": 97369.57,
+     "worst": 97369.57,
+     "phase": "funded",
+     "attempt": 1,
+     "dayPnl": -366.54
     }
    ],
    "journal": [],
@@ -61719,52 +61865,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -62287,6 +62433,11 @@
      "date": "2026-12-14",
      "kind": "open",
      "text": "T26 long $3.0/pt AUS200 at 8875.5, stop 8595.5, risk 548 USD (dip)"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "close",
+     "text": "T25 long UK100 closed at 10684.6 (mean reached (close back through the 5-day average)): -185.77 USD, -0.34R"
     }
    ]
   },
@@ -62294,7 +62445,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -62306,9 +62457,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -62328,11 +62479,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 49,
-    "runs": 727,
+    "runs": 728,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of fundednext-200k",
     "lastCloses": {
      "EURUSD": {
@@ -62376,16 +62527,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -62646,7 +62797,7 @@
     "attempt": 1,
     "phase": "funded",
     "phaseStart": "2026-10-19",
-    "balance": 195174.09987475607,
+    "balance": 194802.5607542782,
     "dayStartBalance": 195174.09987475607,
     "peakBalance": 200316.58155783714,
     "tradingDays": [
@@ -62681,22 +62832,23 @@
      "2026-12-10",
      "2026-12-14",
      "2026-12-15",
-     "2026-12-16"
+     "2026-12-16",
+     "2026-12-21"
     ],
     "profitableDays": 0,
     "feesPaidEUR": 1050.0,
     "phaseHistory": [],
     "payouts": [],
     "lastPayoutDate": null,
-    "lossStreak": 2,
+    "lossStreak": 3,
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-21",
-    "lastEquity": 195446.48521813122,
-    "lastWorst": 195131.85648937276,
-    "lastDayPnl": 272.3853433751501,
+    "lastEquity": 195428.23437559165,
+    "lastWorst": 194783.59296685905,
+    "lastDayPnl": 254.13450083558564,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-10-22": 316.6515578371442,
      "2026-10-27": -678.770089758127,
@@ -62714,39 +62866,11 @@
      "2026-12-03": 571.8599864933251,
      "2026-12-08": 28.680677389945238,
      "2026-12-09": -251.30400084533662,
-     "2026-12-15": -1119.4825970505767
+     "2026-12-15": -1119.4825970505767,
+     "2026-12-21": -371.5391204778611
     }
    },
    "positions": [
-    {
-     "id": "T45",
-     "orderId": "O43",
-     "symbol": "UK100",
-     "side": "long",
-     "units": 2.4,
-     "lots": 2.4,
-     "entry": 10792.2904296875,
-     "entryDate": "2026-12-14",
-     "stop": 10441.61248370384,
-     "initialStop": 10441.61248370384,
-     "stopDist": 350.6779459836598,
-     "riskUSD": 1086.35,
-     "atr": 116.89264866121994,
-     "setup": "dip",
-     "reason": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-     "extreme": 10792.2904296875,
-     "beDone": false,
-     "trailOn": false,
-     "swapUSD": -23.27559796416302,
-     "commUSD": 0.0,
-     "bars": 5,
-     "lastDate": "2026-12-18",
-     "exitNextOpen": "mean reached (close back through the 5-day average)",
-     "phase": "funded",
-     "attempt": 1,
-     "strat": "mr",
-     "tf": "1d"
-    },
     {
      "id": "T46",
      "orderId": "O44",
@@ -63308,6 +63432,30 @@
      "setup": "dip",
      "reason": "stop",
      "thesis": "long COST: RSI(2) 14 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
+     "phase": "funded",
+     "attempt": 1,
+     "strat": "mr"
+    },
+    {
+     "id": "T45",
+     "symbol": "UK100",
+     "side": "long",
+     "units": 2.4,
+     "lots": 2.4,
+     "entry": 10792.2904296875,
+     "exit": 10684.6001953125,
+     "entryDate": "2026-12-14",
+     "exitDate": "2026-12-21",
+     "bars": 6,
+     "grossUSD": -330.63,
+     "swapUSD": -40.91,
+     "commUSD": 0.0,
+     "netUSD": -371.54,
+     "r": -0.34,
+     "riskUSD": 1086.35,
+     "setup": "dip",
+     "reason": "mean reached (close back through the 5-day average)",
+     "thesis": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
      "phase": "funded",
      "attempt": 1,
      "strat": "mr"
@@ -65860,6 +66008,15 @@
      "phase": "funded",
      "attempt": 1,
      "dayPnl": 272.39
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 194802.56,
+     "equity": 195428.23,
+     "worst": 194783.59,
+     "phase": "funded",
+     "attempt": 1,
+     "dayPnl": 254.13
     }
    ],
    "journal": [],
@@ -66036,52 +66193,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -66764,6 +66921,11 @@
      "date": "2026-12-16",
      "kind": "open",
      "text": "T48 long 19 sh COST at 1001.68, stop 943.12, risk 1113 USD (dip)"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "close",
+     "text": "T45 long UK100 closed at 10684.6 (mean reached (close back through the 5-day average)): -371.54 USD, -0.34R"
     }
    ]
   },
@@ -66771,7 +66933,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -66783,9 +66945,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -66805,11 +66967,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 49,
-    "runs": 727,
+    "runs": 728,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of ftp-200k",
     "lastCloses": {
      "EURUSD": {
@@ -66853,16 +67015,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -67123,7 +67285,7 @@
     "attempt": 1,
     "phase": "funded",
     "phaseStart": "2026-10-19",
-    "balance": 196046.55661857434,
+    "balance": 195752.42148152937,
     "dayStartBalance": 196046.55661857434,
     "peakBalance": 200255.4873975528,
     "tradingDays": [
@@ -67158,22 +67320,23 @@
      "2026-12-10",
      "2026-12-14",
      "2026-12-15",
-     "2026-12-16"
+     "2026-12-16",
+     "2026-12-21"
     ],
     "profitableDays": 0,
     "feesPaidEUR": 549.0,
     "phaseHistory": [],
     "payouts": [],
     "lastPayoutDate": null,
-    "lossStreak": 2,
+    "lossStreak": 3,
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-21",
-    "lastEquity": 196261.41533344515,
-    "lastWorst": 196013.21742931416,
-    "lastDayPnl": 214.8587148708175,
+    "lastEquity": 196246.966749768,
+    "lastWorst": 195737.50880732416,
+    "lastDayPnl": 200.41013119366835,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-10-22": 255.54739755278308,
      "2026-10-27": -537.4967643680384,
@@ -67191,39 +67354,11 @@
      "2026-12-03": 445.72578575540643,
      "2026-12-08": 22.818498330772737,
      "2026-12-09": -196.66878327026345,
-     "2026-12-15": -895.5860776404616
+     "2026-12-15": -895.5860776404616,
+     "2026-12-21": -294.13513704497336
     }
    },
    "positions": [
-    {
-     "id": "T45",
-     "orderId": "O43",
-     "symbol": "UK100",
-     "side": "long",
-     "units": 1.9,
-     "lots": 1.9,
-     "entry": 10792.2904296875,
-     "entryDate": "2026-12-14",
-     "stop": 10441.61248370384,
-     "initialStop": 10441.61248370384,
-     "stopDist": 350.6779459836598,
-     "riskUSD": 860.03,
-     "atr": 116.89264866121994,
-     "setup": "dip",
-     "reason": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-     "extreme": 10792.2904296875,
-     "beDone": false,
-     "trailOn": false,
-     "swapUSD": -18.426515054962394,
-     "commUSD": 0.0,
-     "bars": 5,
-     "lastDate": "2026-12-18",
-     "exitNextOpen": "mean reached (close back through the 5-day average)",
-     "phase": "funded",
-     "attempt": 1,
-     "strat": "mr",
-     "tf": "1d"
-    },
     {
      "id": "T46",
      "orderId": "O44",
@@ -67785,6 +67920,30 @@
      "setup": "dip",
      "reason": "stop",
      "thesis": "long COST: RSI(2) 14 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
+     "phase": "funded",
+     "attempt": 1,
+     "strat": "mr"
+    },
+    {
+     "id": "T45",
+     "symbol": "UK100",
+     "side": "long",
+     "units": 1.9,
+     "lots": 1.9,
+     "entry": 10792.2904296875,
+     "exit": 10684.6001953125,
+     "entryDate": "2026-12-14",
+     "exitDate": "2026-12-21",
+     "bars": 6,
+     "grossUSD": -261.75,
+     "swapUSD": -32.39,
+     "commUSD": 0.0,
+     "netUSD": -294.14,
+     "r": -0.34,
+     "riskUSD": 860.03,
+     "setup": "dip",
+     "reason": "mean reached (close back through the 5-day average)",
+     "thesis": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
      "phase": "funded",
      "attempt": 1,
      "strat": "mr"
@@ -70337,6 +70496,15 @@
      "phase": "funded",
      "attempt": 1,
      "dayPnl": 214.86
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 195752.42,
+     "equity": 196246.97,
+     "worst": 195737.51,
+     "phase": "funded",
+     "attempt": 1,
+     "dayPnl": 200.41
     }
    ],
    "journal": [],
@@ -70513,52 +70681,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -71241,6 +71409,11 @@
      "date": "2026-12-16",
      "kind": "open",
      "text": "T48 long 15 sh COST at 1001.68, stop 943.12, risk 878 USD (dip)"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "close",
+     "text": "T45 long UK100 closed at 10684.6 (mean reached (close back through the 5-day average)): -294.14 USD, -0.34R"
     }
    ]
   },
@@ -71248,7 +71421,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-10-19T12:41:09Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -71260,9 +71433,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -71282,11 +71455,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 27,
-    "runs": 727,
+    "runs": 728,
     "note": "created 2026-10-19T12:41:09Z as the funded-start twin of lux-1m",
     "lastCloses": {
      "EURUSD": {
@@ -71330,16 +71503,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -71602,7 +71775,7 @@
     "attempt": 1,
     "phase": "funded",
     "phaseStart": "2026-10-19",
-    "balance": 986302.2162121207,
+    "balance": 985156.6372573139,
     "dayStartBalance": 986302.2162121207,
     "peakBalance": 1000000.0,
     "tradingDays": [
@@ -71618,61 +71791,34 @@
      "2026-11-20",
      "2026-11-30",
      "2026-12-03",
-     "2026-12-14"
+     "2026-12-14",
+     "2026-12-21"
     ],
     "profitableDays": 0,
     "feesPaidEUR": 999.0,
     "phaseHistory": [],
     "payouts": [],
     "lastPayoutDate": null,
-    "lossStreak": 0,
+    "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-21",
-    "lastEquity": 984104.1673600429,
-    "lastWorst": 984104.1673600429,
-    "lastDayPnl": -2198.0488520778017,
+    "lastEquity": 984047.8939288792,
+    "lastWorst": 984047.8939288792,
+    "lastDayPnl": -2254.3222832415486,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-10-28": -999.0651797775148,
      "2026-11-04": -3765.8610780359672,
      "2026-11-06": -3388.107425763861,
      "2026-11-19": -2275.9005054900217,
      "2026-11-20": -4533.587741175212,
-     "2026-12-03": 1264.7381423633171
+     "2026-12-03": 1264.7381423633171,
+     "2026-12-21": -1145.5789548067387
     }
    },
    "positions": [
-    {
-     "id": "T25",
-     "orderId": "O23",
-     "symbol": "UK100",
-     "side": "long",
-     "units": 7.4,
-     "lots": 7.4,
-     "entry": 10792.2904296875,
-     "entryDate": "2026-12-14",
-     "stop": 10441.61248370384,
-     "initialStop": 10441.61248370384,
-     "stopDist": 350.6779459836598,
-     "riskUSD": 3349.58,
-     "atr": 116.89264866121994,
-     "setup": "dip",
-     "reason": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-     "extreme": 10792.2904296875,
-     "beDone": false,
-     "trailOn": false,
-     "swapUSD": -71.76642705616932,
-     "commUSD": 0.0,
-     "bars": 5,
-     "lastDate": "2026-12-18",
-     "exitNextOpen": "mean reached (close back through the 5-day average)",
-     "phase": "funded",
-     "attempt": 1,
-     "strat": "mr",
-     "tf": "1d"
-    },
     {
      "id": "T26",
      "orderId": "O24",
@@ -71968,6 +72114,30 @@
      "phase": "funded",
      "attempt": 1,
      "strat": "tom"
+    },
+    {
+     "id": "T25",
+     "symbol": "UK100",
+     "side": "long",
+     "units": 7.4,
+     "lots": 7.4,
+     "entry": 10792.2904296875,
+     "exit": 10684.6001953125,
+     "entryDate": "2026-12-14",
+     "exitDate": "2026-12-21",
+     "bars": 6,
+     "grossUSD": -1019.43,
+     "swapUSD": -126.15,
+     "commUSD": 0.0,
+     "netUSD": -1145.58,
+     "r": -0.34,
+     "riskUSD": 3349.58,
+     "setup": "dip",
+     "reason": "mean reached (close back through the 5-day average)",
+     "thesis": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
+     "phase": "funded",
+     "attempt": 1,
+     "strat": "mr"
     }
    ],
    "equity": [
@@ -74517,6 +74687,15 @@
      "phase": "funded",
      "attempt": 1,
      "dayPnl": -2198.05
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 985156.64,
+     "equity": 984047.89,
+     "worst": 984047.89,
+     "phase": "funded",
+     "attempt": 1,
+     "dayPnl": -2254.32
     }
    ],
    "journal": [],
@@ -74693,52 +74872,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -75261,6 +75440,11 @@
      "date": "2026-12-14",
      "kind": "open",
      "text": "T26 long $18.4/pt AUS200 at 8875.5, stop 8595.5, risk 3362 USD (dip)"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "close",
+     "text": "T25 long UK100 closed at 10684.6 (mean reached (close back through the 5-day average)): -1145.58 USD, -0.34R"
     }
    ]
   },
@@ -75268,7 +75452,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -75280,9 +75464,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -75302,11 +75486,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 13,
-    "runs": 340,
+    "runs": 341,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-18",
@@ -75349,16 +75533,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -75649,7 +75833,7 @@
     "lastWorst": 195071.53637068794,
     "lastDayPnl": 1987.6110418518947,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-11-20": -3024.4038266305915,
      "2026-11-25": 1349.954489826777,
@@ -77198,6 +77382,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": 1987.61
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 195090.25,
+     "equity": 197077.86,
+     "worst": 195071.54,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": 1987.61
     }
    ],
    "journal": [],
@@ -77374,52 +77567,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -77844,7 +78037,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -77856,9 +78049,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -77878,11 +78071,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 13,
-    "runs": 340,
+    "runs": 341,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-18",
@@ -77925,16 +78118,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -78225,7 +78418,7 @@
     "lastWorst": 195071.53637068794,
     "lastDayPnl": 1987.6110418518947,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-11-20": -3024.4038266305915,
      "2026-11-25": 1349.954489826777,
@@ -79774,6 +79967,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": 1987.61
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 195090.25,
+     "equity": 197077.86,
+     "worst": 195071.54,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": 1987.61
     }
    ],
    "journal": [],
@@ -79950,52 +80152,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -80420,7 +80622,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -80432,9 +80634,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -80454,11 +80656,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 7,
-    "runs": 340,
+    "runs": 341,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-18",
@@ -80501,16 +80703,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -80775,7 +80977,7 @@
     "attempt": 1,
     "phase": "challenge",
     "phaseStart": "2026-11-16",
-    "balance": 197863.88817843286,
+    "balance": 196842.15559711875,
     "dayStartBalance": 197863.88817843286,
     "peakBalance": 200000.0,
     "tradingDays": [
@@ -80783,58 +80985,30 @@
      "2026-11-20",
      "2026-11-30",
      "2026-12-03",
-     "2026-12-14"
+     "2026-12-14",
+     "2026-12-21"
     ],
     "profitableDays": 0,
     "feesPaidEUR": 1499.0,
     "phaseHistory": [],
     "payouts": [],
     "lastPayoutDate": null,
-    "lossStreak": 0,
+    "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-21",
-    "lastEquity": 196892.3454141025,
-    "lastWorst": 196892.3454141025,
-    "lastDayPnl": -971.542764330341,
+    "lastEquity": 196842.15559711875,
+    "lastWorst": 196842.15559711875,
+    "lastDayPnl": -1021.7325813141069,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-11-20": -3024.4038266305915,
-     "2026-12-03": 888.2920050634476
+     "2026-12-03": 888.2920050634476,
+     "2026-12-21": -1021.732581314118
     }
    },
-   "positions": [
-    {
-     "id": "T6",
-     "orderId": "O5",
-     "symbol": "UK100",
-     "side": "long",
-     "units": 6.6,
-     "lots": 6.6,
-     "entry": 10792.2904296875,
-     "entryDate": "2026-12-14",
-     "stop": 10441.61248370384,
-     "initialStop": 10441.61248370384,
-     "stopDist": 350.6779459836598,
-     "riskUSD": 2987.46,
-     "atr": 116.89264866121994,
-     "setup": "dip",
-     "reason": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-     "extreme": 10792.2904296875,
-     "beDone": false,
-     "trailOn": false,
-     "swapUSD": -64.0078944014483,
-     "commUSD": 0.0,
-     "bars": 5,
-     "lastDate": "2026-12-18",
-     "exitNextOpen": "mean reached (close back through the 5-day average)",
-     "phase": "challenge",
-     "attempt": 1,
-     "strat": "mr",
-     "tf": "1d"
-    }
-   ],
+   "positions": [],
    "orders": [],
    "trades": [
     {
@@ -80884,6 +81058,30 @@
      "phase": "challenge",
      "attempt": 1,
      "strat": "tom"
+    },
+    {
+     "id": "T6",
+     "symbol": "UK100",
+     "side": "long",
+     "units": 6.6,
+     "lots": 6.6,
+     "entry": 10792.2904296875,
+     "exit": 10684.6001953125,
+     "entryDate": "2026-12-14",
+     "exitDate": "2026-12-21",
+     "bars": 6,
+     "grossUSD": -909.22,
+     "swapUSD": -112.51,
+     "commUSD": 0.0,
+     "netUSD": -1021.73,
+     "r": -0.34,
+     "riskUSD": 2987.46,
+     "setup": "dip",
+     "reason": "mean reached (close back through the 5-day average)",
+     "thesis": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
+     "phase": "challenge",
+     "attempt": 1,
+     "strat": "mr"
     }
    ],
    "equity": [
@@ -82272,6 +82470,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": -971.54
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 196842.16,
+     "equity": 196842.16,
+     "worst": 196842.16,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": -1021.73
     }
    ],
    "journal": [],
@@ -82448,52 +82655,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -82866,6 +83073,11 @@
      "date": "2026-12-14",
      "kind": "open",
      "text": "T6 long $6.6/pt UK100 at 10792.3, stop 10441.6, risk 2987 USD (dip)"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "close",
+     "text": "T6 long UK100 closed at 10684.6 (mean reached (close back through the 5-day average)): -1021.73 USD, -0.34R"
     }
    ]
   },
@@ -82873,7 +83085,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -82885,9 +83097,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -82907,11 +83119,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 13,
-    "runs": 340,
+    "runs": 341,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-18",
@@ -82954,16 +83166,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -83254,7 +83466,7 @@
     "lastWorst": 97523.5982614168,
     "lastDayPnl": 974.3191381626966,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-11-20": -1495.2108805814162,
      "2026-11-25": 645.6277994823716,
@@ -84803,6 +85015,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": 974.32
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 97532.77,
+     "equity": 98507.09,
+     "worst": 97523.6,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": 974.32
     }
    ],
    "journal": [],
@@ -84979,52 +85200,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -85449,7 +85670,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -85461,9 +85682,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -85483,11 +85704,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 7,
-    "runs": 340,
+    "runs": 341,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-18",
@@ -85530,16 +85751,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -85803,7 +86024,7 @@
     "attempt": 1,
     "phase": "challenge",
     "phaseStart": "2026-11-16",
-    "balance": 98948.9351219503,
+    "balance": 98438.06883129325,
     "dayStartBalance": 98948.9351219503,
     "peakBalance": 100000.0,
     "tradingDays": [
@@ -85811,58 +86032,30 @@
      "2026-11-20",
      "2026-11-30",
      "2026-12-03",
-     "2026-12-14"
+     "2026-12-14",
+     "2026-12-21"
     ],
     "profitableDays": 0,
     "feesPaidEUR": 575.0,
     "phaseHistory": [],
     "payouts": [],
     "lastPayoutDate": null,
-    "lossStreak": 0,
+    "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-21",
-    "lastEquity": 98463.16373978513,
-    "lastWorst": 98463.16373978513,
-    "lastDayPnl": -485.7713821651705,
+    "lastEquity": 98438.06883129325,
+    "lastWorst": 98438.06883129325,
+    "lastDayPnl": -510.86629065705347,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-11-20": -1495.2108805814162,
-     "2026-12-03": 444.1460025317238
+     "2026-12-03": 444.1460025317238,
+     "2026-12-21": -510.866290657059
     }
    },
-   "positions": [
-    {
-     "id": "T6",
-     "orderId": "O5",
-     "symbol": "UK100",
-     "side": "long",
-     "units": 3.3,
-     "lots": 3.3,
-     "entry": 10792.2904296875,
-     "entryDate": "2026-12-14",
-     "stop": 10441.61248370384,
-     "initialStop": 10441.61248370384,
-     "stopDist": 350.6779459836598,
-     "riskUSD": 1493.73,
-     "atr": 116.89264866121994,
-     "setup": "dip",
-     "reason": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-     "extreme": 10792.2904296875,
-     "beDone": false,
-     "trailOn": false,
-     "swapUSD": -32.00394720072415,
-     "commUSD": 0.0,
-     "bars": 5,
-     "lastDate": "2026-12-18",
-     "exitNextOpen": "mean reached (close back through the 5-day average)",
-     "phase": "challenge",
-     "attempt": 1,
-     "strat": "mr",
-     "tf": "1d"
-    }
-   ],
+   "positions": [],
    "orders": [],
    "trades": [
     {
@@ -85912,6 +86105,30 @@
      "phase": "challenge",
      "attempt": 1,
      "strat": "tom"
+    },
+    {
+     "id": "T6",
+     "symbol": "UK100",
+     "side": "long",
+     "units": 3.3,
+     "lots": 3.3,
+     "entry": 10792.2904296875,
+     "exit": 10684.6001953125,
+     "entryDate": "2026-12-14",
+     "exitDate": "2026-12-21",
+     "bars": 6,
+     "grossUSD": -454.61,
+     "swapUSD": -56.26,
+     "commUSD": 0.0,
+     "netUSD": -510.87,
+     "r": -0.34,
+     "riskUSD": 1493.73,
+     "setup": "dip",
+     "reason": "mean reached (close back through the 5-day average)",
+     "thesis": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
+     "phase": "challenge",
+     "attempt": 1,
+     "strat": "mr"
     }
    ],
    "equity": [
@@ -87300,6 +87517,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": -485.77
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 98438.07,
+     "equity": 98438.07,
+     "worst": 98438.07,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": -510.87
     }
    ],
    "journal": [],
@@ -87476,52 +87702,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -87894,6 +88120,11 @@
      "date": "2026-12-14",
      "kind": "open",
      "text": "T6 long $3.3/pt UK100 at 10792.3, stop 10441.6, risk 1494 USD (dip)"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "close",
+     "text": "T6 long UK100 closed at 10684.6 (mean reached (close back through the 5-day average)): -510.87 USD, -0.34R"
     }
    ]
   },
@@ -87901,7 +88132,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -87913,9 +88144,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -87935,11 +88166,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 7,
-    "runs": 340,
+    "runs": 341,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-18",
@@ -87982,16 +88213,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -88255,7 +88486,7 @@
     "attempt": 1,
     "phase": "challenge",
     "phaseStart": "2026-11-16",
-    "balance": 98948.9351219503,
+    "balance": 98438.06883129325,
     "dayStartBalance": 98948.9351219503,
     "peakBalance": 100000.0,
     "tradingDays": [
@@ -88263,58 +88494,30 @@
      "2026-11-20",
      "2026-11-30",
      "2026-12-03",
-     "2026-12-14"
+     "2026-12-14",
+     "2026-12-21"
     ],
     "profitableDays": 0,
     "feesPaidEUR": 549.0,
     "phaseHistory": [],
     "payouts": [],
     "lastPayoutDate": null,
-    "lossStreak": 0,
+    "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-21",
-    "lastEquity": 98463.16373978513,
-    "lastWorst": 98463.16373978513,
-    "lastDayPnl": -485.7713821651705,
+    "lastEquity": 98438.06883129325,
+    "lastWorst": 98438.06883129325,
+    "lastDayPnl": -510.86629065705347,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-11-20": -1495.2108805814162,
-     "2026-12-03": 444.1460025317238
+     "2026-12-03": 444.1460025317238,
+     "2026-12-21": -510.866290657059
     }
    },
-   "positions": [
-    {
-     "id": "T6",
-     "orderId": "O5",
-     "symbol": "UK100",
-     "side": "long",
-     "units": 3.3,
-     "lots": 3.3,
-     "entry": 10792.2904296875,
-     "entryDate": "2026-12-14",
-     "stop": 10441.61248370384,
-     "initialStop": 10441.61248370384,
-     "stopDist": 350.6779459836598,
-     "riskUSD": 1493.73,
-     "atr": 116.89264866121994,
-     "setup": "dip",
-     "reason": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-     "extreme": 10792.2904296875,
-     "beDone": false,
-     "trailOn": false,
-     "swapUSD": -32.00394720072415,
-     "commUSD": 0.0,
-     "bars": 5,
-     "lastDate": "2026-12-18",
-     "exitNextOpen": "mean reached (close back through the 5-day average)",
-     "phase": "challenge",
-     "attempt": 1,
-     "strat": "mr",
-     "tf": "1d"
-    }
-   ],
+   "positions": [],
    "orders": [],
    "trades": [
     {
@@ -88364,6 +88567,30 @@
      "phase": "challenge",
      "attempt": 1,
      "strat": "tom"
+    },
+    {
+     "id": "T6",
+     "symbol": "UK100",
+     "side": "long",
+     "units": 3.3,
+     "lots": 3.3,
+     "entry": 10792.2904296875,
+     "exit": 10684.6001953125,
+     "entryDate": "2026-12-14",
+     "exitDate": "2026-12-21",
+     "bars": 6,
+     "grossUSD": -454.61,
+     "swapUSD": -56.26,
+     "commUSD": 0.0,
+     "netUSD": -510.87,
+     "r": -0.34,
+     "riskUSD": 1493.73,
+     "setup": "dip",
+     "reason": "mean reached (close back through the 5-day average)",
+     "thesis": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
+     "phase": "challenge",
+     "attempt": 1,
+     "strat": "mr"
     }
    ],
    "equity": [
@@ -89752,6 +89979,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": -485.77
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 98438.07,
+     "equity": 98438.07,
+     "worst": 98438.07,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": -510.87
     }
    ],
    "journal": [],
@@ -89928,52 +90164,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -90346,6 +90582,11 @@
      "date": "2026-12-14",
      "kind": "open",
      "text": "T6 long $3.3/pt UK100 at 10792.3, stop 10441.6, risk 1494 USD (dip)"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "close",
+     "text": "T6 long UK100 closed at 10684.6 (mean reached (close back through the 5-day average)): -510.87 USD, -0.34R"
     }
    ]
   },
@@ -90353,7 +90594,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -90365,9 +90606,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -90387,11 +90628,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 13,
-    "runs": 340,
+    "runs": 341,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-18",
@@ -90434,16 +90675,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -90734,7 +90975,7 @@
     "lastWorst": 195071.53637068794,
     "lastDayPnl": 1987.6110418518947,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-11-20": -3024.4038266305915,
      "2026-11-25": 1349.954489826777,
@@ -92283,6 +92524,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": 1987.61
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 195090.25,
+     "equity": 197077.86,
+     "worst": 195071.54,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": 1987.61
     }
    ],
    "journal": [],
@@ -92459,52 +92709,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -92929,7 +93179,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -92941,9 +93191,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -92963,11 +93213,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 13,
-    "runs": 340,
+    "runs": 341,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-18",
@@ -93010,16 +93260,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -93310,7 +93560,7 @@
     "lastWorst": 196042.30491383406,
     "lastDayPnl": 1558.9106210603204,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-11-20": -2412.7266482109208,
      "2026-11-25": 1056.490035516608,
@@ -94859,6 +95109,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": 1558.91
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 196056.98,
+     "equity": 197615.89,
+     "worst": 196042.3,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": 1558.91
     }
    ],
    "journal": [],
@@ -95035,52 +95294,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -95505,7 +95764,7 @@
    "meta": {
     "version": 2,
     "createdAt": "2026-11-16T10:24:26Z",
-    "lastRunAt": "2026-12-21T16:10:09Z",
+    "lastRunAt": "2026-12-21T19:34:35Z",
     "lastProcessed": {
      "EURUSD": "2026-12-18",
      "GBPUSD": "2026-12-18",
@@ -95517,9 +95776,9 @@
      "US500": "2026-12-18",
      "US100": "2026-12-18",
      "US30": "2026-12-18",
-     "GER40": "2026-12-18",
-     "UK100": "2026-12-18",
-     "EU50": "2026-12-18",
+     "GER40": "2026-12-21",
+     "UK100": "2026-12-21",
+     "EU50": "2026-12-21",
      "JP225": "2026-12-21",
      "AUS200": "2026-12-18",
      "XAGUSD": "2026-12-18",
@@ -95539,11 +95798,11 @@
      "ETHUSD": "2026-12-20"
     },
     "lastProcessedHourly": {
-     "XAUUSD": 1797865200,
-     "XAGUSD": 1797865200
+     "XAUUSD": 1797876000,
+     "XAGUSD": 1797876000
     },
     "nextId": 7,
-    "runs": 340,
+    "runs": 341,
     "lastCloses": {
      "EURUSD": {
       "d": "2026-12-18",
@@ -95586,16 +95845,16 @@
       "c": 49574.62890625
      },
      "GER40": {
-      "d": "2026-12-18",
-      "c": 25464.880859375
+      "d": "2026-12-21",
+      "c": 25786.970703125
      },
      "UK100": {
-      "d": "2026-12-18",
-      "c": 10684.83984375
+      "d": "2026-12-21",
+      "c": 10753.4501953125
      },
      "EU50": {
-      "d": "2026-12-18",
-      "c": 6120.58984375
+      "d": "2026-12-21",
+      "c": 6160.259765625
      },
      "JP225": {
       "d": "2026-12-21",
@@ -95859,7 +96118,7 @@
     "attempt": 1,
     "phase": "challenge",
     "phaseStart": "2026-11-16",
-    "balance": 993557.6824698308,
+    "balance": 990492.4847258885,
     "dayStartBalance": 993557.6824698308,
     "peakBalance": 1000000.0,
     "tradingDays": [
@@ -95867,58 +96126,30 @@
      "2026-11-20",
      "2026-11-30",
      "2026-12-03",
-     "2026-12-14"
+     "2026-12-14",
+     "2026-12-21"
     ],
     "profitableDays": 0,
     "feesPaidEUR": 999.0,
     "phaseHistory": [],
     "payouts": [],
     "lastPayoutDate": null,
-    "lossStreak": 0,
+    "lossStreak": 1,
     "flattenNextOpen": false,
     "status": "active",
     "lastDate": "2026-12-21",
-    "lastEquity": 990643.0541768399,
-    "lastWorst": 990643.0541768399,
-    "lastDayPnl": -2914.628292990965,
+    "lastEquity": 990492.4847258885,
+    "lastWorst": 990492.4847258885,
+    "lastDayPnl": -3065.197743942379,
     "pragueDay": "2026-12-22",
-    "lastHourlyBar": "2026-12-21 15:00 UTC",
+    "lastHourlyBar": "2026-12-21 18:00 UTC",
     "realizedByDate": {
      "2026-11-20": -9107.193545359534,
-     "2026-12-03": 2664.876015190343
+     "2026-12-03": 2664.876015190343,
+     "2026-12-21": -3065.1977439423545
     }
    },
-   "positions": [
-    {
-     "id": "T6",
-     "orderId": "O5",
-     "symbol": "UK100",
-     "side": "long",
-     "units": 19.8,
-     "lots": 19.8,
-     "entry": 10792.2904296875,
-     "entryDate": "2026-12-14",
-     "stop": 10441.61248370384,
-     "initialStop": 10441.61248370384,
-     "stopDist": 350.6779459836598,
-     "riskUSD": 8962.38,
-     "atr": 116.89264866121994,
-     "setup": "dip",
-     "reason": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-     "extreme": 10792.2904296875,
-     "beDone": false,
-     "trailOn": false,
-     "swapUSD": -192.02368320434493,
-     "commUSD": 0.0,
-     "bars": 5,
-     "lastDate": "2026-12-18",
-     "exitNextOpen": "mean reached (close back through the 5-day average)",
-     "phase": "challenge",
-     "attempt": 1,
-     "strat": "mr",
-     "tf": "1d"
-    }
-   ],
+   "positions": [],
    "orders": [],
    "trades": [
     {
@@ -95968,6 +96199,30 @@
      "phase": "challenge",
      "attempt": 1,
      "strat": "tom"
+    },
+    {
+     "id": "T6",
+     "symbol": "UK100",
+     "side": "long",
+     "units": 19.8,
+     "lots": 19.8,
+     "entry": 10792.2904296875,
+     "exit": 10684.6001953125,
+     "entryDate": "2026-12-14",
+     "exitDate": "2026-12-21",
+     "bars": 6,
+     "grossUSD": -2727.66,
+     "swapUSD": -337.54,
+     "commUSD": 0.0,
+     "netUSD": -3065.2,
+     "r": -0.34,
+     "riskUSD": 8962.38,
+     "setup": "dip",
+     "reason": "mean reached (close back through the 5-day average)",
+     "thesis": "long UK100: RSI(2) 7 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
+     "phase": "challenge",
+     "attempt": 1,
+     "strat": "mr"
     }
    ],
    "equity": [
@@ -97356,6 +97611,15 @@
      "phase": "challenge",
      "attempt": 1,
      "dayPnl": -2914.63
+    },
+    {
+     "date": "2026-12-21",
+     "balance": 990492.48,
+     "equity": 990492.48,
+     "worst": 990492.48,
+     "phase": "challenge",
+     "attempt": 1,
+     "dayPnl": -3065.2
     }
    ],
    "journal": [],
@@ -97532,52 +97796,52 @@
     },
     {
      "symbol": "GER40",
-     "date": "2026-12-18",
-     "close": 25464.880859375,
-     "regime": "down",
-     "adx": 17.2,
-     "atrPct": 1.39,
-     "distEma20Atr": -0.04,
-     "chg5Pct": 0.59,
-     "chg20Pct": 2.67,
-     "ema20": 25477.3,
-     "ema50": 25580.3,
-     "rsi2": 79.4,
+     "date": "2026-12-21",
+     "close": 25786.970703125,
+     "regime": "none",
+     "adx": 16.2,
+     "atrPct": 1.37,
+     "distEma20Atr": 0.79,
+     "chg5Pct": 1.69,
+     "chg20Pct": 1.77,
+     "ema20": 25506.8,
+     "ema50": 25588.4,
+     "rsi2": 90.1,
      "aboveSma200": true,
      "donchianHi": 26072.25,
      "donchianLo": 24698.220703125
     },
     {
      "symbol": "UK100",
-     "date": "2026-12-18",
-     "close": 10684.7998046875,
+     "date": "2026-12-21",
+     "close": 10753.4501953125,
      "regime": "none",
-     "adx": 20.5,
-     "atrPct": 1.11,
-     "distEma20Atr": -0.38,
-     "chg5Pct": -0.98,
-     "chg20Pct": 3.27,
-     "ema20": 10729.5,
-     "ema50": 10720.2,
-     "rsi2": 72.5,
+     "adx": 20.2,
+     "atrPct": 1.08,
+     "distEma20Atr": 0.19,
+     "chg5Pct": -0.04,
+     "chg20Pct": 2.6,
+     "ema20": 10731.8,
+     "ema50": 10721.5,
+     "rsi2": 84.0,
      "aboveSma200": true,
      "donchianHi": 11025.599609375,
-     "donchianLo": 10330.0
+     "donchianLo": 10340.7998046875
     },
     {
      "symbol": "EU50",
-     "date": "2026-12-18",
-     "close": 6120.58984375,
-     "regime": "down",
-     "adx": 19.6,
-     "atrPct": 1.39,
-     "distEma20Atr": 0.15,
-     "chg5Pct": 0.74,
-     "chg20Pct": 3.01,
-     "ema20": 6108.1,
-     "ema50": 6157.4,
-     "rsi2": 82.2,
-     "aboveSma200": false,
+     "date": "2026-12-21",
+     "close": 6160.259765625,
+     "regime": "none",
+     "adx": 18.7,
+     "atrPct": 1.35,
+     "distEma20Atr": 0.57,
+     "chg5Pct": 1.4,
+     "chg20Pct": 1.41,
+     "ema20": 6113.0,
+     "ema50": 6157.5,
+     "rsi2": 88.4,
+     "aboveSma200": true,
      "donchianHi": 6246.33984375,
      "donchianLo": 5894.4599609375
     },
@@ -97950,6 +98214,11 @@
      "date": "2026-12-14",
      "kind": "open",
      "text": "T6 long $19.8/pt UK100 at 10792.3, stop 10441.6, risk 8962 USD (dip)"
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "close",
+     "text": "T6 long UK100 closed at 10684.6 (mean reached (close back through the 5-day average)): -3065.20 USD, -0.34R"
     }
    ]
   }
