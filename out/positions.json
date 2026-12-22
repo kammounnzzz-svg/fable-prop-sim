@@ -1,6 +1,25 @@
 [
  {
-  "id": "none",
-  "empty": true
+  "id": "T28",
+  "symbol": "LLY",
+  "side": "long",
+  "size": "21 sh",
+  "units": 21,
+  "entry": 1333.1531512756349,
+  "entryDate": "2026-12-22",
+  "tf": "1d",
+  "price": 1321.719970703125,
+  "stop": 1229.02,
+  "initialStop": 1229.02,
+  "riskUSD": 2186.84,
+  "riskNow": 2186.84,
+  "pnlUSD": -240.2,
+  "r": -0.11,
+  "swapUSD": 0.0,
+  "bars": 1,
+  "setup": "dip",
+  "stage": "initial",
+  "thesis": "long LLY: RSI(2) 1 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
+  "exitPlan": "mean reached (close back through the 5-day average)"
  }
 ]
