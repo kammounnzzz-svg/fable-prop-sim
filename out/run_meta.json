@@ -1,6 +1,6 @@
 {
- "startedAt": "2026-12-24T10:54:02Z",
- "finishedAt": "2026-12-24T10:54:28Z",
+ "startedAt": "2026-12-24T13:46:21Z",
+ "finishedAt": "2026-12-24T13:46:45Z",
  "ok": true,
  "stage": "done",
  "error": "",
@@ -43,18 +43,18 @@
  ],
  "passFail": [],
  "focus": "ftmo-200k",
- "runId": "51569848429",
- "runNumber": "764",
- "baseCommit": "3b94fccc57c768b4c25c396dc33592aff9adb11a",
+ "runId": "51597716719",
+ "runNumber": "765",
+ "baseCommit": "d904e1d2795ae691d25e98bc02983980b78b1099",
  "runner": "github-actions",
  "trackExport": "ok",
  "trackSelfCheck": "ok",
  "engineVersion": "0.9.0",
  "engineSha256": "09867fe3ce5a7ff524684b80163e0699d9e1481923f4df5e27983e16cf7572ac",
- "stateSha256Before": "0287220192e3c92f4b283b9fe402ff72005fbc3b8946fe1639a72c1a054a0ea7",
+ "stateSha256Before": "f311e2034ac0b9dc71273090878923d6c60a1eb76e1245a01d04d80d6e4303e0",
  "newTrades": [],
  "phaseChanges": [],
  "lastDate": "2026-12-24",
  "lastHourlyBar": "2026-12-24 04:00 UTC",
- "stateSha256": "f311e2034ac0b9dc71273090878923d6c60a1eb76e1245a01d04d80d6e4303e0"
+ "stateSha256": "93b8e94b0e265e375242a58997b1ea0d167470d9e1fd916729360940239ec3c3"
 }
