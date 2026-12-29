@@ -1,15 +1,6 @@
 [
  {
-  "id": "O29",
-  "symbol": "TSLA",
-  "side": "long",
-  "setup": "dip",
-  "signalClose": 385.8299865722656,
-  "stopDist": 48.49,
-  "riskUSD": 2250.0,
-  "score": 86.0,
-  "createdDate": "2026-12-28",
-  "fills": "next open",
-  "reason": "long TSLA: RSI(2) 14 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away"
+  "id": "none",
+  "empty": true
  }
 ]
