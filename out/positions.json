@@ -8,18 +8,18 @@
   "entry": 385.8137074462891,
   "entryDate": "2026-12-29",
   "tf": "1d",
-  "price": 387.5400085449219,
+  "price": 389.989990234375,
   "stop": 337.32,
   "initialStop": 337.32,
   "riskUSD": 2230.63,
   "riskNow": 2230.63,
-  "pnlUSD": 76.01,
-  "r": 0.03,
-  "swapUSD": -3.17,
-  "bars": 2,
+  "pnlUSD": 185.51,
+  "r": 0.08,
+  "swapUSD": -6.37,
+  "bars": 3,
   "setup": "dip",
   "stage": "initial",
   "thesis": "long TSLA: RSI(2) 14 dip above the 200-day average; exit on a close back above the 5-day average, disaster stop 3.0 ATR away",
-  "exitPlan": ""
+  "exitPlan": "mean reached (close back through the 5-day average)"
  }
 ]
