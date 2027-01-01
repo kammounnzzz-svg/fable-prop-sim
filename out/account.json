@@ -1,6 +1,6 @@
 [
  {
-  "asOf": "2026-12-31T23:53:26Z",
+  "asOf": "2027-01-01T01:45:52Z",
   "lastBarDate": "2026-12-31",
   "product": "FTMO 2-Step Challenge, Swing account, US$200,000 (one of two identical accounts)",
   "currency": "USD",
@@ -17,7 +17,7 @@
   "floating": 185.74,
   "dayPnl": 185.74,
   "dayPnlPct": 0.09,
-  "worstEquityToday": 199478.36,
+  "worstEquityToday": 199580.19,
   "netPct": -0.11,
   "target": 220000.0,
   "targetPct": 10.0,
@@ -63,7 +63,7 @@
   "lastHourlyBar": "2026-12-31 21:00 UTC",
   "attemptsFailed": 0,
   "phasesPassed": 0,
-  "runs": 843,
+  "runs": 844,
   "flattenNextOpen": false,
   "status": "active"
  }
