@@ -1,4 +1,4 @@
-run started 2027-01-01T23:52:38Z, finished 2027-01-01T23:53:03Z, ok=True
+run started 2027-01-02T00:06:45Z, finished 2027-01-02T00:07:09Z, ok=True
 
 ### fetch (exit 0)
 XAUUSD  1122 hourly bars, last 2026-12-31 21:00 UTC close 3588.89990234375
@@ -33,8 +33,8 @@ JPM      501 bars, last 2026-12-31 close 305.2900085449219
 NFLX     501 bars, last 2026-12-31 close 62.34000015258789
 LLY      501 bars, last 2026-12-31 close 1326.72998046875
 COST     501 bars, last 2026-12-31 close 1051.3699951171875
-BTCUSD   730 bars, last 2026-12-31 close 49323.1875
-ETHUSD   730 bars, last 2026-12-31 close 1597.609375
+BTCUSD   729 bars, last 2026-12-31 close 49323.1875
+ETHUSD   729 bars, last 2026-12-31 close 1597.609375
 saved /home/runner/work/fable-prop-sim/fable-prop-sim/bars/all.json (32 ok, 0 failed)
 
 
